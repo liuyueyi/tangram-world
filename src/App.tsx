@@ -1,0 +1,107 @@
+import { useEffect } from 'react'
+import { Link, Outlet, Route, Routes, useLocation } from 'react-router-dom'
+import { ArrowLeft, Compass, Home } from 'lucide-react'
+import { Navbar } from './components/Navbar'
+import { Footer } from './components/Footer'
+import { SeoManager } from './components/SeoManager'
+import { RingMotif } from './components/RingMotif'
+import { HomePage } from './pages/HomePage'
+import { PlayPage } from './pages/PlayPage'
+import { GamePage } from './pages/GamePage'
+import { DailyPage } from './pages/DailyPage'
+import { CreatePage } from './pages/CreatePage'
+import { GalleryPage } from './pages/GalleryPage'
+import { WorkDetailPage } from './pages/WorkDetailPage'
+import { ChallengePage } from './pages/ChallengePage'
+import { LearnPage } from './pages/LearnPage'
+import { ProfilePage } from './pages/ProfilePage'
+
+/** 游戏进行中的沉浸式页面：不显示页脚，让注意力留在拼图上 */
+const IMMERSIVE_PATTERN = /^\/(play\/[^/]+|daily|challenge)\/?$/
+
+function ScrollManager() {
+  const { pathname, hash, key } = useLocation()
+
+  useEffect(() => {
+    if (hash) return
+    // 关闭平滑滚动，切换页面时直接回到顶部
+    const root = document.documentElement
+    const previous = root.style.scrollBehavior
+    root.style.scrollBehavior = 'auto'
+    window.scrollTo(0, 0)
+    root.style.scrollBehavior = previous
+  }, [pathname, hash, key])
+
+  return null
+}
+
+function NotFoundPage() {
+  return (
+    <div className="container-page relative flex min-h-[64vh] flex-col items-center justify-center overflow-hidden py-20 text-center">
+      <div className="pointer-events-none absolute left-1/2 top-10 h-72 w-72 -translate-x-1/2 opacity-30">
+        <RingMotif className="h-full w-full animate-spin-slow" thickness={20} gap={7} />
+      </div>
+      <div className="relative">
+        <div className="text-[88px] font-extrabold leading-none tracking-[-0.06em] text-ink sm:text-[120px]">404</div>
+        <h1 className="mt-4 text-2xl font-extrabold tracking-[-0.02em] text-ink sm:text-3xl">这块板，拼不进这张图。</h1>
+        <p className="mx-auto mt-3 max-w-md text-[15px] leading-relaxed text-ink-soft">
+          你访问的页面不存在，或者已经被移走了。不如回到首页，或者直接去挑一关七巧板试试。
+        </p>
+        <div className="mt-7 flex flex-wrap justify-center gap-3">
+          <Link to="/" className="btn btn-primary">
+            <Home size={16} /> 回到首页
+          </Link>
+          <Link to="/play" className="btn btn-outline">
+            <Compass size={16} /> 去玩七巧板
+          </Link>
+          <Link to="/gallery" className="btn btn-outline">
+            <ArrowLeft size={16} /> 逛作品图鉴
+          </Link>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+function AppShell() {
+  const location = useLocation()
+  const immersive = IMMERSIVE_PATTERN.test(location.pathname)
+
+  return (
+    <div className="flex min-h-screen flex-col bg-paper">
+      <ScrollManager />
+      <SeoManager />
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
+      >
+        跳到主要内容
+      </a>
+      <Navbar />
+      <main id="main-content" className="flex-1">
+        <Outlet />
+      </main>
+      {!immersive && <Footer />}
+    </div>
+  )
+}
+
+export default function App() {
+  return (
+    <Routes>
+      <Route element={<AppShell />}>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/play" element={<PlayPage />} />
+        <Route path="/play/:levelId" element={<GamePage />} />
+        <Route path="/daily" element={<DailyPage />} />
+        <Route path="/create" element={<CreatePage />} />
+        <Route path="/gallery" element={<GalleryPage />} />
+        <Route path="/gallery/:workId" element={<WorkDetailPage />} />
+        <Route path="/challenge" element={<ChallengePage />} />
+        <Route path="/learn" element={<LearnPage />} />
+        <Route path="/profile" element={<ProfilePage />} />
+        <Route path="*" element={<NotFoundPage />} />
+      </Route>
+    </Routes>
+  )
+}

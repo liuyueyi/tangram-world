@@ -1,0 +1,25 @@
+{
+  "name": "七巧世界 Tangram World",
+  "short_name": "七巧世界",
+  "description": "全年龄七巧板在线互动益智与创作平台：731 道关卡、创作工坊、作品图鉴与七巧课堂。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FBFAF7",
+  "theme_color": "#FBFAF7",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+import { Link } from 'react-router-dom'
+import { SQUARE_PLACEMENTS } from '../data/presets'
+import { getPiecePolygon, pointsToSvg } from '../engine/geometry'
+import { cn } from '../utils/format'
+
+interface LogoProps {
+  inverse?: boolean
+  compact?: boolean
+  className?: string
+}
+
+export function LogoMark({ size = 40 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 40 40" aria-hidden="true" className="shrink-0">
+      <rect width="40" height="40" rx="12" fill="#20242E" />
+      <g transform="translate(8 8) scale(6)">
+        {SQUARE_PLACEMENTS.map((p) => (
+          <polygon
+            key={p.id}
+            points={pointsToSvg(getPiecePolygon(p))}
+            fill={p.color}
+            stroke="#20242E"
+            strokeWidth="0.16"
+            strokeLinejoin="round"
+          />
+        ))}
+      </g>
+    </svg>
+  )
+}
+
+export function Logo({ inverse = false, compact = false, className }: LogoProps) {
+  return (
+    <Link to="/" className={cn('group inline-flex items-center gap-3', className)} aria-label="七巧世界 首页">
+      <span className="transition-transform duration-500 group-hover:rotate-[-8deg]">
+        <LogoMark size={40} />
+      </span>
+      {!compact && (
+        <span className="flex flex-col leading-none">
+          <span className={cn('text-[19px] font-extrabold tracking-[-0.03em]', inverse ? 'text-white' : 'text-ink')}>
+            七巧世界
+          </span>
+          <span
+            className={cn(
+              'mt-1 text-[9px] font-bold uppercase tracking-[0.24em]',
+              inverse ? 'text-white/45' : 'text-muted',
+            )}
+          >
+            Tangram World
+          </span>
+        </span>
+      )}
+    </Link>
+  )
+}

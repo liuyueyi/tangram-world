@@ -1,0 +1,4682 @@
+[
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 7.5,
+      "y": 0.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 6.5,
+      "y": 3.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 6.5,
+      "y": 2.5,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 5.5,
+      "y": 2.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 2.5,
+      "y": -0.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 7.5,
+      "y": 1.5,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 5.5,
+      "y": 1.5,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 6.5,
+      "y": 4.5,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 5.5,
+      "y": 4.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 6.5,
+      "y": 1.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 6.5,
+      "y": 2.5,
+      "rotation": 90,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 1.5,
+      "y": 4.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 6.5,
+      "y": 1.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 3.5,
+      "y": -1.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 1.5,
+      "y": 2.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 6.5,
+      "y": 3.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 7.5,
+      "y": 2.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 2.5,
+      "y": 4.5,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 1.5,
+      "y": 1.5,
+      "rotation": 90,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 4.5,
+      "y": 5.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 4.5,
+      "y": -1.5,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 6.5,
+      "y": -1.5,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 7.5,
+      "y": 3.5,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 6.5,
+      "y": 4.5,
+      "rotation": 90,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 8.5,
+      "y": -0.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 1.5,
+      "y": -0.5,
+      "rotation": 90,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 5.5,
+      "y": 4.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 8.5,
+      "y": 0.5,
+      "rotation": 90,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 2.5,
+      "y": 4.5,
+      "rotation": 90,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 5.5,
+      "y": -1.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 1.5,
+      "y": 0.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 2.5,
+      "y": 2.5,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 1.5,
+      "y": 3.5,
+      "rotation": 90,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 5.5,
+      "y": 5.5,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 3.5,
+      "y": 5.5,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 2.5,
+      "y": -1.5,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 2.5,
+      "y": 5.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 7.5,
+      "y": 0.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 3.5,
+      "y": 5.5,
+      "rotation": 90,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 3.5,
+      "y": -1.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 7.5,
+      "y": -1.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 1.5,
+      "y": 0.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 8.5,
+      "y": -0.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 1.5,
+      "y": 1.5,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 4.5,
+      "y": 5.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 2.5,
+      "y": 5.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 1.5,
+      "y": 3.5,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 1.5,
+      "y": 4.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 2.5,
+      "y": -0.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 5.5,
+      "y": 5.5,
+      "rotation": 90,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 1.5,
+      "y": 2.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 8.5,
+      "y": -1.5,
+      "rotation": 90,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 0.5,
+      "y": 3.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 0.5,
+      "y": 2.5,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 8.5,
+      "y": -1.5,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 3.5,
+      "y": 6.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 4.5,
+      "y": -2.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 3.5,
+      "y": -2.5,
+      "rotation": 90,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 8.5,
+      "y": -2.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 4.5,
+      "y": 6.5,
+      "rotation": 90,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 7.5,
+      "y": -2.5,
+      "rotation": 90,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 9.5,
+      "y": -1.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 0.5,
+      "y": 1.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 9.5,
+      "y": -0.5,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 6,
+      "y": -1,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 0.5,
+      "y": 0.5,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 2,
+      "y": 3,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 1.5,
+      "y": 0.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 2,
+      "y": 3,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 2.5,
+      "y": -0.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 2,
+      "y": 3,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 0.5,
+      "y": 4.5,
+      "rotation": 90,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 2,
+      "y": 3,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 2.5,
+      "y": -0.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 2,
+      "y": 3,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 0.5,
+      "y": 1.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 2,
+      "y": 3,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": 1.5,
+      "y": 0.5,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    }
+  ],
+  [
+    {
+      "id": "Q1",
+      "type": "square",
+      "x": 4,
+      "y": 4,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S1",
+      "type": "small_triangle",
+      "x": 3,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "S2",
+      "type": "small_triangle",
+      "x": 5,
+      "y": 3,
+      "rotation": 0,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "M1",
+      "type": "medium_triangle",
+      "x": 3,
+      "y": 2,
+      "rotation": 0,
+      "flipped": true,
+      "color": "#000"
+    },
+    {
+      "id": "L1",
+      "type": "large_triangle",
+      "x": 4,
+      "y": 1,
+      "rotation": 180,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "L2",
+      "type": "large_triangle",
+      "x": 2,
+      "y": 3,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    },
+    {
+      "id": "P1",
+      "type": "parallelogram",
+      "x": -0.5,
+      "y": 4.5,
+      "rotation": 90,
+      "flipped": false,
+      "color": "#000"
+    }
+  ]
+]

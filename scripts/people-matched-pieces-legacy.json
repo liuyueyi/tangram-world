@@ -1,0 +1,8066 @@
+[
+  {
+    "group": "people-1",
+    "n": 0,
+    "index": 5230,
+    "transform": 4,
+    "score": 0.4818181818181818,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 8,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 10,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 7,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 10.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 2,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 1,
+    "index": 6617,
+    "transform": 2,
+    "score": 0.47796610169491527,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 8,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 9,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 9,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 2,
+    "index": 6543,
+    "transform": 7,
+    "score": 0.5308310991957105,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 3,
+    "index": 6646,
+    "transform": 6,
+    "score": 0.6252465483234714,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 4,
+    "index": 928,
+    "transform": 1,
+    "score": 0.7051282051282052,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 9,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 5,
+    "index": 1650,
+    "transform": 4,
+    "score": 0.5575539568345323,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 2.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 9.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 6,
+    "index": 226,
+    "transform": 0,
+    "score": 0.5344506517690876,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 7,
+    "index": 6196,
+    "transform": 0,
+    "score": 0.5481481481481482,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 8,
+    "index": 5978,
+    "transform": 0,
+    "score": 0.48554913294797686,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 3,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 9,
+    "index": 5679,
+    "transform": 1,
+    "score": 0.47619047619047616,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 10,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 10,
+    "index": 5484,
+    "transform": 5,
+    "score": 0.6318840579710145,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 4,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 9,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 11,
+    "index": 930,
+    "transform": 5,
+    "score": 0.5810055865921788,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 9,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 12,
+    "index": 4210,
+    "transform": 4,
+    "score": 0.6410256410256411,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 13,
+    "index": 264,
+    "transform": 1,
+    "score": 0.6314655172413793,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 14,
+    "index": 226,
+    "transform": 1,
+    "score": 0.6830188679245283,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 15,
+    "index": 5230,
+    "transform": 4,
+    "score": 0.47465437788018433,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 8,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 10,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 7,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 10.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 2,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 16,
+    "index": 4932,
+    "transform": 4,
+    "score": 0.508130081300813,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 15,
+        "y": 9.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 2.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 17,
+    "index": 5484,
+    "transform": 5,
+    "score": 0.5892857142857143,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 4,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 9,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 18,
+    "index": 5956,
+    "transform": 0,
+    "score": 0.5958702064896755,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 19,
+    "index": 6636,
+    "transform": 7,
+    "score": 0.6680942184154176,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 4,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 20,
+    "index": 6557,
+    "transform": 6,
+    "score": 0.58656330749354,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 9,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 21,
+    "index": 5030,
+    "transform": 2,
+    "score": 0.5309446254071661,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 15,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 22,
+    "index": 2386,
+    "transform": 1,
+    "score": 0.615819209039548,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 23,
+    "index": 6621,
+    "transform": 2,
+    "score": 0.55625,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 4,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 3.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 9,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 24,
+    "index": 6006,
+    "transform": 5,
+    "score": 0.7122302158273381,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 25,
+    "index": 228,
+    "transform": 1,
+    "score": 0.6535714285714286,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 15,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 14,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 26,
+    "index": 6171,
+    "transform": 4,
+    "score": 0.7027027027027027,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 27,
+    "index": 1661,
+    "transform": 7,
+    "score": 0.5150375939849624,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 8.5,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 15.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 28,
+    "index": 269,
+    "transform": 6,
+    "score": 0.7514619883040936,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9.5,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 29,
+    "index": 6856,
+    "transform": 4,
+    "score": 0.6696165191740413,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 30,
+    "index": 723,
+    "transform": 6,
+    "score": 0.7243243243243244,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9.5,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 6,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 31,
+    "index": 1004,
+    "transform": 5,
+    "score": 0.562962962962963,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 9,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 32,
+    "index": 1026,
+    "transform": 4,
+    "score": 0.7527075812274369,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 33,
+    "index": 416,
+    "transform": 7,
+    "score": 0.5265700483091788,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 6,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 34,
+    "index": 4357,
+    "transform": 2,
+    "score": 0.5749235474006116,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 4,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 9,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 15,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 35,
+    "index": 2085,
+    "transform": 6,
+    "score": 0.6681715575620768,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 8.5,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 9.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 36,
+    "index": 6038,
+    "transform": 5,
+    "score": 0.5530546623794212,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 7,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 10,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 3.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 37,
+    "index": 260,
+    "transform": 0,
+    "score": 0.7164179104477612,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 38,
+    "index": 6644,
+    "transform": 4,
+    "score": 0.574235807860262,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 7,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-1",
+    "n": 39,
+    "index": 2074,
+    "transform": 7,
+    "score": 0.6406533575317604,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 0,
+    "index": 5953,
+    "transform": 5,
+    "score": 0.6028225806451613,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 1,
+    "index": 2075,
+    "transform": 4,
+    "score": 0.6724436741767764,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 2,
+    "index": 6216,
+    "transform": 2,
+    "score": 0.6643109540636042,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 8,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 3,
+    "index": 279,
+    "transform": 4,
+    "score": 0.58125,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 4,
+    "index": 5122,
+    "transform": 0,
+    "score": 0.466403162055336,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9.5,
+        "y": 2.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 9.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 5,
+    "index": 3856,
+    "transform": 1,
+    "score": 0.5734126984126984,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 6,
+    "index": 4308,
+    "transform": 0,
+    "score": 0.5626477541371159,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 3.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 9.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 7,
+    "index": 6039,
+    "transform": 5,
+    "score": 0.5449275362318841,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 8,
+    "index": 930,
+    "transform": 5,
+    "score": 0.5449438202247191,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 9,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 9,
+    "index": 5122,
+    "transform": 4,
+    "score": 0.5204081632653061,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 9.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 2.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 10,
+    "index": 6047,
+    "transform": 0,
+    "score": 0.5337078651685393,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 9.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 11,
+    "index": 4469,
+    "transform": 2,
+    "score": 0.6363636363636364,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 12,
+    "index": 881,
+    "transform": 2,
+    "score": 0.5641646489104116,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 8.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 13,
+    "index": 3027,
+    "transform": 3,
+    "score": 0.5660847880299252,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 9.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 14,
+    "index": 5122,
+    "transform": 4,
+    "score": 0.5575539568345323,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 9.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 2.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 15,
+    "index": 5554,
+    "transform": 1,
+    "score": 0.4555160142348754,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 8,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 9,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 16,
+    "index": 6197,
+    "transform": 5,
+    "score": 0.5570652173913043,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9.5,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 17,
+    "index": 1036,
+    "transform": 4,
+    "score": 0.5616113744075829,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 9.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 18,
+    "index": 5785,
+    "transform": 0,
+    "score": 0.5139442231075697,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 2,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 10.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 19,
+    "index": 2893,
+    "transform": 3,
+    "score": 0.514018691588785,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 9.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 15.5,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 20,
+    "index": 4346,
+    "transform": 2,
+    "score": 0.5968586387434555,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 15,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 9.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 21,
+    "index": 6288,
+    "transform": 2,
+    "score": 0.7535714285714286,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 8,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 9,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 22,
+    "index": 4129,
+    "transform": 1,
+    "score": 0.47645429362880887,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 9.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 3.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 23,
+    "index": 5572,
+    "transform": 0,
+    "score": 0.45674740484429066,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 10,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 24,
+    "index": 6063,
+    "transform": 2,
+    "score": 0.6081081081081081,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 2.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 2.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 15,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14.5,
+        "y": 9,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 25,
+    "index": 5122,
+    "transform": 0,
+    "score": 0.525096525096525,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9.5,
+        "y": 2.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 9.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 26,
+    "index": 6042,
+    "transform": 2,
+    "score": 0.5087719298245614,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 3,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 15,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14.5,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 27,
+    "index": 5896,
+    "transform": 2,
+    "score": 0.5012787723785166,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 9.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 28,
+    "index": 6037,
+    "transform": 3,
+    "score": 0.538860103626943,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 14,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 3.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 29,
+    "index": 6586,
+    "transform": 7,
+    "score": 0.4857142857142857,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 30,
+    "index": 4301,
+    "transform": 5,
+    "score": 0.5366666666666666,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 9.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 31,
+    "index": 6024,
+    "transform": 2,
+    "score": 0.5309973045822103,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 9.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 3.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 3.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 32,
+    "index": 6051,
+    "transform": 0,
+    "score": 0.46827794561933533,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 9.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 15,
+        "y": 3.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 33,
+    "index": 6617,
+    "transform": 7,
+    "score": 0.5493421052631579,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 3,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 3,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 9,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 34,
+    "index": 6020,
+    "transform": 0,
+    "score": 0.43909348441926344,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 35,
+    "index": 6024,
+    "transform": 2,
+    "score": 0.5579514824797843,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 9.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 3.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 3.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 36,
+    "index": 2126,
+    "transform": 5,
+    "score": 0.5470297029702971,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 14,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 9.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 3.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 37,
+    "index": 2075,
+    "transform": 5,
+    "score": 0.6821963394342762,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9.5,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 6,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 38,
+    "index": 6250,
+    "transform": 1,
+    "score": 0.6392405063291139,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 15,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 9,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 39,
+    "index": 928,
+    "transform": 1,
+    "score": 0.7051282051282052,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 9,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 40,
+    "index": 6207,
+    "transform": 2,
+    "score": 0.5773381294964028,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 41,
+    "index": 6020,
+    "transform": 1,
+    "score": 0.4792746113989637,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 42,
+    "index": 6051,
+    "transform": 2,
+    "score": 0.47107438016528924,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 9,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 3.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 3.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14.5,
+        "y": 9,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 43,
+    "index": 1029,
+    "transform": 2,
+    "score": 0.6979695431472082,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 9.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 9,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9.5,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 44,
+    "index": 982,
+    "transform": 7,
+    "score": 0.6570841889117043,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 9.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 45,
+    "index": 2068,
+    "transform": 4,
+    "score": 0.6693227091633466,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 15,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 46,
+    "index": 2075,
+    "transform": 4,
+    "score": 0.681592039800995,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 47,
+    "index": 6004,
+    "transform": 5,
+    "score": 0.578005115089514,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "people-2",
+    "n": 48,
+    "index": 6250,
+    "transform": 3,
+    "score": 0.6930379746835443,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 3.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 9,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 0,
+    "index": 6164,
+    "transform": 0,
+    "score": 0.6602316602316602,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 1,
+    "index": 6145,
+    "transform": 4,
+    "score": 0.7428924598269468,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 9.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 2,
+    "index": 5234,
+    "transform": 4,
+    "score": 0.47808764940239046,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 9.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 10,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 2.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 3,
+    "index": 5403,
+    "transform": 0,
+    "score": 0.6090651558073654,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 3.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 4,
+    "index": 6616,
+    "transform": 7,
+    "score": 0.6179775280898876,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 8,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9.5,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 5,
+    "index": 6054,
+    "transform": 4,
+    "score": 0.4956521739130435,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 14,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 15,
+        "y": 4.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 4.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 15,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 9.5,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 6,
+    "index": 568,
+    "transform": 5,
+    "score": 0.6041055718475073,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 3,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 7,
+    "index": 1032,
+    "transform": 5,
+    "score": 0.6682808716707022,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 7.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 9.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 8,
+    "index": 3097,
+    "transform": 5,
+    "score": 0.5144356955380578,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9.5,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 9,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 4.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 9.5,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 9,
+    "index": 6128,
+    "transform": 4,
+    "score": 0.5352941176470588,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 7,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 10,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 3,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 10,
+    "index": 1348,
+    "transform": 4,
+    "score": 0.5033783783783784,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 10.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 2.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 11,
+    "index": 5475,
+    "transform": 4,
+    "score": 0.4934210526315789,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 9.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 12,
+    "index": 237,
+    "transform": 3,
+    "score": 0.7341772151898734,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 13,
+    "index": 5006,
+    "transform": 4,
+    "score": 0.6419753086419753,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 9,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 3,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 14,
+    "index": 5978,
+    "transform": 1,
+    "score": 0.603030303030303,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 15,
+    "index": 238,
+    "transform": 4,
+    "score": 0.681184668989547,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 15,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 14,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 4.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 16,
+    "index": 5643,
+    "transform": 2,
+    "score": 0.5748031496062992,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 8,
+        "y": 8.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 17,
+    "index": 5213,
+    "transform": 0,
+    "score": 0.48598130841121495,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 9,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 18,
+    "index": 74,
+    "transform": 0,
+    "score": 0.7468030690537084,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 9.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 8,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 19,
+    "index": 6267,
+    "transform": 6,
+    "score": 0.5402298850574713,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 8,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 9,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 20,
+    "index": 1008,
+    "transform": 1,
+    "score": 0.519774011299435,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 4,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 9,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 21,
+    "index": 1538,
+    "transform": 0,
+    "score": 0.5239852398523985,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 9.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 8,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 2.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 9.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "people-3",
+    "n": 22,
+    "index": 6340,
+    "transform": 3,
+    "score": 0.5265306122448979,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 8,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 8,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2042 @@
+[
+  {
+    "group": "geo-1",
+    "n": 0,
+    "index": 6228,
+    "transform": 1,
+    "scale": 0.88,
+    "dx": 0,
+    "dy": 1,
+    "score": 0.5894495412844036,
+    "oldScore": 0,
+    "bbox": [
+      1150,
+      46,
+      1223,
+      104
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 1,
+    "index": 6008,
+    "transform": 3,
+    "scale": 1.18,
+    "dx": 0,
+    "dy": 5,
+    "score": 0.7008074798130047,
+    "oldScore": 0,
+    "bbox": [
+      67,
+      48,
+      140,
+      103
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 2,
+    "index": 6858,
+    "transform": 3,
+    "scale": 0.94,
+    "dx": 1,
+    "dy": 6,
+    "score": 0.703921568627451,
+    "oldScore": 0,
+    "bbox": [
+      428,
+      49,
+      501,
+      103
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 3,
+    "index": 6581,
+    "transform": 1,
+    "scale": 0.94,
+    "dx": -3,
+    "dy": 0,
+    "score": 0.6608154020385051,
+    "oldScore": 0,
+    "bbox": [
+      790,
+      54,
+      861,
+      97
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 4,
+    "index": 998,
+    "transform": 3,
+    "scale": 0.94,
+    "dx": 2,
+    "dy": 4,
+    "score": 0.6418696510862409,
+    "oldScore": 0,
+    "bbox": [
+      247,
+      61,
+      320,
+      90
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 5,
+    "index": 5150,
+    "transform": 3,
+    "scale": 0.82,
+    "dx": 1,
+    "dy": -3,
+    "score": 0.5207631874298541,
+    "oldScore": 0,
+    "bbox": [
+      970,
+      61,
+      1043,
+      91
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 6,
+    "index": 5220,
+    "transform": 6,
+    "scale": 0.88,
+    "dx": 2,
+    "dy": -3,
+    "score": 0.478134110787172,
+    "oldScore": 0,
+    "bbox": [
+      608,
+      63,
+      681,
+      89
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 7,
+    "index": 799,
+    "transform": 7,
+    "scale": 0.94,
+    "dx": -3,
+    "dy": 1,
+    "score": 0.5352323838080959,
+    "oldScore": 0,
+    "bbox": [
+      790,
+      177,
+      861,
+      218
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 8,
+    "index": 5571,
+    "transform": 6,
+    "scale": 1.12,
+    "dx": 5,
+    "dy": 1,
+    "score": 0.5443873807776962,
+    "oldScore": 0,
+    "bbox": [
+      1162,
+      179,
+      1211,
+      190
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 9,
+    "index": 884,
+    "transform": 3,
+    "scale": 0.94,
+    "dx": 1,
+    "dy": 0,
+    "score": 0.5221052631578947,
+    "oldScore": 0,
+    "bbox": [
+      970,
+      181,
+      1043,
+      213
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 10,
+    "index": 808,
+    "transform": 7,
+    "scale": 1.12,
+    "dx": -2,
+    "dy": 1,
+    "score": 0.5912061794414736,
+    "oldScore": 0,
+    "bbox": [
+      247,
+      182,
+      320,
+      213
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 11,
+    "index": 917,
+    "transform": 3,
+    "scale": 1.12,
+    "dx": -2,
+    "dy": 6,
+    "score": 0.5833333333333334,
+    "oldScore": 0,
+    "bbox": [
+      428,
+      182,
+      501,
+      213
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 12,
+    "index": 5933,
+    "transform": 2,
+    "scale": 0.88,
+    "dx": 3,
+    "dy": 1,
+    "score": 0.5278969957081545,
+    "oldScore": 0,
+    "bbox": [
+      608,
+      183,
+      681,
+      213
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 13,
+    "index": 1359,
+    "transform": 3,
+    "scale": 0.88,
+    "dx": -4,
+    "dy": 2,
+    "score": 0.48911917098445595,
+    "oldScore": 0,
+    "bbox": [
+      67,
+      187,
+      140,
+      208
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 14,
+    "index": 6288,
+    "transform": 0,
+    "scale": 1,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.7809954751131222,
+    "oldScore": 0,
+    "bbox": [
+      1150,
+      193,
+      1173,
+      216
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 15,
+    "index": 6288,
+    "transform": 1,
+    "scale": 1,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.7817531305903399,
+    "oldScore": 0,
+    "bbox": [
+      1200,
+      193,
+      1223,
+      216
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 16,
+    "index": 696,
+    "transform": 3,
+    "scale": 0.88,
+    "dx": -1,
+    "dy": 2,
+    "score": 0.5352363960749331,
+    "oldScore": 0,
+    "bbox": [
+      247,
+      304,
+      320,
+      335
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 17,
+    "index": 5933,
+    "transform": 3,
+    "scale": 0.88,
+    "dx": -4,
+    "dy": 2,
+    "score": 0.4693171996542783,
+    "oldScore": 0,
+    "bbox": [
+      608,
+      304,
+      681,
+      336
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 18,
+    "index": 5612,
+    "transform": 2,
+    "scale": 0.82,
+    "dx": 4,
+    "dy": -1,
+    "score": 0.5118376550169109,
+    "oldScore": 0,
+    "bbox": [
+      1150,
+      304,
+      1223,
+      335
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 19,
+    "index": 892,
+    "transform": 2,
+    "scale": 0.88,
+    "dx": 2,
+    "dy": 1,
+    "score": 0.5411522633744856,
+    "oldScore": 0,
+    "bbox": [
+      67,
+      305,
+      140,
+      334
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 20,
+    "index": 1359,
+    "transform": 3,
+    "scale": 0.88,
+    "dx": -4,
+    "dy": 2,
+    "score": 0.5031380753138075,
+    "oldScore": 0,
+    "bbox": [
+      428,
+      309,
+      501,
+      330
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 21,
+    "index": 1359,
+    "transform": 3,
+    "scale": 0.88,
+    "dx": -3,
+    "dy": 1,
+    "score": 0.518974358974359,
+    "oldScore": 0,
+    "bbox": [
+      789,
+      309,
+      862,
+      330
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 22,
+    "index": 1359,
+    "transform": 3,
+    "scale": 0.88,
+    "dx": -4,
+    "dy": 2,
+    "score": 0.541795665634675,
+    "oldScore": 0,
+    "bbox": [
+      970,
+      309,
+      1043,
+      330
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 23,
+    "index": 6636,
+    "transform": 6,
+    "scale": 1.06,
+    "dx": -2,
+    "dy": 6,
+    "score": 0.724438331040807,
+    "oldScore": 0,
+    "bbox": [
+      79,
+      405,
+      128,
+      478
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 24,
+    "index": 6244,
+    "transform": 6,
+    "scale": 0.88,
+    "dx": 1,
+    "dy": 5,
+    "score": 0.6357670221493027,
+    "oldScore": 0,
+    "bbox": [
+      446,
+      405,
+      483,
+      478
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 25,
+    "index": 288,
+    "transform": 6,
+    "scale": 1.06,
+    "dx": 5,
+    "dy": 0,
+    "score": 0.7307121661721068,
+    "oldScore": 0,
+    "bbox": [
+      1169,
+      405,
+      1204,
+      478
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 26,
+    "index": 6455,
+    "transform": 0,
+    "scale": 1,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.65380859375,
+    "oldScore": 0,
+    "bbox": [
+      248,
+      406,
+      319,
+      477
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 27,
+    "index": 6486,
+    "transform": 7,
+    "scale": 1.18,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.7458458185780441,
+    "oldScore": 0,
+    "bbox": [
+      790,
+      406,
+      861,
+      477
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 28,
+    "index": 6574,
+    "transform": 0,
+    "scale": 1.18,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.7759722962173682,
+    "oldScore": 0,
+    "bbox": [
+      971,
+      406,
+      1042,
+      477
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 29,
+    "index": 928,
+    "transform": 6,
+    "scale": 1,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.6475548060708263,
+    "oldScore": 0,
+    "bbox": [
+      608,
+      424,
+      681,
+      460
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 30,
+    "index": 6486,
+    "transform": 4,
+    "scale": 1.18,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.7453010078997548,
+    "oldScore": 0,
+    "bbox": [
+      68,
+      528,
+      139,
+      599
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 31,
+    "index": 6566,
+    "transform": 1,
+    "scale": 1.18,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.8380511703864997,
+    "oldScore": 0,
+    "bbox": [
+      1151,
+      528,
+      1222,
+      599
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 32,
+    "index": 6143,
+    "transform": 2,
+    "scale": 1.06,
+    "dx": 4,
+    "dy": -3,
+    "score": 0.7557017543859649,
+    "oldScore": 0,
+    "bbox": [
+      428,
+      536,
+      501,
+      591
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 33,
+    "index": 928,
+    "transform": 6,
+    "scale": 1,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.6948051948051948,
+    "oldScore": 0,
+    "bbox": [
+      247,
+      546,
+      320,
+      582
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 34,
+    "index": 979,
+    "transform": 2,
+    "scale": 0.88,
+    "dx": 1,
+    "dy": 3,
+    "score": 0.7135785007072136,
+    "oldScore": 0,
+    "bbox": [
+      789,
+      549,
+      862,
+      578
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 35,
+    "index": 1005,
+    "transform": 3,
+    "scale": 0.88,
+    "dx": -4,
+    "dy": 3,
+    "score": 0.7018756169792695,
+    "oldScore": 0,
+    "bbox": [
+      609,
+      552,
+      680,
+      575
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 36,
+    "index": 794,
+    "transform": 3,
+    "scale": 0.88,
+    "dx": -5,
+    "dy": -1,
+    "score": 0.6104417670682731,
+    "oldScore": 0,
+    "bbox": [
+      970,
+      552,
+      1043,
+      575
+    ]
+  },
+  {
+    "group": "geo-1",
+    "n": 37,
+    "index": 5556,
+    "transform": 5,
+    "scale": 1.12,
+    "dx": 2,
+    "dy": 2,
+    "score": 0.6861074705111402,
+    "oldScore": 0,
+    "bbox": [
+      83,
+      674,
+      140,
+      697
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 0,
+    "index": 5571,
+    "transform": 4,
+    "scale": 1.18,
+    "dx": -1,
+    "dy": 4,
+    "score": 0.56,
+    "oldScore": 0,
+    "bbox": [
+      1177,
+      36,
+      1188,
+      85
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 1,
+    "index": 6794,
+    "transform": 0,
+    "scale": 0.94,
+    "dx": -2,
+    "dy": -5,
+    "score": 0.7618677042801556,
+    "oldScore": 0,
+    "bbox": [
+      612,
+      37,
+      668,
+      109
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 2,
+    "index": 5890,
+    "transform": 5,
+    "scale": 1.12,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.7882502113271344,
+    "oldScore": 0,
+    "bbox": [
+      63,
+      47,
+      136,
+      101
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 3,
+    "index": 6636,
+    "transform": 4,
+    "scale": 1.12,
+    "dx": 4,
+    "dy": -2,
+    "score": 0.8226327944572748,
+    "oldScore": 0,
+    "bbox": [
+      785,
+      49,
+      857,
+      98
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 4,
+    "index": 304,
+    "transform": 3,
+    "scale": 1.06,
+    "dx": 0,
+    "dy": 4,
+    "score": 0.7468513853904282,
+    "oldScore": 0,
+    "bbox": [
+      966,
+      59,
+      1039,
+      88
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 5,
+    "index": 1361,
+    "transform": 3,
+    "scale": 1.06,
+    "dx": -1,
+    "dy": 4,
+    "score": 0.6399235912129895,
+    "oldScore": 0,
+    "bbox": [
+      243,
+      62,
+      316,
+      85
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 6,
+    "index": 5480,
+    "transform": 3,
+    "scale": 0.88,
+    "dx": -4,
+    "dy": 2,
+    "score": 0.70147954743255,
+    "oldScore": 0,
+    "bbox": [
+      425,
+      62,
+      496,
+      85
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 7,
+    "index": 928,
+    "transform": 6,
+    "scale": 1,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.695024077046549,
+    "oldScore": 0,
+    "bbox": [
+      1159,
+      88,
+      1206,
+      111
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 8,
+    "index": 290,
+    "transform": 5,
+    "scale": 1.12,
+    "dx": -5,
+    "dy": 0,
+    "score": 0.7401673640167364,
+    "oldScore": 0,
+    "bbox": [
+      434,
+      159,
+      487,
+      232
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 9,
+    "index": 928,
+    "transform": 2,
+    "scale": 1,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.6926713947990544,
+    "oldScore": 0,
+    "bbox": [
+      605,
+      159,
+      676,
+      194
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 10,
+    "index": 4239,
+    "transform": 4,
+    "scale": 1.12,
+    "dx": 3,
+    "dy": 5,
+    "score": 0.7685352622061483,
+    "oldScore": 0,
+    "bbox": [
+      64,
+      163,
+      135,
+      228
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 11,
+    "index": 270,
+    "transform": 2,
+    "scale": 0.94,
+    "dx": -6,
+    "dy": 0,
+    "score": 0.6841463414634147,
+    "oldScore": 0,
+    "bbox": [
+      967,
+      163,
+      1038,
+      228
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 12,
+    "index": 6638,
+    "transform": 1,
+    "scale": 1.18,
+    "dx": -6,
+    "dy": 3,
+    "score": 0.7358732876712328,
+    "oldScore": 0,
+    "bbox": [
+      243,
+      171,
+      316,
+      220
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 13,
+    "index": 290,
+    "transform": 5,
+    "scale": 0.94,
+    "dx": -3,
+    "dy": 2,
+    "score": 0.8013520540821633,
+    "oldScore": 0,
+    "bbox": [
+      808,
+      179,
+      835,
+      233
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 14,
+    "index": 288,
+    "transform": 7,
+    "scale": 1.06,
+    "dx": -2,
+    "dy": 0,
+    "score": 0.8160427807486631,
+    "oldScore": 0,
+    "bbox": [
+      1163,
+      181,
+      1202,
+      232
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 15,
+    "index": 6644,
+    "transform": 5,
+    "scale": 1.06,
+    "dx": 5,
+    "dy": -2,
+    "score": 0.7176250584385226,
+    "oldScore": 0,
+    "bbox": [
+      613,
+      196,
+      668,
+      232
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 16,
+    "index": 288,
+    "transform": 6,
+    "scale": 1,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.6454212454212455,
+    "oldScore": 0,
+    "bbox": [
+      71,
+      281,
+      127,
+      354
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 17,
+    "index": 6644,
+    "transform": 3,
+    "scale": 1.18,
+    "dx": -3,
+    "dy": 3,
+    "score": 0.712127570289551,
+    "oldScore": 0,
+    "bbox": [
+      255,
+      281,
+      304,
+      354
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 18,
+    "index": 290,
+    "transform": 5,
+    "scale": 0.82,
+    "dx": -4,
+    "dy": -2,
+    "score": 0.7134464751958225,
+    "oldScore": 0,
+    "bbox": [
+      440,
+      281,
+      481,
+      353
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 19,
+    "index": 5953,
+    "transform": 5,
+    "scale": 0.88,
+    "dx": 2,
+    "dy": -1,
+    "score": 0.7057739557739557,
+    "oldScore": 0,
+    "bbox": [
+      626,
+      281,
+      655,
+      354
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 20,
+    "index": 5783,
+    "transform": 1,
+    "scale": 1.06,
+    "dx": 0,
+    "dy": -1,
+    "score": 0.5317535545023697,
+    "oldScore": 0,
+    "bbox": [
+      806,
+      281,
+      837,
+      355
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 21,
+    "index": 979,
+    "transform": 4,
+    "scale": 0.88,
+    "dx": 3,
+    "dy": 0,
+    "score": 0.7097222222222223,
+    "oldScore": 0,
+    "bbox": [
+      982,
+      281,
+      1023,
+      354
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 22,
+    "index": 6644,
+    "transform": 3,
+    "scale": 1.06,
+    "dx": -5,
+    "dy": 4,
+    "score": 0.7744107744107744,
+    "oldScore": 0,
+    "bbox": [
+      1165,
+      281,
+      1200,
+      332
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 23,
+    "index": 359,
+    "transform": 0,
+    "scale": 1.06,
+    "dx": 4,
+    "dy": -5,
+    "score": 0.6721000758150114,
+    "oldScore": 0,
+    "bbox": [
+      1169,
+      329,
+      1196,
+      354
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 24,
+    "index": 6169,
+    "transform": 4,
+    "scale": 1.18,
+    "dx": -6,
+    "dy": -6,
+    "score": 0.7240896358543417,
+    "oldScore": 0,
+    "bbox": [
+      990,
+      402,
+      1024,
+      446
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 25,
+    "index": 6164,
+    "transform": 4,
+    "scale": 0.94,
+    "dx": -3,
+    "dy": -2,
+    "score": 0.6958096223486808,
+    "oldScore": 0,
+    "bbox": [
+      436,
+      403,
+      485,
+      476
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 26,
+    "index": 4306,
+    "transform": 1,
+    "scale": 1.12,
+    "dx": -2,
+    "dy": 1,
+    "score": 0.5739549839228296,
+    "oldScore": 0,
+    "bbox": [
+      620,
+      403,
+      661,
+      476
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 27,
+    "index": 6164,
+    "transform": 4,
+    "scale": 1.18,
+    "dx": -5,
+    "dy": -6,
+    "score": 0.7343880099916736,
+    "oldScore": 0,
+    "bbox": [
+      1147,
+      403,
+      1218,
+      475
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 28,
+    "index": 4288,
+    "transform": 4,
+    "scale": 1.18,
+    "dx": 3,
+    "dy": 6,
+    "score": 0.7973626373626373,
+    "oldScore": 0,
+    "bbox": [
+      244,
+      404,
+      315,
+      476
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 29,
+    "index": 294,
+    "transform": 1,
+    "scale": 1.06,
+    "dx": -1,
+    "dy": 1,
+    "score": 0.7659574468085106,
+    "oldScore": 0,
+    "bbox": [
+      786,
+      405,
+      857,
+      474
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 30,
+    "index": 290,
+    "transform": 2,
+    "scale": 0.88,
+    "dx": 4,
+    "dy": 3,
+    "score": 0.713422007255139,
+    "oldScore": 0,
+    "bbox": [
+      63,
+      418,
+      136,
+      461
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 31,
+    "index": 6621,
+    "transform": 4,
+    "scale": 1,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.6938449240607514,
+    "oldScore": 0,
+    "bbox": [
+      981,
+      461,
+      1014,
+      477
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 32,
+    "index": 290,
+    "transform": 7,
+    "scale": 1.18,
+    "dx": 2,
+    "dy": -4,
+    "score": 0.6791720569210866,
+    "oldScore": 0,
+    "bbox": [
+      72,
+      525,
+      127,
+      561
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 33,
+    "index": 269,
+    "transform": 4,
+    "scale": 0.94,
+    "dx": 1,
+    "dy": 3,
+    "score": 0.7152892561983472,
+    "oldScore": 0,
+    "bbox": [
+      253,
+      525,
+      307,
+      598
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 34,
+    "index": 290,
+    "transform": 4,
+    "scale": 0.94,
+    "dx": 3,
+    "dy": 2,
+    "score": 0.7400318979266348,
+    "oldScore": 0,
+    "bbox": [
+      617,
+      525,
+      664,
+      598
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 35,
+    "index": 223,
+    "transform": 4,
+    "scale": 0.94,
+    "dx": 4,
+    "dy": 0,
+    "score": 0.7046714172604909,
+    "oldScore": 0,
+    "bbox": [
+      786,
+      525,
+      857,
+      598
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 36,
+    "index": 1026,
+    "transform": 4,
+    "scale": 1.18,
+    "dx": 1,
+    "dy": 6,
+    "score": 0.7040816326530612,
+    "oldScore": 0,
+    "bbox": [
+      967,
+      526,
+      1038,
+      598
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 37,
+    "index": 286,
+    "transform": 6,
+    "scale": 1.12,
+    "dx": -5,
+    "dy": -1,
+    "score": 0.7422636710470538,
+    "oldScore": 0,
+    "bbox": [
+      425,
+      529,
+      496,
+      594
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 38,
+    "index": 6628,
+    "transform": 4,
+    "scale": 0.88,
+    "dx": 4,
+    "dy": 0,
+    "score": 0.5117466802860061,
+    "oldScore": 0,
+    "bbox": [
+      1146,
+      547,
+      1219,
+      576
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 39,
+    "index": 928,
+    "transform": 6,
+    "scale": 1,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.6948051948051948,
+    "oldScore": 0,
+    "bbox": [
+      64,
+      563,
+      135,
+      598
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 40,
+    "index": 307,
+    "transform": 4,
+    "scale": 1.06,
+    "dx": 4,
+    "dy": 3,
+    "score": 0.6698053986189579,
+    "oldScore": 0,
+    "bbox": [
+      620,
+      648,
+      661,
+      720
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 41,
+    "index": 4175,
+    "transform": 3,
+    "scale": 0.94,
+    "dx": 1,
+    "dy": 0,
+    "score": 0.6733118971061093,
+    "oldScore": 0,
+    "bbox": [
+      424,
+      654,
+      497,
+      713
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 42,
+    "index": 6146,
+    "transform": 0,
+    "scale": 0.94,
+    "dx": 2,
+    "dy": 3,
+    "score": 0.7704785077047851,
+    "oldScore": 0,
+    "bbox": [
+      64,
+      663,
+      121,
+      720
+    ]
+  },
+  {
+    "group": "geo-2",
+    "n": 43,
+    "index": 5846,
+    "transform": 6,
+    "scale": 0.88,
+    "dx": 6,
+    "dy": -2,
+    "score": 0.6040703052728955,
+    "oldScore": 0,
+    "bbox": [
+      243,
+      675,
+      316,
+      711
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 0,
+    "index": 223,
+    "transform": 4,
+    "scale": 1,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.6658282429033417,
+    "oldScore": 0,
+    "bbox": [
+      74,
+      31,
+      145,
+      104
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 1,
+    "index": 6171,
+    "transform": 3,
+    "scale": 1.12,
+    "dx": 5,
+    "dy": -4,
+    "score": 0.7678452301534356,
+    "oldScore": 0,
+    "bbox": [
+      266,
+      31,
+      313,
+      87
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 2,
+    "index": 6621,
+    "transform": 4,
+    "scale": 1,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.6954765751211631,
+    "oldScore": 0,
+    "bbox": [
+      624,
+      31,
+      677,
+      57
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 3,
+    "index": 6164,
+    "transform": 7,
+    "scale": 1.18,
+    "dx": 5,
+    "dy": 5,
+    "score": 0.6813141683778234,
+    "oldScore": 0,
+    "bbox": [
+      795,
+      32,
+      868,
+      104
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 4,
+    "index": 288,
+    "transform": 1,
+    "scale": 1.18,
+    "dx": 0,
+    "dy": -1,
+    "score": 0.8655696988512884,
+    "oldScore": 0,
+    "bbox": [
+      1166,
+      32,
+      1219,
+      84
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 5,
+    "index": 6171,
+    "transform": 7,
+    "scale": 0.94,
+    "dx": -4,
+    "dy": -1,
+    "score": 0.7050617776006377,
+    "oldScore": 0,
+    "bbox": [
+      977,
+      37,
+      1048,
+      97
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 6,
+    "index": 5890,
+    "transform": 5,
+    "scale": 1.12,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.7474958263772955,
+    "oldScore": 0,
+    "bbox": [
+      434,
+      40,
+      507,
+      95
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 7,
+    "index": 6644,
+    "transform": 6,
+    "scale": 0.88,
+    "dx": -5,
+    "dy": 0,
+    "score": 0.6727584237578527,
+    "oldScore": 0,
+    "bbox": [
+      632,
+      59,
+      669,
+      104
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 8,
+    "index": 5480,
+    "transform": 3,
+    "scale": 0.88,
+    "dx": -4,
+    "dy": 3,
+    "score": 0.7104810996563574,
+    "oldScore": 0,
+    "bbox": [
+      1165,
+      86,
+      1220,
+      104
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 9,
+    "index": 928,
+    "transform": 6,
+    "scale": 1,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.6928,
+    "oldScore": 0,
+    "bbox": [
+      86,
+      153,
+      132,
+      176
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 10,
+    "index": 4283,
+    "transform": 1,
+    "scale": 1.12,
+    "dx": 1,
+    "dy": -4,
+    "score": 0.6069986541049798,
+    "oldScore": 0,
+    "bbox": [
+      265,
+      153,
+      288,
+      225
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 11,
+    "index": 4283,
+    "transform": 0,
+    "scale": 1.12,
+    "dx": 0,
+    "dy": -4,
+    "score": 0.6102841677943166,
+    "oldScore": 0,
+    "bbox": [
+      290,
+      153,
+      314,
+      226
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 12,
+    "index": 6164,
+    "transform": 4,
+    "scale": 0.94,
+    "dx": -3,
+    "dy": 2,
+    "score": 0.7023376623376624,
+    "oldScore": 0,
+    "bbox": [
+      446,
+      153,
+      495,
+      226
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 13,
+    "index": 223,
+    "transform": 0,
+    "scale": 0.94,
+    "dx": -6,
+    "dy": -3,
+    "score": 0.7368210862619808,
+    "oldScore": 0,
+    "bbox": [
+      616,
+      153,
+      685,
+      225
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 14,
+    "index": 290,
+    "transform": 0,
+    "scale": 1.12,
+    "dx": -2,
+    "dy": -4,
+    "score": 0.7120418848167539,
+    "oldScore": 0,
+    "bbox": [
+      807,
+      153,
+      856,
+      226
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 15,
+    "index": 290,
+    "transform": 4,
+    "scale": 0.94,
+    "dx": 4,
+    "dy": 2,
+    "score": 0.7274644175013179,
+    "oldScore": 0,
+    "bbox": [
+      989,
+      153,
+      1036,
+      226
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 16,
+    "index": 366,
+    "transform": 3,
+    "scale": 1.18,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.788717402873869,
+    "oldScore": 0,
+    "bbox": [
+      1157,
+      156,
+      1228,
+      223
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 17,
+    "index": 288,
+    "transform": 1,
+    "scale": 1.18,
+    "dx": 0,
+    "dy": -1,
+    "score": 0.8659567804572502,
+    "oldScore": 0,
+    "bbox": [
+      85,
+      178,
+      134,
+      226
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 18,
+    "index": 223,
+    "transform": 4,
+    "scale": 0.94,
+    "dx": 4,
+    "dy": 0,
+    "score": 0.7046714172604909,
+    "oldScore": 0,
+    "bbox": [
+      74,
+      275,
+      145,
+      348
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 19,
+    "index": 288,
+    "transform": 6,
+    "scale": 1.06,
+    "dx": 4,
+    "dy": 0,
+    "score": 0.7660349854227405,
+    "oldScore": 0,
+    "bbox": [
+      264,
+      275,
+      315,
+      348
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 20,
+    "index": 306,
+    "transform": 6,
+    "scale": 1.18,
+    "dx": -6,
+    "dy": 3,
+    "score": 0.6081468732071141,
+    "oldScore": 0,
+    "bbox": [
+      976,
+      282,
+      1049,
+      341
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 21,
+    "index": 267,
+    "transform": 6,
+    "scale": 1.06,
+    "dx": 2,
+    "dy": -2,
+    "score": 0.7340425531914894,
+    "oldScore": 0,
+    "bbox": [
+      1156,
+      289,
+      1228,
+      334
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 22,
+    "index": 988,
+    "transform": 2,
+    "scale": 0.94,
+    "dx": 5,
+    "dy": 3,
+    "score": 0.5650661099512874,
+    "oldScore": 0,
+    "bbox": [
+      614,
+      290,
+      662,
+      310
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 23,
+    "index": 290,
+    "transform": 2,
+    "scale": 0.88,
+    "dx": 4,
+    "dy": 0,
+    "score": 0.5746219592373438,
+    "oldScore": 0,
+    "bbox": [
+      434,
+      291,
+      485,
+      310
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 24,
+    "index": 6626,
+    "transform": 4,
+    "scale": 1.06,
+    "dx": 0,
+    "dy": -2,
+    "score": 0.6643478260869565,
+    "oldScore": 0,
+    "bbox": [
+      795,
+      291,
+      867,
+      332
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 25,
+    "index": 290,
+    "transform": 6,
+    "scale": 0.94,
+    "dx": 2,
+    "dy": -3,
+    "score": 0.6983568075117371,
+    "oldScore": 0,
+    "bbox": [
+      444,
+      302,
+      507,
+      332
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 26,
+    "index": 277,
+    "transform": 7,
+    "scale": 0.88,
+    "dx": 6,
+    "dy": -3,
+    "score": 0.6774386594853381,
+    "oldScore": 0,
+    "bbox": [
+      625,
+      303,
+      686,
+      333
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 27,
+    "index": 219,
+    "transform": 2,
+    "scale": 0.94,
+    "dx": -3,
+    "dy": 0,
+    "score": 0.718103448275862,
+    "oldScore": 0,
+    "bbox": [
+      254,
+      397,
+      326,
+      450
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 28,
+    "index": 290,
+    "transform": 1,
+    "scale": 1.18,
+    "dx": 2,
+    "dy": 0,
+    "score": 0.7972408026755853,
+    "oldScore": 0,
+    "bbox": [
+      477,
+      402,
+      507,
+      443
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 29,
+    "index": 268,
+    "transform": 2,
+    "scale": 1.06,
+    "dx": -3,
+    "dy": 5,
+    "score": 0.8271251193887297,
+    "oldScore": 0,
+    "bbox": [
+      615,
+      403,
+      675,
+      439
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 30,
+    "index": 6637,
+    "transform": 0,
+    "scale": 1.12,
+    "dx": 3,
+    "dy": 0,
+    "score": 0.705641864268193,
+    "oldScore": 0,
+    "bbox": [
+      795,
+      406,
+      868,
+      461
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 31,
+    "index": 6644,
+    "transform": 2,
+    "scale": 1.18,
+    "dx": 1,
+    "dy": 6,
+    "score": 0.786930693069307,
+    "oldScore": 0,
+    "bbox": [
+      95,
+      407,
+      146,
+      460
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 32,
+    "index": 6216,
+    "transform": 1,
+    "scale": 0.88,
+    "dx": -1,
+    "dy": 0,
+    "score": 0.7788519637462236,
+    "oldScore": 0,
+    "bbox": [
+      977,
+      413,
+      1049,
+      454
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 33,
+    "index": 309,
+    "transform": 2,
+    "scale": 1.06,
+    "dx": 0,
+    "dy": 2,
+    "score": 0.7593177511054959,
+    "oldScore": 0,
+    "bbox": [
+      1157,
+      413,
+      1229,
+      454
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 34,
+    "index": 6288,
+    "transform": 2,
+    "scale": 1,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.7838202247191012,
+    "oldScore": 0,
+    "bbox": [
+      445,
+      415,
+      473,
+      443
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 35,
+    "index": 6570,
+    "transform": 5,
+    "scale": 1.12,
+    "dx": -5,
+    "dy": 5,
+    "score": 0.6982225656877898,
+    "oldScore": 0,
+    "bbox": [
+      259,
+      445,
+      284,
+      469
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 36,
+    "index": 6455,
+    "transform": 0,
+    "scale": 1,
+    "dx": 0,
+    "dy": 0,
+    "score": 0.65380859375,
+    "oldScore": 0,
+    "bbox": [
+      300,
+      452,
+      318,
+      470
+    ]
+  },
+  {
+    "group": "geo-3",
+    "n": 37,
+    "index": 6170,
+    "transform": 1,
+    "scale": 0.82,
+    "dx": -4,
+    "dy": 2,
+    "score": 0.6618556701030928,
+    "oldScore": 0,
+    "bbox": [
+      90,
+      520,
+      129,
+      592
+    ]
+  }
+]

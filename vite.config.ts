@@ -1,0 +1,31 @@
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
+
+/**
+ * 部署适配：
+ * - Vercel：根路径部署，BASE_PATH 不设置即可；
+ * - GitHub Pages 项目站点：通过 BASE_PATH=/<repo>/ 部署到子路径（workflow 已自动注入）。
+ * 站点域名优先取 SITE_URL，其次 Vercel 的生产域名环境变量。
+ */
+const base = process.env.BASE_PATH || '/'
+const siteUrl =
+  process.env.SITE_URL ||
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : '')
+
+export default defineConfig({
+  base,
+  plugins: [react(), tailwindcss()],
+  define: {
+    // 正式域名在构建时注入，供 canonical / og:url / JSON-LD / sitemap / llms.txt 使用
+    __SITE_URL__: JSON.stringify(siteUrl),
+  },
+  server: {
+    host: '127.0.0.1',
+    port: 5173,
+  },
+  preview: {
+    host: '127.0.0.1',
+    port: 4173,
+  },
+})

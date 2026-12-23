@@ -1,0 +1,39 @@
+{
+  "name": "tangram-world",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "七巧世界 Tangram World —— 全年龄七巧板在线互动益智与创作平台",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build && npm run prerender",
+    "prerender": "tsx --tsconfig tsconfig.app.json scripts/prerender.tsx",
+    "seo:assets": "tsx scripts/gen-seo-assets.tsx",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --pretty false"
+  },
+  "dependencies": {
+    "canvas-confetti": "^1.9.4",
+    "clsx": "^2.1.1",
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^1.95.0",
+    "polygon-clipping": "^0.15.7",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "zustand": "^5.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/canvas-confetti": "^1.9.0",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}
