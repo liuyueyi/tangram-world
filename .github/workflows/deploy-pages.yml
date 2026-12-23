@@ -33,12 +33,14 @@ jobs:
         run: npm ci
 
       # 项目站点部署在 https://<owner>.github.io/<repo>/ 子路径下：
-      # BASE_PATH 让 Vite、React Router 与预渲染链接都带上仓库名前缀，
-      # SITE_URL 让 canonical / OG / sitemap / llms.txt 指向 Pages 上的正式地址。
+      # BASE_PATH 让 Vite、React Router 与预渲染链接都带上仓库名前缀；
+      # SITE_URL 让 canonical / OG / sitemap / llms.txt 指向 Pages 上的正式地址；
+      # TRAILING_SLASH=1 让 canonical 与 Pages 的目录页最终地址（带尾斜杠）一致。
       - name: Build (prerender + GEO assets)
         env:
           BASE_PATH: /${{ github.event.repository.name }}/
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          TRAILING_SLASH: '1'
         run: npm run build
 
       - name: Setup Pages

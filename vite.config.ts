@@ -19,6 +19,8 @@ export default defineConfig({
   define: {
     // 正式域名在构建时注入，供 canonical / og:url / JSON-LD / sitemap / llms.txt 使用
     __SITE_URL__: JSON.stringify(siteUrl),
+    // GitHub Pages 目录页会被 301 到带尾斜杠的地址，canonical 需保持一致
+    __TRAILING_SLASH__: JSON.stringify(process.env.TRAILING_SLASH === '1'),
   },
   server: {
     host: '127.0.0.1',

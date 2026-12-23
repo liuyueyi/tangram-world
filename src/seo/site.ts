@@ -5,7 +5,8 @@
  */
 
 declare const __SITE_URL__: string | undefined
-/** 预渲染脚本运行在 Node 中，通过 process.env.SITE_URL 读取域名；浏览器端不会走到这个分支 */
+declare const __TRAILING_SLASH__: boolean | undefined
+/** 预渲染脚本运行在 Node 中，通过 process.env 读取构建配置；浏览器端不会走到这个分支 */
 declare const process: { env?: Record<string, string | undefined> } | undefined
 
 export const SITE_NAME = '七巧世界'
@@ -47,9 +48,24 @@ export function getSiteUrl(): string {
   return (raw || DEFAULT_SITE_URL).replace(/\/+$/, '')
 }
 
-/** 把站内路径转换为绝对 URL（canonical / og:url / sitemap 统一使用） */
+/**
+ * GitHub Pages 会把目录页 /play/animals 301 到 /play/animals/，
+ * 这类部署设置 TRAILING_SLASH=1，让 canonical / sitemap / JSON-LD 与最终地址保持一致；
+ * Vercel 根路径部署不需要（保持无尾斜杠）。
+ */
+function trailingSlashEnabled(): boolean {
+  if (typeof __TRAILING_SLASH__ !== 'undefined') return __TRAILING_SLASH__
+  if (typeof process !== 'undefined' && process.env) return process.env.TRAILING_SLASH === '1'
+  return false
+}
+
+/** 把站内路径转换为绝对 URL（canonical / og:url / sitemap / llms.txt 统一使用） */
 export function absoluteUrl(path: string): string {
   const base = getSiteUrl()
   if (!path || path === '/') return `${base}/`
-  return `${base}${path.startsWith('/') ? path : `/${path}`}`
+  const clean = path.startsWith('/') ? path : `/${path}`
+  const lastSegment = clean.split('/').pop() ?? ''
+  // 仅对页面路径（最后一段不含扩展名）补尾斜杠；图片、xml、txt 等文件保持原样
+  if (trailingSlashEnabled() && !lastSegment.includes('.')) return `${base}${clean}/`
+  return `${base}${clean}`
 }

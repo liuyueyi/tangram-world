@@ -128,6 +128,7 @@ npm run dev        # http://127.0.0.1:5173
 | --- | --- | --- |
 | `SITE_URL` | 站点正式地址，用于 canonical / OG / JSON-LD / sitemap / llms.txt | `https://tangram-world.vercel.app` |
 | `BASE_PATH` | 子路径部署前缀，GitHub Pages 项目站点需要 | `/tangram-world/` |
+| `TRAILING_SLASH` | 设为 `1` 时页面 canonical 带尾斜杠，与 GitHub Pages 目录页的最终地址一致 | `1` |
 | `VERCEL_PROJECT_PRODUCTION_URL` | Vercel 自动注入；未设置 `SITE_URL` 时作为域名兜底 | `tangram-world.vercel.app` |
 
 > 两者都不设置时，域名兜底为 `https://tangram-world.app`。**正式上线前请务必通过 `SITE_URL` 指定真实域名**，否则 canonical 会指向兜底域名。
@@ -155,9 +156,10 @@ npm run dev        # http://127.0.0.1:5173
 workflow 会自动注入：
 
 - `BASE_PATH=/tangram-world/`：Vite 资源前缀、React Router `basename`、预渲染出的站内链接全部带上子路径；
-- `SITE_URL=https://liuyueyi.github.io/tangram-world`：canonical、OG、sitemap、llms.txt 全部指向 Pages 地址。
+- `SITE_URL=https://liuyueyi.github.io/tangram-world`：canonical、OG、sitemap、llms.txt 全部指向 Pages 地址；
+- `TRAILING_SLASH=1`：Pages 会把 `/play/animals` 301 到 `/play/animals/`，开启后 canonical / sitemap 与最终地址保持一致。
 
-> 如果之后绑定了自定义域名，把 workflow 里的 `BASE_PATH` 改为 `/`、`SITE_URL` 改为自定义域名即可。
+> 如果之后绑定了自定义域名，把 workflow 里的 `BASE_PATH` 改为 `/`、`SITE_URL` 改为自定义域名，并去掉 `TRAILING_SLASH` 即可。
 >
 > GitHub Pages 原生支持目录索引（`/play/animals` → `/play/animals/index.html`）与 `404.html` 兜底，因此 731 个预渲染关卡页与分享链接都能直接访问。
 
