@@ -1,9 +1,9 @@
+import { t } from '../i18n'
 import { useEffect, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { X } from 'lucide-react'
 import { cn } from '../utils/format'
-
 interface ModalProps {
   open: boolean
   onClose: () => void
@@ -13,7 +13,6 @@ interface ModalProps {
   hideClose?: boolean
   labelledBy?: string
 }
-
 export function Modal({ open, onClose, children, className, hideClose = false, labelledBy }: ModalProps) {
   useEffect(() => {
     if (!open) return
@@ -28,44 +27,54 @@ export function Modal({ open, onClose, children, className, hideClose = false, l
       document.body.style.overflow = prev
     }
   }, [open, onClose])
-
   if (typeof document === 'undefined') return null
-
   return createPortal(
     <AnimatePresence>
       {open && (
         <motion.div
           className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          exit={{ opacity: 0 }}
-          transition={{ duration: 0.2 }}
+          initial={{
+            opacity: 0,
+          }}
+          animate={{
+            opacity: 1,
+          }}
+          exit={{
+            opacity: 0,
+          }}
+          transition={{
+            duration: 0.2,
+          }}
         >
-          <div
-            className="absolute inset-0 bg-ink/45 backdrop-blur-[6px]"
-            onClick={onClose}
-            aria-hidden="true"
-          />
+          <div className="absolute inset-0 bg-ink/45 backdrop-blur-[6px]" onClick={onClose} aria-hidden="true" />
           <motion.div
             role="dialog"
             aria-modal="true"
             aria-labelledby={labelledBy}
-            className={cn(
-              'relative z-10 max-h-[92vh] w-full max-w-lg overflow-y-auto rounded-[32px] bg-white p-6 shadow-lift sm:p-8',
-              className,
-            )}
-            initial={{ opacity: 0, y: 24, scale: 0.96 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: 16, scale: 0.97 }}
-            transition={{ type: 'spring', stiffness: 320, damping: 28 }}
+            className={cn('relative z-10 max-h-[92vh] w-full max-w-lg overflow-y-auto rounded-[32px] bg-white p-6 shadow-lift sm:p-8', className)}
+            initial={{
+              opacity: 0,
+              y: 24,
+              scale: 0.96,
+            }}
+            animate={{
+              opacity: 1,
+              y: 0,
+              scale: 1,
+            }}
+            exit={{
+              opacity: 0,
+              y: 16,
+              scale: 0.97,
+            }}
+            transition={{
+              type: 'spring',
+              stiffness: 320,
+              damping: 28,
+            }}
           >
             {!hideClose && (
-              <button
-                type="button"
-                onClick={onClose}
-                className="btn-icon absolute right-5 top-5 z-20 h-9 w-9"
-                aria-label="关闭"
-              >
+              <button type="button" onClick={onClose} className="btn-icon absolute right-5 top-5 z-20 h-9 w-9" aria-label={t('关闭')}>
                 <X size={16} />
               </button>
             )}

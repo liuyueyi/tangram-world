@@ -21,6 +21,7 @@
 
 - [这是什么](#这是什么)
 - [功能亮点](#功能亮点)
+- [多语言支持](#多语言支持)
 - [七巧板知识速查](#七巧板知识速查)
 - [技术栈](#技术栈)
 - [快速开始](#快速开始)
@@ -59,7 +60,27 @@
 | 🤝 **挑战好友** | 把任意作品编码进链接，朋友看到的是剪影，拼完才揭晓你的配色 |
 | 💾 **本地优先** | 无需注册登录，进度、星星、成就、草稿全部保存在浏览器本地存储 |
 | 📱 **全端可用** | 桌面、平板、手机触屏都能玩，键盘快捷键（R 旋转 / F 翻转 / 撤销重做）一应俱全 |
-| 🔍 **GEO / SEO 友好** | 771 个路由全部构建期预渲染为静态 HTML，自带结构化数据、`sitemap.xml`、`robots.txt`、`llms.txt`、`llms-full.txt` |
+| 🔍 **GEO / SEO 友好** | 1542 个路由（中英双语）全部构建期预渲染为静态 HTML，自带结构化数据、`hreflang` 互链、`sitemap.xml`、`robots.txt`、`llms.txt`、`llms-full.txt` |
+| 🌐 **中英双语** | 简体中文 + English，URL 级语言切换，界面、关卡、SEO 与 AI 知识文件全部双语 |
+
+## 多语言支持
+
+网站提供 **简体中文（默认）** 与 **English** 两种语言，通过导航栏右上角的语言切换按钮（`EN` / `中文`）一键切换，并采用 URL 前缀区分语言版本：
+
+| 语言 | 路径示例 | `<html lang>` | 说明 |
+| --- | --- | --- | --- |
+| 简体中文 | `/`、`/play`、`/play/animals`、`/learn` | `zh-CN` | 默认语言，无前缀 |
+| English | `/en`、`/en/play`、`/en/play/animals`、`/en/learn` | `en` | 统一加 `/en` 前缀 |
+
+- **URL 级语言**：每个页面都有独立的中英文地址，方便搜索引擎分别收录、分享与预渲染；切换语言时会保留当前页面与查询参数。语言偏好记在 `localStorage`（`tangram-world-locale`），下次访问首页时自动回到上次选择的语言。
+- **全站本地化**：界面文案、731 个关卡标题 / 描述 / 提示、章节与作品名称、拼块说明、FAQ、教学知识、日期格式、成就与导出图片文字均随语言切换。
+- **翻译结构**：
+  - `src/i18n/locale.ts`：语言定义、URL 前缀解析与切换；
+  - `src/i18n/translate.ts` + `src/i18n/en/ui.ts`：以中文原文为 key 的界面字典（`t('中文')` → English，缺词回退中文）；
+  - `src/i18n/content.ts`：关卡 / 章节 / 作品 / FAQ / 知识内容的英文映射；
+  - `src/data/localized.ts`：用 getter 包装关卡与章节数据，组件读属性即得当前语言。
+- **双语 GEO**：中英文页面各自输出本地化的 `title` / `description` / `keywords` / JSON-LD（`inLanguage`）、`og:locale` 与 `<link rel="alternate" hreflang="...">` 互链；`sitemap.xml` 附带 `hreflang` 备选链接；`llms.txt` / `llms-full.txt` 同时提供中文版（`/llms.txt`）与英文版（`/en/llms.txt`）。
+- **新增语言**：在 `src/i18n/locale.ts` 扩展 `Locale` 与 `LOCALE_META`，在 `src/App.tsx` 增加对应的顶层路由，再补齐 `src/i18n/<lang>/ui.ts` 与 `src/i18n/content.ts` 的内容映射即可。
 
 ## 七巧板知识速查
 
@@ -112,14 +133,14 @@ npm run dev        # http://127.0.0.1:5173
 `npm run build` 不只是打包，还会把整站「拍平」成搜索引擎与 AI 助手可以直接读取的静态页面：
 
 1. **`vite build`**：正常打包前端资源到 `dist/`。
-2. **`scripts/prerender.tsx`**：用 `react-dom/server` 的 `renderToString` + `StaticRouter` 渲染全部 **771 个路由**（首页、七巧课堂、玩七巧板、6 个章节页、731 个关卡页、作品图鉴、26 个作品页、创作工坊、每日挑战、个人中心、挑战页），写入 `dist/<route>/index.html`。
-3. **注入 head**：每个页面都有独立的 `title`、`description`、`canonical`、Open Graph / Twitter 卡片与 JSON-LD（`WebSite`、`Organization`、`SoftwareApplication`、`Article`、`FAQPage`、`LearningResource`、`CollectionPage`、`ItemList`、`VisualArtwork`、`HowTo`、`BreadcrumbList`）。
+2. **`scripts/prerender.tsx`**：用 `react-dom/server` 的 `renderToString` + `StaticRouter` 渲染全部 **1542 个路由**（中文 771 个 + 英文 `/en` 771 个：首页、七巧课堂、玩七巧板、6 个章节页、731 个关卡页、作品图鉴、26 个作品页、创作工坊、每日挑战、个人中心、挑战页），写入 `dist/<route>/index.html`（英文在 `dist/en/<route>/index.html`）。
+3. **注入 head**：每个页面都有独立的 `title`、`description`、`canonical`、`hreflang` 互链（`zh-CN` / `en` / `x-default`）、本地化 `og:locale`、Open Graph / Twitter 卡片与 JSON-LD（`WebSite`、`Organization`、`SoftwareApplication`、`Article`、`FAQPage`、`LearningResource`、`CollectionPage`、`ItemList`、`VisualArtwork`、`HowTo`、`BreadcrumbList`，均带 `inLanguage`）。
 4. **生成 GEO 文件**：
-   - `robots.txt`：明确放行 GPTBot、OAI-SearchBot、ClaudeBot、PerplexityBot 等 17 个 AI 抓取器；
-   - `sitemap.xml`：769 个可索引 URL；
-   - `llms.txt`：站点简介、核心事实、主要页面、章节与 FAQ；
-   - `llms-full.txt`：七巧课堂全文 + 8 条 FAQ + 731 关完整目录；
-   - `404.html`：带完整站点外壳的兜底页（noindex）。
+   - `robots.txt`：明确放行 GPTBot、OAI-SearchBot、ClaudeBot、PerplexityBot 等 17 个 AI 抓取器（并放行 `/en` 页面）；
+   - `sitemap.xml`：1538 个可索引 URL（中英双语，每条附 `xhtml:link hreflang` 互链）；
+   - `llms.txt` / `en/llms.txt`：站点简介、核心事实、主要页面、章节与 FAQ（中英双语）；
+   - `llms-full.txt` / `en/llms-full.txt`：七巧课堂全文 + 8 条 FAQ + 731 关完整目录（中英双语）；
+   - `404.html` / `en/404.html`：带完整站点外壳的兜底页（noindex）。
 5. **客户端接管**：首屏直接展示预渲染 HTML，JS 加载后由 React 接管交互；路由切换时 `SeoManager` 会同步更新 head。
 
 构建期环境变量：
@@ -170,10 +191,11 @@ tangram-world/
 ├── public/                  # 静态资源：favicon、图标、og-cover.png、manifest、.nojekyll
 ├── src/
 │   ├── components/          # Navbar、Footer、Silhouette、Breadcrumbs、SeoManager、game/GameScreen 等
-│   ├── data/                # levels.generated.ts（731 关）、presets.ts（官方作品 / 每日池）、styles.ts
+│   ├── data/                # levels.generated.ts（731 关）、localized.ts（多语言数据包装）、presets.ts（官方作品 / 每日池）、styles.ts
 │   ├── engine/              # pieces.ts（七块板坐标）、geometry.ts（并集 / 校验）、types.ts
+│   ├── i18n/                # locale.ts、translate.ts、I18nProvider.tsx、router.tsx、content.ts、en/ui.ts（英文字典）
 │   ├── pages/               # Home / Play / Game / Daily / Create / Gallery / WorkDetail / Challenge / Learn / Profile
-│   ├── seo/                 # site.ts、meta.ts（按路由生成元信息与 JSON-LD）、faq.ts、knowledge.ts
+│   ├── seo/                 # site.ts、meta.ts（按路由与语言生成元信息 / hreflang / JSON-LD）、faq.ts、knowledge.ts
 │   ├── store/               # zustand 持久化状态
 │   └── utils/               # 分享编码、PNG 导出、音效、格式化
 ├── scripts/

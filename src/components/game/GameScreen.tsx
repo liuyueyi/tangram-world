@@ -1,5 +1,6 @@
+import { t } from '../../i18n'
 import { useCallback, useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from '../../i18n/router'
 import confetti from 'canvas-confetti'
 import {
   ArrowLeft,
@@ -22,8 +23,9 @@ import {
   Undo2,
   Redo2,
 } from 'lucide-react'
-import { LEVELS, getChapterById } from '../../data/levels.generated'
+import { LEVELS, getChapterById } from '../../data/localized'
 import { CHAPTER_STYLES, categoryStyle } from '../../data/styles'
+import { authorLabel, categoryLabel } from '../../i18n/content'
 import {
   clonePieces,
   getPiecePolygon,
@@ -48,9 +50,7 @@ import { Modal } from '../Modal'
 import { Silhouette } from '../Silhouette'
 import { Breadcrumbs, type Crumb } from '../Breadcrumbs'
 import { Stars, DifficultyDots } from '../Stars'
-
 type GameMode = 'campaign' | 'daily' | 'challenge'
-
 interface GameScreenProps {
   mode: GameMode
   level?: TangramLevel
@@ -59,10 +59,8 @@ interface GameScreenProps {
   /** 顶部可见面包屑（与页面 BreadcrumbList 结构化数据一致） */
   crumbs?: Crumb[]
 }
-
 const GRID = 0.5
 const SNAP_THRESHOLD = 0.2
-
 interface DragState {
   id: PieceId
   offsetX: number
@@ -75,7 +73,6 @@ interface DragState {
   lastX: number
   lastY: number
 }
-
 export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenProps) {
   const navigate = useNavigate()
   const settings = useAppStore((s) => s.settings)
@@ -83,32 +80,40 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
   const recordDaily = useAppStore((s) => s.recordDaily)
   const incrementWorkPlay = useAppStore((s) => s.incrementWorkPlay)
   const dailyRecords = useAppStore((s) => s.dailyRecords)
-
   const isChallenge = mode === 'challenge'
-  const targetPieces = useMemo<PiecePlacement[]>(
-    () => (isChallenge ? work?.pieces ?? [] : level?.solution ?? []),
-    [isChallenge, work, level],
-  )
+  const targetPieces = useMemo<PiecePlacement[]>(() => (isChallenge ? (work?.pieces ?? []) : (level?.solution ?? [])), [isChallenge, work, level])
   const solution = targetPieces
   const targetSilhouette = useMemo(() => getTargetSilhouette(targetPieces), [targetPieces])
   const targetPath = useMemo(() => multiPolygonToPath(targetSilhouette), [targetSilhouette])
-
   const chapter = level ? getChapterById(level.chapterId) : undefined
-  const style = isChallenge ? categoryStyle(work?.category ?? '创意图形') : CHAPTER_STYLES[level?.chapterId ?? 'geometry'] ?? { color: '#5B8DEF', tint: '#EAF0FD' }
-  const title = isChallenge ? work?.title ?? '玩家挑战' : level?.title ?? '七巧挑战'
-  const description = isChallenge
-    ? work?.description || '挑战朋友创作的剪影，看看你能不能用七块板还原它。'
-    : level?.description ?? ''
-  const difficulty = isChallenge ? work?.difficulty ?? 3 : level?.difficulty ?? 2
-  const regionHint = level?.regionHint ?? `先观察「${title}」最上方与最宽的部分，那里通常藏着一块大三角形。`
+  const style = isChallenge
+    ? categoryStyle(work?.category ?? '创意图形')
+    : (CHAPTER_STYLES[level?.chapterId ?? 'geometry'] ?? {
+        color: '#5B8DEF',
+        tint: '#EAF0FD',
+      })
+  const title = isChallenge ? (work?.title ?? t('玩家挑战')) : (level?.title ?? t('七巧挑战'))
+  const description = isChallenge ? work?.description || t('挑战朋友创作的剪影，看看你能不能用七块板还原它。') : (level?.description ?? '')
+  const difficulty = isChallenge ? (work?.difficulty ?? 3) : (level?.difficulty ?? 2)
+  const regionHint =
+    level?.regionHint ??
+    t('先观察「{p0}」最上方与最宽的部分，那里通常藏着一块大三角形。', {
+      p0: title,
+    })
   const today = dailyDate ?? dateKey()
   const todayRecord = dailyRecords[today]
-
   const kicker = isChallenge
-    ? `玩家挑战 · ${work?.author ?? '七巧玩家'} 的作品`
+    ? t('玩家挑战 · {p0} 的作品', {
+        p0: authorLabel(work?.author ?? t('七巧玩家')),
+      })
     : mode === 'daily'
-      ? `每日挑战 · ${formatDateCN(new Date())}`
-      : `第 ${level?.index ?? 1} 关 · ${chapter?.title ?? '七巧闯关'}`
+      ? t('每日挑战 · {p0}', {
+          p0: formatDateCN(new Date()),
+        })
+      : t('第 {p0} 关 · {p1}', {
+          p0: level?.index ?? 1,
+          p1: chapter?.title ?? t('七巧闯关'),
+        })
   const backTo = isChallenge ? '/gallery' : mode === 'daily' ? '/' : `/play/${level?.chapterId ?? 'geometry'}`
   const nextLevel = mode === 'campaign' && level ? LEVELS.find((l) => l.index === level.index + 1) : undefined
 
@@ -118,42 +123,37 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
   const [pieces, setPieces] = useState<PieceState[]>(() => makeInitialPieces())
   const piecesRef = useRef(pieces)
   piecesRef.current = pieces
-
   const [selectedId, setSelectedId] = useState<PieceId | null>(null)
   const selectedIdRef = useRef<PieceId | null>(null)
   selectedIdRef.current = selectedId
-
   const [past, setPast] = useState<PieceState[][]>([])
   const [future, setFuture] = useState<PieceState[][]>([])
   const [hintLevel, setHintLevel] = useState(0)
   const [hintsUsed, setHintsUsed] = useState(0)
   const hintsUsedRef = useRef(0)
   hintsUsedRef.current = hintsUsed
-
   const [moves, setMoves] = useState(0)
   const movesRef = useRef(0)
   movesRef.current = moves
-
   const [elapsed, setElapsed] = useState(0)
   const elapsedRef = useRef(0)
   const startedRef = useRef(false)
   const startedAtRef = useRef(0)
   const [timerRunning, setTimerRunning] = useState(false)
-
   const [completed, setCompleted] = useState(false)
   const completedRef = useRef(false)
   const [showComplete, setShowComplete] = useState(false)
   const [resultStars, setResultStars] = useState<1 | 2 | 3>(3)
-
   const [match, setMatch] = useState<MatchResult | null>(null)
-  const [guides, setGuides] = useState<{ x?: number; y?: number } | null>(null)
+  const [guides, setGuides] = useState<{
+    x?: number
+    y?: number
+  } | null>(null)
   const [dragId, setDragId] = useState<PieceId | null>(null)
   const dragRef = useRef<DragState | null>(null)
   const svgRef = useRef<SVGSVGElement | null>(null)
-
   const [showGrid, setShowGrid] = useState(settings.showGrid)
   const [copied, setCopied] = useState(false)
-
   const accent = style.color
   const tint = style.tint
 
@@ -166,7 +166,6 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
     startedAtRef.current = Date.now()
     setTimerRunning(true)
   }, [])
-
   useEffect(() => {
     if (!timerRunning) return
     const tick = () => {
@@ -190,12 +189,14 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
     setElapsed(finalTime)
     setTimerRunning(false)
     setCompleted(true)
-
     const stars = starsForHints(hintsUsedRef.current)
     setResultStars(stars)
-
     if (mode === 'campaign' && level) {
-      completeLevel(level.id, { time: finalTime, moves: movesRef.current, hints: hintsUsedRef.current })
+      completeLevel(level.id, {
+        time: finalTime,
+        moves: movesRef.current,
+        hints: hintsUsedRef.current,
+      })
     }
     if (mode === 'daily' && level) {
       recordDaily({
@@ -211,27 +212,35 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
       incrementWorkPlay(work.id)
     }
     playSound('success', settings.sound)
-
     const colors = ['#5B8DEF', '#5DBB80', '#EF8A4E', '#F4CF4B', '#B18CE8', '#EF8FB4']
     window.setTimeout(() => {
       try {
-        confetti({ particleCount: 110, spread: 74, startVelocity: 42, origin: { y: 0.62 }, colors, disableForReducedMotion: true })
+        confetti({
+          particleCount: 110,
+          spread: 74,
+          startVelocity: 42,
+          origin: {
+            y: 0.62,
+          },
+          colors,
+          disableForReducedMotion: true,
+        })
       } catch {
         // ignore
       }
     }, 120)
     window.setTimeout(() => setShowComplete(true), 700)
   }, [completeLevel, incrementWorkPlay, level, mode, recordDaily, settings.sound, today, work])
-
   const evaluate = useCallback(
     (nextPieces: PieceState[]) => {
-      const res = validatePiecesAgainstTarget(nextPieces, targetSilhouette, { useAllPieces: true })
+      const res = validatePiecesAgainstTarget(nextPieces, targetSilhouette, {
+        useAllPieces: true,
+      })
       setMatch(res)
       if (res.valid) finishGame()
     },
     [finishGame, targetSilhouette],
   )
-
   const commit = useCallback(
     (next: PieceState[], snapshot?: PieceState[]) => {
       const before = snapshot ?? clonePieces(piecesRef.current)
@@ -256,7 +265,17 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
       const before = clonePieces(piecesRef.current)
       const next = before.map((p) =>
         p.id === id
-          ? { ...p, rotation: normalizeAngleValue(p.rotation + delta), ...snapPoint({ x: p.x, y: p.y }, GRID) }
+          ? {
+              ...p,
+              rotation: normalizeAngleValue(p.rotation + delta),
+              ...snapPoint(
+                {
+                  x: p.x,
+                  y: p.y,
+                },
+                GRID,
+              ),
+            }
           : p,
       )
       commit(next, before)
@@ -264,17 +283,22 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
     },
     [commit, settings.sound, startTimer],
   )
-
   const flipSelected = useCallback(() => {
     const id = selectedIdRef.current
     if (!id || completedRef.current) return
     startTimer()
     const before = clonePieces(piecesRef.current)
-    const next = before.map((p) => (p.id === id ? { ...p, flipped: !p.flipped } : p))
+    const next = before.map((p) =>
+      p.id === id
+        ? {
+            ...p,
+            flipped: !p.flipped,
+          }
+        : p,
+    )
     commit(next, before)
     playSound('flip', settings.sound)
   }, [commit, settings.sound, startTimer])
-
   const undo = useCallback(() => {
     if (completedRef.current || !past.length) return
     const prev = past[past.length - 1]
@@ -287,7 +311,6 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
     playSound('select', settings.sound)
     evaluate(prev)
   }, [evaluate, future, past, settings.sound])
-
   const redo = useCallback(() => {
     if (completedRef.current || !future.length) return
     const next = future[0]
@@ -299,7 +322,6 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
     playSound('select', settings.sound)
     evaluate(next)
   }, [evaluate, future, past, settings.sound])
-
   const restart = useCallback(() => {
     const initial = makeInitialPieces()
     setPieces(initial)
@@ -327,7 +349,6 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
     setDragId(null)
     dragRef.current = null
   }, [])
-
   const resetPuzzle = useCallback(() => {
     if (completedRef.current) {
       restart()
@@ -336,7 +357,6 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
     restart()
     playSound('select', settings.sound)
   }, [restart, settings.sound])
-
   const requestHint = useCallback(() => {
     if (completedRef.current) return
     if (hintLevel >= 3) return
@@ -353,16 +373,26 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
   // ---------------------------------------------------------------------------
   const toWorld = useCallback((clientX: number, clientY: number) => {
     const svg = svgRef.current
-    if (!svg) return { x: 0, y: 0 }
+    if (!svg)
+      return {
+        x: 0,
+        y: 0,
+      }
     const ctm = svg.getScreenCTM()
-    if (!ctm) return { x: 0, y: 0 }
+    if (!ctm)
+      return {
+        x: 0,
+        y: 0,
+      }
     const pt = svg.createSVGPoint()
     pt.x = clientX
     pt.y = clientY
     const world = pt.matrixTransform(ctm.inverse())
-    return { x: world.x, y: world.y }
+    return {
+      x: world.x,
+      y: world.y,
+    }
   }, [])
-
   const handlePiecePointerDown = (id: PieceId, e: ReactPointerEvent<SVGGElement>) => {
     if (completedRef.current) return
     e.stopPropagation()
@@ -373,7 +403,14 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
     if (!piece) return
     const world = toWorld(e.clientX, e.clientY)
     const maxZ = Math.max(...before.map((p) => p.z))
-    const withZ = before.map((p) => (p.id === id ? { ...p, z: maxZ + 1 } : p))
+    const withZ = before.map((p) =>
+      p.id === id
+        ? {
+            ...p,
+            z: maxZ + 1,
+          }
+        : p,
+    )
     setPieces(withZ)
     piecesRef.current = withZ
     setSelectedId(id)
@@ -398,7 +435,6 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
       // pointer capture is best-effort
     }
   }
-
   const handlePointerMove = (e: ReactPointerEvent<SVGSVGElement>) => {
     const drag = dragRef.current
     if (!drag) return
@@ -415,12 +451,26 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
     drag.lastX = x
     drag.lastY = y
     if (Math.hypot(x - drag.startX, y - drag.startY) > 0.04) drag.moved = true
-    const next = piecesRef.current.map((p) => (p.id === drag.id ? { ...p, x, y } : p))
+    const next = piecesRef.current.map((p) =>
+      p.id === drag.id
+        ? {
+            ...p,
+            x,
+            y,
+          }
+        : p,
+    )
     setPieces(next)
     piecesRef.current = next
-    setGuides(nearX || nearY ? { x: nearX ? nearestX : undefined, y: nearY ? nearestY : undefined } : null)
+    setGuides(
+      nearX || nearY
+        ? {
+            x: nearX ? nearestX : undefined,
+            y: nearY ? nearestY : undefined,
+          }
+        : null,
+    )
   }
-
   const handlePointerUp = (e: ReactPointerEvent<SVGSVGElement>) => {
     const drag = dragRef.current
     if (!drag) return
@@ -434,8 +484,21 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
     }
     const current = piecesRef.current.find((p) => p.id === drag.id)
     if (!current) return
-    const finalPos = snapPoint({ x: current.x, y: current.y }, GRID)
-    const finalPieces = piecesRef.current.map((p) => (p.id === drag.id ? { ...p, ...finalPos } : p))
+    const finalPos = snapPoint(
+      {
+        x: current.x,
+        y: current.y,
+      },
+      GRID,
+    )
+    const finalPieces = piecesRef.current.map((p) =>
+      p.id === drag.id
+        ? {
+            ...p,
+            ...finalPos,
+          }
+        : p,
+    )
     const orig = drag.before.find((p) => p.id === drag.id)
     const changed = !!orig && (finalPos.x !== orig.x || finalPos.y !== orig.y)
     if (changed) {
@@ -495,9 +558,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
       return a.z - b.z
     })
   }, [pieces, selectedId])
-
   const selectedPiece = pieces.find((p) => p.id === selectedId) ?? null
-
   const topSolutionPiece = useMemo(() => {
     if (!solution.length) return null
     let best = solution[0]
@@ -511,30 +572,32 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
     }
     return best
   }, [solution])
-
   const ghostPieces = hintLevel >= 3 ? solution : hintLevel === 2 ? solution.slice(0, 2) : []
   const ghostPath = useMemo(() => {
     if (hintLevel < 3) return ''
     return multiPolygonToPath(unionPieces(solution))
   }, [hintLevel, solution])
-
   const coveragePct = Math.round((match?.coverage ?? 0) * 100)
   const hasOverlap = (match?.overlap ?? 0) > 0.06
   const selectedMeta = selectedPiece
-    ? `${PIECE_DEFS[selectedPiece.type].name} ${selectedPiece.id} · ${selectedPiece.rotation}°${selectedPiece.flipped ? ' · 已翻转' : ''}`
-    : '点击一块拼块开始，或直接拖动它'
+    ? `${PIECE_DEFS[selectedPiece.type].name} ${selectedPiece.id} · ${selectedPiece.rotation}°${selectedPiece.flipped ? t(' · 已翻转') : ''}`
+    : t('点击一块拼块开始，或直接拖动它')
 
   // ---------------------------------------------------------------------------
   // Share & navigation
   // ---------------------------------------------------------------------------
   const handleDailyShare = async () => {
     const url = `${window.location.origin}${import.meta.env.BASE_URL || '/'}`.replace(/\/+$/, '') + '/daily'
-    const text = `我在七巧世界完成了今日挑战「${title}」，用时 ${formatTime(elapsed)}，获得 ${'★'.repeat(resultStars)}。来试试：${url}`
+    const text = t('我在七巧世界完成了今日挑战「{p0}」，用时 {p1}，获得 {p2}。来试试：{p3}', {
+      p0: title,
+      p1: formatTime(elapsed),
+      p2: '★'.repeat(resultStars),
+      p3: url,
+    })
     const ok = await copyText(text)
     setCopied(ok)
     window.setTimeout(() => setCopied(false), 2200)
   }
-
   const handleChallengeShare = async () => {
     if (!work) return
     const url = buildChallengeUrl(work)
@@ -552,12 +615,17 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
       {/* Top bar */}
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div className="flex min-w-0 items-center gap-3">
-          <Link to={backTo} className="btn-icon" aria-label="返回">
+          <Link to={backTo} className="btn-icon" aria-label={t('返回')}>
             <ArrowLeft size={18} />
           </Link>
           <div className="min-w-0">
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-muted">
-              <span className="h-2 w-2 rounded-full" style={{ backgroundColor: accent }} />
+              <span
+                className="h-2 w-2 rounded-full"
+                style={{
+                  backgroundColor: accent,
+                }}
+              />
               <span className="truncate">{kicker}</span>
             </div>
             <h1 className="mt-1 truncate text-[22px] font-extrabold tracking-[-0.03em] text-ink sm:text-[26px]">{title}</h1>
@@ -567,7 +635,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
         <div className="flex flex-wrap items-center gap-2">
           {mode === 'daily' && todayRecord?.completed && (
             <span className="chip bg-brand-green/12 text-brand-green">
-              <Check size={13} /> 今日最佳 {formatTime(todayRecord.time)} · {todayRecord.stars} 星
+              <Check size={13} /> {t('今日最佳')} {formatTime(todayRecord.time)} · {todayRecord.stars} {t('星')}{' '}
             </span>
           )}
           {settings.showTimer && (
@@ -578,11 +646,13 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
           )}
           <span className="chip bg-white text-ink-soft shadow-sm">
             <Footprints size={14} className="text-muted" />
-            <span className="tabular-nums">{moves} 步</span>
+            <span className="tabular-nums">
+              {moves} {t('步')}
+            </span>
           </span>
           <span className="chip bg-white text-ink-soft shadow-sm">
             <Lightbulb size={14} className="text-muted" />
-            {hintsUsed} 次提示
+            {hintsUsed} {t('次提示')}{' '}
           </span>
         </div>
       </div>
@@ -591,37 +661,55 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
         {/* Sidebar */}
         <aside className="order-2 flex flex-col gap-4 lg:order-1 lg:sticky lg:top-24">
           <div className="card overflow-hidden">
-            <div className="relative flex h-40 items-center justify-center sm:h-44 lg:h-56" style={{ backgroundColor: tint }}>
+            <div
+              className="relative flex h-40 items-center justify-center sm:h-44 lg:h-56"
+              style={{
+                backgroundColor: tint,
+              }}
+            >
               <div className="absolute inset-0 dotted-bg opacity-40" />
               <div className="relative h-[82%] w-[82%]">
                 <Silhouette pieces={targetPieces} mode="silhouette" padding={2} />
               </div>
               <span className="absolute left-3 top-3 chip bg-white/85 text-ink backdrop-blur">
-                <Sparkles size={12} style={{ color: accent }} /> 目标剪影
+                <Sparkles
+                  size={12}
+                  style={{
+                    color: accent,
+                  }}
+                />{' '}
+                {t('目标剪影')}{' '}
               </span>
-              <span className="absolute bottom-3 right-3 chip bg-white/85 backdrop-blur" style={{ color: accent }}>
+              <span
+                className="absolute bottom-3 right-3 chip bg-white/85 backdrop-blur"
+                style={{
+                  color: accent,
+                }}
+              >
                 <DifficultyDots level={difficulty} /> {difficultyLabel(difficulty)}
               </span>
             </div>
             <div className="p-5">
               <div className="flex items-center justify-between gap-2">
                 <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-muted">
-                  {mode === 'campaign' ? chapter?.title : mode === 'daily' ? '每日一题' : work?.category}
+                  {mode === 'campaign' ? chapter?.title : mode === 'daily' ? t('每日一题') : categoryLabel(work?.category ?? '创意图形')}
                 </span>
-                <span className="text-[11px] font-semibold text-muted">{solution.length} 块标准板</span>
+                <span className="text-[11px] font-semibold text-muted">
+                  {solution.length} {t('块标准板')}
+                </span>
               </div>
               <h2 className="mt-1.5 text-[21px] font-extrabold tracking-[-0.02em] text-ink">{title}</h2>
               <p className="mt-2 text-[13.5px] leading-relaxed text-ink-soft">{description}</p>
 
               <div className="mt-4 flex flex-wrap gap-1.5">
-                <span className="chip bg-paper-deep text-[11px]">7 块全部使用</span>
-                <span className="chip bg-paper-deep text-[11px]">允许翻转</span>
-                <span className="chip bg-paper-deep text-[11px]">自动检查</span>
+                <span className="chip bg-paper-deep text-[11px]">{t('7 块全部使用')}</span>
+                <span className="chip bg-paper-deep text-[11px]">{t('允许翻转')}</span>
+                <span className="chip bg-paper-deep text-[11px]">{t('自动检查')}</span>
               </div>
 
               {completed && !showComplete && (
                 <button type="button" className="btn btn-primary btn-sm mt-4 w-full" onClick={() => setShowComplete(true)}>
-                  <Sparkles size={14} /> 查看完成结果
+                  <Sparkles size={14} /> {t('查看完成结果')}{' '}
                 </button>
               )}
             </div>
@@ -630,19 +718,37 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
           <div className="card p-5">
             <div className="flex items-center justify-between">
               <h3 className="inline-flex items-center gap-2 text-[15px] font-bold text-ink">
-                <span className="flex h-7 w-7 items-center justify-center rounded-full" style={{ backgroundColor: tint, color: accent }}>
+                <span
+                  className="flex h-7 w-7 items-center justify-center rounded-full"
+                  style={{
+                    backgroundColor: tint,
+                    color: accent,
+                  }}
+                >
                   <Lightbulb size={15} />
                 </span>
-                分级提示
+                {t('分级提示')}{' '}
               </h3>
               <span className="text-xs font-semibold text-muted">{hintLevel}/3</span>
             </div>
 
             <div className="mt-4 space-y-2.5">
               {[
-                { step: 1, label: '观察关键区域', text: regionHint },
-                { step: 2, label: '标出两块拼块', text: '画布中已用半透明色标出两块板的位置，试着把它们拖过去。' },
-                { step: 3, label: '显示完整方案', text: '完整的七块板位置已显示，照着轮廓把拼块摆上去即可。' },
+                {
+                  step: 1,
+                  label: t('观察关键区域'),
+                  text: regionHint,
+                },
+                {
+                  step: 2,
+                  label: t('标出两块拼块'),
+                  text: t('画布中已用半透明色标出两块板的位置，试着把它们拖过去。'),
+                },
+                {
+                  step: 3,
+                  label: t('显示完整方案'),
+                  text: t('完整的七块板位置已显示，照着轮廓把拼块摆上去即可。'),
+                },
               ].map((item) => {
                 const active = hintLevel >= item.step
                 return (
@@ -652,7 +758,13 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
                       'rounded-2xl border px-3.5 py-3 transition-all duration-300',
                       active ? 'border-transparent bg-paper' : 'border-line/80 bg-white',
                     )}
-                    style={active ? { backgroundColor: tint } : undefined}
+                    style={
+                      active
+                        ? {
+                            backgroundColor: tint,
+                          }
+                        : undefined
+                    }
                   >
                     <div className="flex items-center gap-2 text-[13px] font-bold">
                       <span
@@ -660,32 +772,31 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
                           'flex h-5 w-5 items-center justify-center rounded-full text-[11px] font-extrabold',
                           active ? 'text-white' : 'bg-paper-deep text-muted',
                         )}
-                        style={active ? { backgroundColor: accent } : undefined}
+                        style={
+                          active
+                            ? {
+                                backgroundColor: accent,
+                              }
+                            : undefined
+                        }
                       >
                         {active ? <Check size={12} /> : item.step}
                       </span>
                       <span className={active ? 'text-ink' : 'text-muted'}>{item.label}</span>
                     </div>
                     <p className={cn('mt-1.5 text-[12.5px] leading-relaxed', active ? 'text-ink-soft' : 'text-muted/70')}>
-                      {active ? item.text : '获取提示后显示'}
+                      {active ? item.text : t('获取提示后显示')}
                     </p>
                   </div>
                 )
               })}
             </div>
 
-            <button
-              type="button"
-              onClick={requestHint}
-              disabled={hintLevel >= 3 || completed}
-              className="btn btn-soft btn-sm mt-4 w-full"
-            >
+            <button type="button" onClick={requestHint} disabled={hintLevel >= 3 || completed} className="btn btn-soft btn-sm mt-4 w-full">
               <Lightbulb size={14} />
-              {hintLevel >= 3 ? '完整方案已显示' : hintLevel === 0 ? '获取第一条提示' : '显示下一条提示'}
+              {hintLevel >= 3 ? t('完整方案已显示') : hintLevel === 0 ? t('获取第一条提示') : t('显示下一条提示')}
             </button>
-            <p className="mt-2.5 text-center text-[11px] leading-relaxed text-muted">
-              提示不会影响通关，但会减少获得的星星
-            </p>
+            <p className="mt-2.5 text-center text-[11px] leading-relaxed text-muted">{t('提示不会影响通关，但会减少获得的星星')} </p>
           </div>
         </aside>
 
@@ -693,20 +804,23 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
         <section className="card order-1 overflow-hidden p-3 sm:p-4 lg:order-2">
           <div className="flex flex-wrap items-center justify-between gap-3 px-1 pb-3 pt-1 sm:px-2">
             <div className="flex items-center gap-2.5">
-              <h2 className="text-[15px] font-bold text-ink">拼装画布</h2>
-              <span className="hidden text-xs text-muted sm:inline">拖动拼块 · 点击选中 · 自动吸附 0.5 格</span>
+              <h2 className="text-[15px] font-bold text-ink">{t('拼装画布')}</h2>
+              <span className="hidden text-xs text-muted sm:inline">{t('拖动拼块 · 点击选中 · 自动吸附 0.5 格')}</span>
             </div>
             <div className="flex items-center gap-2.5">
               {hasOverlap && (
                 <span className="inline-flex items-center gap-1 rounded-full bg-brand-orange/12 px-2.5 py-1 text-[11px] font-bold text-brand-orange">
-                  <CircleAlert size={12} /> 拼块有重叠
+                  <CircleAlert size={12} /> {t('拼块有重叠')}{' '}
                 </span>
               )}
               <div className="flex items-center gap-2">
                 <div className="h-1.5 w-20 overflow-hidden rounded-full bg-paper-deep sm:w-28">
                   <div
                     className="h-full rounded-full transition-all duration-300"
-                    style={{ width: `${Math.min(100, coveragePct)}%`, backgroundColor: completed ? '#5DBB80' : accent }}
+                    style={{
+                      width: `${Math.min(100, coveragePct)}%`,
+                      backgroundColor: completed ? '#5DBB80' : accent,
+                    }}
                   />
                 </div>
                 <span className="w-9 text-right text-xs font-bold tabular-nums text-ink-soft">{coveragePct}%</span>
@@ -715,8 +829,8 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
                 type="button"
                 onClick={() => setShowGrid((v) => !v)}
                 className={cn('btn-icon h-8 w-8', showGrid && 'border-ink bg-ink text-white hover:bg-ink hover:text-white')}
-                aria-label={showGrid ? '隐藏网格' : '显示网格'}
-                title={showGrid ? '隐藏网格' : '显示网格'}
+                aria-label={showGrid ? t('隐藏网格') : t('显示网格')}
+                title={showGrid ? t('隐藏网格') : t('显示网格')}
               >
                 <Grid3X3 size={14} />
               </button>
@@ -729,7 +843,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
               viewBox={`0 0 ${CANVAS.width} ${CANVAS.height}`}
               className="block aspect-[3/2] h-auto w-full touch-none select-none"
               role="application"
-              aria-label="七巧板拼装画布"
+              aria-label={t('七巧板拼装画布')}
               onPointerDown={(e) => {
                 if (e.target === e.currentTarget) setSelectedId(null)
               }}
@@ -755,12 +869,20 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
 
               {/* tray divider */}
               <g pointerEvents="none">
-                <line x1="0.7" y1={CANVAS.trayTop} x2={CANVAS.width - 0.7} y2={CANVAS.trayTop} stroke="#DDD9D0" strokeWidth="0.035" strokeDasharray="0.16 0.2" />
+                <line
+                  x1="0.7"
+                  y1={CANVAS.trayTop}
+                  x2={CANVAS.width - 0.7}
+                  y2={CANVAS.trayTop}
+                  stroke="#DDD9D0"
+                  strokeWidth="0.035"
+                  strokeDasharray="0.16 0.2"
+                />
                 <text x="1" y={CANVAS.trayTop + 0.42} fontSize="0.31" fontWeight="700" fill="#9AA0AD" letterSpacing="0.06">
-                  拼块区 · 把七块板拖到上方
+                  {t('拼块区 · 把七块板拖到上方')}{' '}
                 </text>
                 <text x={CANVAS.width - 1} y={CANVAS.trayTop + 0.42} fontSize="0.29" fontWeight="600" fill="#B3B7C1" textAnchor="end">
-                  R 旋转 · F 翻转 · Ctrl+Z 撤销
+                  {t('R 旋转 · F 翻转 · Ctrl+Z 撤销')}{' '}
                 </text>
               </g>
 
@@ -786,13 +908,31 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
                 </g>
               )}
               {hintLevel >= 3 && ghostPath && (
-                <path d={ghostPath} fill="#FFFFFF" fillOpacity="0.55" stroke={accent} strokeWidth="0.07" strokeDasharray="0.16 0.12" strokeLinejoin="round" pointerEvents="none" />
+                <path
+                  d={ghostPath}
+                  fill="#FFFFFF"
+                  fillOpacity="0.55"
+                  stroke={accent}
+                  strokeWidth="0.07"
+                  strokeDasharray="0.16 0.12"
+                  strokeLinejoin="round"
+                  pointerEvents="none"
+                />
               )}
 
               {/* region hint ring */}
               {hintLevel >= 1 && topSolutionPiece && !completed && (
                 <g pointerEvents="none">
-                  <circle cx={topSolutionPiece.x} cy={topSolutionPiece.y} r="1.15" fill="none" stroke={accent} strokeWidth="0.07" strokeDasharray="0.18 0.14" opacity="0.9" />
+                  <circle
+                    cx={topSolutionPiece.x}
+                    cy={topSolutionPiece.y}
+                    r="1.15"
+                    fill="none"
+                    stroke={accent}
+                    strokeWidth="0.07"
+                    strokeDasharray="0.18 0.14"
+                    opacity="0.9"
+                  />
                   <circle cx={topSolutionPiece.x} cy={topSolutionPiece.y} r="0.42" fill={accent} opacity="0.22" />
                 </g>
               )}
@@ -801,10 +941,28 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
               {guides && (
                 <g pointerEvents="none">
                   {guides.x !== undefined && (
-                    <line x1={guides.x} y1="0.2" x2={guides.x} y2={CANVAS.height - 0.2} stroke={accent} strokeWidth="0.035" strokeDasharray="0.14 0.16" opacity="0.55" />
+                    <line
+                      x1={guides.x}
+                      y1="0.2"
+                      x2={guides.x}
+                      y2={CANVAS.height - 0.2}
+                      stroke={accent}
+                      strokeWidth="0.035"
+                      strokeDasharray="0.14 0.16"
+                      opacity="0.55"
+                    />
                   )}
                   {guides.y !== undefined && (
-                    <line x1="0.2" y1={guides.y} x2={CANVAS.width - 0.2} y2={guides.y} stroke={accent} strokeWidth="0.035" strokeDasharray="0.14 0.16" opacity="0.55" />
+                    <line
+                      x1="0.2"
+                      y1={guides.y}
+                      x2={CANVAS.width - 0.2}
+                      y2={guides.y}
+                      stroke={accent}
+                      strokeWidth="0.035"
+                      strokeDasharray="0.14 0.16"
+                      opacity="0.55"
+                    />
                   )}
                 </g>
               )}
@@ -832,9 +990,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
                       strokeLinejoin="round"
                       opacity={completed && isDragging ? 0.9 : 1}
                     />
-                    {isSelected && (
-                      <circle cx="0" cy="0" r="0.16" fill="#FFFFFF" stroke="#20242E" strokeWidth="0.06" pointerEvents="none" />
-                    )}
+                    {isSelected && <circle cx="0" cy="0" r="0.16" fill="#FFFFFF" stroke="#20242E" strokeWidth="0.06" pointerEvents="none" />}
                   </g>
                 )
               })}
@@ -843,8 +999,13 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
             {/* canvas floating labels */}
             <div className="pointer-events-none absolute left-3 top-3 hidden items-center gap-2 sm:flex">
               <span className="chip bg-white/85 text-[11px] text-ink-soft backdrop-blur">
-                <span className="h-1.5 w-1.5 rounded-full" style={{ backgroundColor: accent }} />
-                {completed ? '拼装完成' : '目标剪影已给出'}
+                <span
+                  className="h-1.5 w-1.5 rounded-full"
+                  style={{
+                    backgroundColor: accent,
+                  }}
+                />
+                {completed ? t('拼装完成') : t('目标剪影已给出')}
               </span>
             </div>
           </div>
@@ -852,22 +1013,40 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
           {/* Toolbar */}
           <div className="mt-3 flex flex-wrap items-center justify-between gap-2 px-0.5">
             <div className="flex flex-wrap items-center gap-1.5">
-              <ToolButton label="撤销" icon={<Undo2 size={16} />} onClick={undo} disabled={!past.length || completed} title="撤销 (Ctrl+Z)" />
-              <ToolButton label="重做" icon={<Redo2 size={16} />} onClick={redo} disabled={!future.length || completed} title="重做 (Ctrl+Shift+Z)" />
+              <ToolButton label={t('撤销')} icon={<Undo2 size={16} />} onClick={undo} disabled={!past.length || completed} title={t('撤销 (Ctrl+Z)')} />
+              <ToolButton label={t('重做')} icon={<Redo2 size={16} />} onClick={redo} disabled={!future.length || completed} title={t('重做 (Ctrl+Shift+Z)')} />
               <span className="mx-1 hidden h-6 w-px bg-line sm:block" />
-              <ToolButton label="左转 45°" icon={<RotateCcw size={16} />} onClick={() => rotateSelected(-45)} disabled={!selectedId || completed} title="逆时针旋转 45° (Shift+R)" />
-              <ToolButton label="右转 45°" icon={<RotateCw size={16} />} onClick={() => rotateSelected(45)} disabled={!selectedId || completed} title="顺时针旋转 45° (R)" />
-              <ToolButton label="翻转" icon={<FlipHorizontal2 size={16} />} onClick={flipSelected} disabled={!selectedId || completed} title="水平翻转 (F)" />
+              <ToolButton
+                label={t('左转 45°')}
+                icon={<RotateCcw size={16} />}
+                onClick={() => rotateSelected(-45)}
+                disabled={!selectedId || completed}
+                title={t('逆时针旋转 45° (Shift+R)')}
+              />
+              <ToolButton
+                label={t('右转 45°')}
+                icon={<RotateCw size={16} />}
+                onClick={() => rotateSelected(45)}
+                disabled={!selectedId || completed}
+                title={t('顺时针旋转 45° (R)')}
+              />
+              <ToolButton
+                label={t('翻转')}
+                icon={<FlipHorizontal2 size={16} />}
+                onClick={flipSelected}
+                disabled={!selectedId || completed}
+                title={t('水平翻转 (F)')}
+              />
               <span className="mx-1 hidden h-6 w-px bg-line sm:block" />
-              <ToolButton label="重置" icon={<RefreshCcw size={15} />} onClick={resetPuzzle} title="重新开始" />
+              <ToolButton label={t('重置')} icon={<RefreshCcw size={15} />} onClick={resetPuzzle} title={t('重新开始')} />
               <button
                 type="button"
                 onClick={requestHint}
                 disabled={hintLevel >= 3 || completed}
                 className="inline-flex h-10 items-center gap-1.5 rounded-full border border-transparent bg-brand-yellow/20 px-3.5 text-[13px] font-semibold text-ink transition-colors hover:bg-brand-yellow/30 disabled:opacity-40"
-                title="获取提示 (H)"
+                title={t('获取提示 (H)')}
               >
-                <Lightbulb size={15} /> 提示
+                <Lightbulb size={15} /> {t('提示')}{' '}
                 {hintLevel > 0 && <span className="rounded-full bg-white/70 px-1.5 py-0.5 text-[10px] font-extrabold">{hintLevel}/3</span>}
               </button>
             </div>
@@ -884,16 +1063,26 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
 
       {/* Completion modal */}
       <Modal open={showComplete} onClose={() => setShowComplete(false)} className="max-w-md text-center">
-        <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full" style={{ backgroundColor: tint }}>
-          <div className="flex h-14 w-14 items-center justify-center rounded-full text-white" style={{ backgroundColor: accent }}>
+        <div
+          className="mx-auto flex h-20 w-20 items-center justify-center rounded-full"
+          style={{
+            backgroundColor: tint,
+          }}
+        >
+          <div
+            className="flex h-14 w-14 items-center justify-center rounded-full text-white"
+            style={{
+              backgroundColor: accent,
+            }}
+          >
             <Sparkles size={26} />
           </div>
         </div>
         <p className="mt-5 text-xs font-bold uppercase tracking-[0.18em] text-muted">
-          {mode === 'campaign' ? '关卡完成' : mode === 'daily' ? '今日挑战完成' : '挑战成功'}
+          {mode === 'campaign' ? t('关卡完成') : mode === 'daily' ? t('今日挑战完成') : t('挑战成功')}
         </p>
         <h2 className="mt-1.5 text-[28px] font-extrabold tracking-[-0.03em] text-ink">
-          {mode === 'campaign' ? '拼好啦！' : mode === 'daily' ? '今天也拼出来了！' : '你还原了它！'}
+          {mode === 'campaign' ? t('拼好啦！') : mode === 'daily' ? t('今天也拼出来了！') : t('你还原了它！')}
         </h2>
         <p className="mt-1 text-[15px] text-ink-soft">「{title}」</p>
 
@@ -901,20 +1090,20 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
           <Stars value={resultStars} size={30} />
         </div>
         <p className="mt-1 text-xs font-semibold text-muted">
-          {resultStars === 3 ? '无提示完成，空间感满分' : resultStars === 2 ? '用了少量提示，依然很棒' : '在提示的帮助下完成了挑战'}
+          {resultStars === 3 ? t('无提示完成，空间感满分') : resultStars === 2 ? t('用了少量提示，依然很棒') : t('在提示的帮助下完成了挑战')}
         </p>
 
         <div className="mt-6 grid grid-cols-3 gap-2.5">
           <div className="rounded-2xl bg-paper px-3 py-3.5">
-            <div className="text-[11px] font-semibold text-muted">用时</div>
+            <div className="text-[11px] font-semibold text-muted">{t('用时')}</div>
             <div className="mt-1 text-lg font-extrabold tabular-nums text-ink">{formatTime(elapsed)}</div>
           </div>
           <div className="rounded-2xl bg-paper px-3 py-3.5">
-            <div className="text-[11px] font-semibold text-muted">步数</div>
+            <div className="text-[11px] font-semibold text-muted">{t('步数')}</div>
             <div className="mt-1 text-lg font-extrabold tabular-nums text-ink">{moves}</div>
           </div>
           <div className="rounded-2xl bg-paper px-3 py-3.5">
-            <div className="text-[11px] font-semibold text-muted">提示</div>
+            <div className="text-[11px] font-semibold text-muted">{t('提示')}</div>
             <div className="mt-1 text-lg font-extrabold tabular-nums text-ink">{hintsUsed}</div>
           </div>
         </div>
@@ -922,50 +1111,50 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
         <div className="mt-6 flex flex-col gap-2.5">
           {mode === 'campaign' && nextLevel && (
             <button type="button" className="btn btn-primary w-full" onClick={() => navigate(`/play/${nextLevel.id}`)}>
-              下一关 · {nextLevel.title} <ArrowRight size={16} />
+              {t('下一关 ·')} {nextLevel.title} <ArrowRight size={16} />
             </button>
           )}
           {mode === 'daily' && (
             <button type="button" className="btn btn-primary w-full" onClick={handleDailyShare}>
               {copied ? <Check size={16} /> : <Share2 size={16} />}
-              {copied ? '成绩已复制，去分享吧' : '分享今日成绩'}
+              {copied ? t('成绩已复制，去分享吧') : t('分享今日成绩')}
             </button>
           )}
           {mode === 'challenge' && (
             <>
               <button type="button" className="btn btn-primary w-full" onClick={() => navigate('/create')}>
-                <Pencil size={16} /> 我也要创作
+                <Pencil size={16} /> {t('我也要创作')}{' '}
               </button>
               <button type="button" className="btn btn-outline w-full" onClick={handleChallengeShare}>
                 {copied ? <Check size={16} /> : <Copy size={16} />}
-                {copied ? '挑战链接已复制' : '复制挑战链接'}
+                {copied ? t('挑战链接已复制') : t('复制挑战链接')}
               </button>
             </>
           )}
 
           {!isChallenge && level && (
             <button type="button" className="btn btn-outline w-full" onClick={() => navigate(`/create?from=${level.id}`)}>
-              <Pencil size={16} /> 修改这个图形
+              <Pencil size={16} /> {t('修改这个图形')}{' '}
             </button>
           )}
 
           <div className="mt-1 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-[13px] font-semibold text-ink-soft">
             <button type="button" className="inline-flex items-center gap-1.5 hover:text-ink" onClick={restart}>
-              <Play size={13} /> 再玩一次
+              <Play size={13} /> {t('再玩一次')}{' '}
             </button>
             {mode === 'campaign' && (
               <Link to={`/play/${level?.chapterId ?? 'geometry'}`} className="inline-flex items-center gap-1.5 hover:text-ink">
-                返回关卡列表
+                {t('返回关卡列表')}{' '}
               </Link>
             )}
             {mode === 'daily' && (
               <Link to="/" className="inline-flex items-center gap-1.5 hover:text-ink">
-                返回首页
+                {t('返回首页')}{' '}
               </Link>
             )}
             {isChallenge && (
               <Link to="/gallery" className="inline-flex items-center gap-1.5 hover:text-ink">
-                浏览作品图鉴
+                {t('浏览作品图鉴')}{' '}
               </Link>
             )}
           </div>
@@ -974,20 +1163,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
     </div>
   )
 }
-
-function ToolButton({
-  label,
-  icon,
-  onClick,
-  disabled,
-  title,
-}: {
-  label: string
-  icon: ReactNode
-  onClick: () => void
-  disabled?: boolean
-  title?: string
-}) {
+function ToolButton({ label, icon, onClick, disabled, title }: { label: string; icon: ReactNode; onClick: () => void; disabled?: boolean; title?: string }) {
   return (
     <button
       type="button"

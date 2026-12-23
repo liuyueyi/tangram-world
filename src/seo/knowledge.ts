@@ -1,7 +1,10 @@
 /**
  * 七巧板知识内容（与七巧课堂页面共用）。
  * 同时被页面渲染与 llms-full.txt 生成脚本引用，保证「页面上写的」与「给 AI 读的」完全一致。
+ * 英文内容放在 i18n/content.ts，这里通过 getter 按当前语言返回。
  */
+import { getActiveLocale, type Locale } from '../i18n/locale'
+import { KEY_FACTS_EN, PIECE_FACTS_EN, TEACHING_TIPS_EN, TIMELINE_EN } from '../i18n/content'
 
 export interface TimelineItem {
   era: string
@@ -11,7 +14,7 @@ export interface TimelineItem {
   text: string
 }
 
-export const TIMELINE: TimelineItem[] = [
+const RAW_TIMELINE: TimelineItem[] = [
   {
     era: '宋代',
     title: '燕几图',
@@ -42,6 +45,19 @@ export const TIMELINE: TimelineItem[] = [
   },
 ]
 
+export const TIMELINE: TimelineItem[] = RAW_TIMELINE.map((raw, index) => ({
+  ...raw,
+  get era() {
+    return getActiveLocale() === 'en' ? (TIMELINE_EN[index]?.era ?? raw.era) : raw.era
+  },
+  get title() {
+    return getActiveLocale() === 'en' ? (TIMELINE_EN[index]?.title ?? raw.title) : raw.title
+  },
+  get text() {
+    return getActiveLocale() === 'en' ? (TIMELINE_EN[index]?.text ?? raw.text) : raw.text
+  },
+}))
+
 export type TeachingIconKey = 'shapes' | 'compass' | 'ruler'
 
 export interface TeachingTip {
@@ -53,7 +69,7 @@ export interface TeachingTip {
   points: string[]
 }
 
-export const TEACHING_TIPS: TeachingTip[] = [
+const RAW_TEACHING_TIPS: TeachingTip[] = [
   {
     age: '3 – 6 岁',
     title: '先认识形状，再谈拼法',
@@ -80,6 +96,19 @@ export const TEACHING_TIPS: TeachingTip[] = [
   },
 ]
 
+export const TEACHING_TIPS: TeachingTip[] = RAW_TEACHING_TIPS.map((raw, index) => ({
+  ...raw,
+  get age() {
+    return getActiveLocale() === 'en' ? (TEACHING_TIPS_EN[index]?.age ?? raw.age) : raw.age
+  },
+  get title() {
+    return getActiveLocale() === 'en' ? (TEACHING_TIPS_EN[index]?.title ?? raw.title) : raw.title
+  },
+  get points() {
+    return getActiveLocale() === 'en' ? (TEACHING_TIPS_EN[index]?.points ?? raw.points) : raw.points
+  },
+}))
+
 export interface PieceFact {
   name: string
   count: number
@@ -88,13 +117,23 @@ export interface PieceFact {
 }
 
 /** 以小三角形面积为 1 的标准面积表 */
-export const PIECE_FACTS: PieceFact[] = [
+const RAW_PIECE_FACTS: PieceFact[] = [
   { name: '大三角形', count: 2, area: 4, note: '等腰直角三角形，斜边是正方形边长的两倍' },
   { name: '中三角形', count: 1, area: 2, note: '等腰直角三角形，面积是大三角形的一半' },
   { name: '小三角形', count: 2, area: 1, note: '等腰直角三角形，是最小的面积单位' },
   { name: '正方形', count: 1, area: 2, note: '面积等于两个小三角形' },
   { name: '平行四边形', count: 1, area: 2, note: '没有对称轴，必须翻转才能得到镜像' },
 ]
+
+export const PIECE_FACTS: PieceFact[] = RAW_PIECE_FACTS.map((raw, index) => ({
+  ...raw,
+  get name() {
+    return getActiveLocale() === 'en' ? (PIECE_FACTS_EN[index]?.name ?? raw.name) : raw.name
+  },
+  get note() {
+    return getActiveLocale() === 'en' ? (PIECE_FACTS_EN[index]?.note ?? raw.note) : raw.note
+  },
+}))
 
 /** 核心事实速查，供 llms.txt / 页面定义段落复用 */
 export const KEY_FACTS = [
@@ -106,3 +145,7 @@ export const KEY_FACTS = [
   '历史：宋代燕几图 → 明代蝶翅几 → 清代《七巧图》定型 → 19 世纪初传入欧美称 Tangram。',
   '七块板能拼出的凸多边形共有 13 种（Wang 与 Hsiung，1942 年）。',
 ]
+
+export function getKeyFacts(locale: Locale = getActiveLocale()): string[] {
+  return locale === 'en' ? KEY_FACTS_EN : KEY_FACTS
+}

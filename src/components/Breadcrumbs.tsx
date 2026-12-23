@@ -1,7 +1,7 @@
-import { Link } from 'react-router-dom'
+import { t } from '../i18n'
+import { Link } from '../i18n/router'
 import { ChevronRight } from 'lucide-react'
 import { cn } from '../utils/format'
-
 export interface Crumb {
   name: string
   to?: string
@@ -10,7 +10,7 @@ export interface Crumb {
 /** 可见面包屑导航：与页面 JSON-LD 中的 BreadcrumbList 保持一致 */
 export function Breadcrumbs({ items, className }: { items: Crumb[]; className?: string }) {
   return (
-    <nav aria-label="面包屑导航" className={cn('flex flex-wrap items-center gap-1 text-xs font-semibold text-muted', className)}>
+    <nav aria-label={t('面包屑导航')} className={cn('flex flex-wrap items-center gap-1 text-xs font-semibold text-muted', className)}>
       {items.map((item, i) => {
         const last = i === items.length - 1
         return (

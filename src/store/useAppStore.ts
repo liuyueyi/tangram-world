@@ -32,7 +32,7 @@ const defaultSettings: Settings = {
   showTimer: true,
   showGrid: true,
   freePlay: false,
-  nickname: '小小拼图家',
+  nickname: '',
 }
 
 export const useAppStore = create<AppState>()(
@@ -93,9 +93,7 @@ export const useAppStore = create<AppState>()(
 
       toggleFavorite: (id) =>
         set((state) => ({
-          favorites: state.favorites.includes(id)
-            ? state.favorites.filter((f) => f !== id)
-            : [id, ...state.favorites],
+          favorites: state.favorites.includes(id) ? state.favorites.filter((f) => f !== id) : [id, ...state.favorites],
         })),
 
       recordDaily: (record) =>
@@ -118,8 +116,7 @@ export const useAppStore = create<AppState>()(
           works: state.works.map((w) => (w.id === id ? { ...w, plays: w.plays + 1 } : w)),
         })),
 
-      updateSettings: (patch) =>
-        set((state) => ({ settings: { ...state.settings, ...patch } })),
+      updateSettings: (patch) => set((state) => ({ settings: { ...state.settings, ...patch } })),
 
       resetProgress: () => set({ progress: {}, dailyRecords: {} }),
     }),

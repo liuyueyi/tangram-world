@@ -1,6 +1,6 @@
 /**
  * 构建期预渲染（SSG）与 GEO 文件生成。
- * 在 `vite build` 之后运行：把每个路由渲染成带完整内容与 <head> 元信息的静态 HTML，
+ * 在 `vite build` 之后运行：把每个路由（中文 + 英文 /en）渲染成带完整内容与 <head> 元信息的静态 HTML，
  * 并生成 sitemap.xml、robots.txt、llms.txt、llms-full.txt 与 404.html。
  *
  * 用法：npm run build（自动执行）或 npm run prerender
@@ -13,13 +13,15 @@ import React from 'react'
 import { renderToString } from 'react-dom/server'
 import { StaticRouter } from 'react-router-dom'
 import App from '../src/App'
-import { CHAPTERS, LEVELS, LEVELS_BY_CHAPTER } from '../src/data/levels.generated'
+import { CHAPTERS, LEVELS, LEVELS_BY_CHAPTER } from '../src/data/localized'
 import { OFFICIAL_WORKS, getDailyLevel } from '../src/data/presets'
 import { FAQ_ITEMS } from '../src/seo/faq'
-import { KEY_FACTS, PIECE_FACTS, TEACHING_TIPS, TIMELINE } from '../src/seo/knowledge'
+import { PIECE_FACTS, TEACHING_TIPS, TIMELINE, getKeyFacts } from '../src/seo/knowledge'
 import { buildHeadTags, notFoundSeo, resolveSeo, type SeoMeta } from '../src/seo/meta'
-import { SITE_DESCRIPTION, SITE_FULL_NAME, SITE_TAGLINE, absoluteUrl, getSiteUrl } from '../src/seo/site'
+import { absoluteUrl, getSiteUrl } from '../src/seo/site'
 import { dateKey, difficultyLabel } from '../src/utils/format'
+import { localizeChapter, localizeLevelDescription, localizeLevelTitle, siteText } from '../src/i18n/content'
+import { LOCALES, LOCALE_META, localizePath, setActiveLocale, type Locale } from '../src/i18n/locale'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..')
@@ -29,7 +31,11 @@ const TODAY = dateKey()
 const BASE_PATH = (process.env.BASE_PATH || '/').replace(/\/+$/, '')
 
 interface RouteDef {
+  /** 不带语言前缀的内部路径 */
+  basePath: string
+  /** 实际访问路径（英文带 /en 前缀） */
   path: string
+  locale: Locale
   priority: string
   changefreq: 'daily' | 'weekly' | 'monthly'
   lastmod: string
@@ -40,10 +46,10 @@ function outputFile(routePath: string): string {
   return path.join(DIST, routePath.replace(/^\/+/, ''), 'index.html')
 }
 
-function buildRoutes(): RouteDef[] {
+function buildRoutes(locale: Locale): RouteDef[] {
   const routes: RouteDef[] = []
-  const add = (p: string, priority: string, changefreq: RouteDef['changefreq'], lastmod = TODAY) => {
-    routes.push({ path: p, priority, changefreq, lastmod })
+  const add = (basePath: string, priority: string, changefreq: RouteDef['changefreq'], lastmod = TODAY) => {
+    routes.push({ basePath, path: localizePath(basePath, locale), locale, priority, changefreq, lastmod })
   }
 
   add('/', '1.0', 'daily')
@@ -65,20 +71,35 @@ function xmlEscape(value: string): string {
   return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 }
 
-function buildSitemap(routes: RouteDef[]): string {
-  const urls = routes
-    .filter((r) => resolveSeo(r.path).robots.startsWith('index'))
-    .map(
-      (r) => `  <url>
-    <loc>${xmlEscape(absoluteUrl(r.path))}</loc>
-    <lastmod>${r.lastmod}</lastmod>
-    <changefreq>${r.changefreq}</changefreq>
-    <priority>${r.priority}</priority>
-  </url>`,
-    )
+interface SitemapEntry {
+  seo: SeoMeta
+  priority: string
+  changefreq: RouteDef['changefreq']
+  lastmod: string
+}
+
+function buildSitemap(entries: SitemapEntry[]): string {
+  const urls = entries
+    .filter(({ seo }) => seo.robots.startsWith('index'))
+    .map(({ seo, priority, changefreq, lastmod }) => {
+      const alternates = [
+        ...LOCALES.map(
+          (loc) =>
+            `    <xhtml:link rel="alternate" hreflang="${LOCALE_META[loc].hreflang}" href="${xmlEscape(absoluteUrl(seo.alternates[loc]))}" />`,
+        ),
+        `    <xhtml:link rel="alternate" hreflang="x-default" href="${xmlEscape(absoluteUrl(seo.alternates.zh))}" />`,
+      ].join('\n')
+      return `  <url>
+    <loc>${xmlEscape(absoluteUrl(seo.path))}</loc>
+${alternates}
+    <lastmod>${lastmod}</lastmod>
+    <changefreq>${changefreq}</changefreq>
+    <priority>${priority}</priority>
+  </url>`
+    })
     .join('\n')
   return `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls}
 </urlset>
 `
@@ -110,41 +131,98 @@ function buildRobots(): string {
 Allow: /
 Disallow: /profile
 Disallow: /challenge
+Disallow: /en/profile
+Disallow: /en/challenge
 `,
     )
     .join('\n')
   return `# 七巧世界 Tangram World · robots.txt
-# 公开页面欢迎所有搜索引擎与 AI 助手抓取、引用；/profile 与 /challenge 为本地数据 / 动态分享页，不参与索引。
+# 公开页面（含英文版 /en）欢迎所有搜索引擎与 AI 助手抓取、引用；/profile 与 /challenge 为本地数据 / 动态分享页，不参与索引。
 # 站点地图：${absoluteUrl('/sitemap.xml')}
-# 给大模型的站点说明：${absoluteUrl('/llms.txt')}
+# 给大模型的站点说明：${absoluteUrl('/llms.txt')}（English: ${absoluteUrl('/en/llms.txt')}）
 
 User-agent: *
 Allow: /
 Disallow: /profile
 Disallow: /challenge
+Disallow: /en/profile
+Disallow: /en/challenge
 
 ${aiGroups}
 Sitemap: ${absoluteUrl('/sitemap.xml')}
 `
 }
 
-function buildLlmsTxt(): string {
+function buildLlmsTxt(locale: Locale): string {
+  setActiveLocale(locale)
+  const en = locale === 'en'
+  const s = siteText(locale)
+  const prefix = en ? '/en' : ''
   const chapterLines = CHAPTERS.map((c) => {
     const count = (LEVELS_BY_CHAPTER[c.id] ?? []).length
-    return `- [${c.title}](${absoluteUrl(`/play/${c.id}`)})（${count} 关，难度${difficultyLabel(c.difficulty)}）：${c.subtitle}。${c.description}`
+    const title = localizeChapter(c, 'title', locale)
+    const subtitle = localizeChapter(c, 'subtitle', locale)
+    const desc = localizeChapter(c, 'description', locale)
+    const difficulty = difficultyLabel(c.difficulty, locale)
+    return en
+      ? `- [${title}](${absoluteUrl(`/en/play/${c.id}`)}) (${count} levels, ${difficulty}): ${subtitle}. ${desc}`
+      : `- [${title}](${absoluteUrl(`/play/${c.id}`)})（${count} 关，难度${difficulty}）：${subtitle}。${desc}`
   }).join('\n')
 
   const faqLines = FAQ_ITEMS.map((item) => `- **${item.q}** ${item.a}`).join('\n')
+  const todayTitle = localizeLevelTitle(getDailyLevel(TODAY).title, locale)
+
+  if (en) {
+    return `# Tangram World
+
+> ${s.tagline}. ${s.description}
+
+Tangram World is an all-ages interactive tangram puzzle and creation platform that runs in the browser: play geometry-verified silhouette levels chapter by chapter, arrange the seven pieces freely in the Studio and publish them as challenges, browse the gallery, and learn tangram history, pieces, area ratios and gameplay in the Tangram Classroom. No sign-up or download — progress is saved in your browser.
+
+## Key facts
+
+${getKeyFacts(locale)
+  .map((f) => `- ${f}`)
+  .join('\n')}
+- Tangram World includes ${LEVELS.length} tangram levels across ${CHAPTERS.length} themed chapters; every level is genuinely assembled from the seven standard tangram pieces and geometry-verified.
+
+## Main pages
+
+- [Play Tangram](${absoluteUrl(`${prefix}/play`)}): all ${LEVELS.length} tangram levels in six themed chapters, with hints and three-star scoring.
+- [Tangram Classroom](${absoluteUrl(`${prefix}/learn`)}): tangram history, the seven pieces, area ratios, rotation and flipping, classic constructions and age-grouped teaching tips.
+- [Tangram FAQ](${absoluteUrl(`${prefix}/learn`)}#faq): ${FAQ_ITEMS.length} frequently asked questions with direct answers (also provided as FAQPage structured data).
+- [Gallery](${absoluteUrl(`${prefix}/gallery`)}): ${OFFICIAL_WORKS.length} featured tangram works, each ready to challenge in one click.
+- [Studio](${absoluteUrl(`${prefix}/create`)}): arrange the seven pieces online, generate a silhouette, export PNG and publish challenge links.
+- [Daily Challenge](${absoluteUrl(`${prefix}/daily`)}): one fixed tangram puzzle every day — today's puzzle is “${todayTitle}”.
+
+## Chapters
+
+${chapterLines}
+
+## FAQ
+
+${faqLines}
+
+## Optional
+
+- [llms-full.txt](${absoluteUrl('/en/llms-full.txt')}): full Tangram Classroom text, all FAQ and the catalogue of ${LEVELS.length} levels.
+- [中文版 llms.txt](${absoluteUrl('/llms.txt')}): the same overview in Simplified Chinese.
+- [sitemap.xml](${absoluteUrl('/sitemap.xml')}): all indexable pages.
+- [robots.txt](${absoluteUrl('/robots.txt')}): crawling rules (AI crawlers welcome).
+`
+  }
 
   return `# 七巧世界 Tangram World
 
-> ${SITE_TAGLINE}。${SITE_DESCRIPTION}
+> ${s.tagline}。${s.description}
 
 七巧世界（Tangram World）是一个运行在浏览器里的全年龄七巧板互动益智与创作平台：可以按章节闯关拼七巧板剪影、在创作工坊自由排列七块板并发布成挑战题、浏览作品图鉴，也可以在七巧课堂系统了解七巧板的历史、组成、面积比例与玩法。无需注册与下载，进度保存在本地浏览器。
 
 ## 核心事实
 
-${KEY_FACTS.map((f) => `- ${f}`).join('\n')}
+${getKeyFacts(locale)
+  .map((f) => `- ${f}`)
+  .join('\n')}
 - 七巧世界收录 ${LEVELS.length} 道七巧板关卡，分为 ${CHAPTERS.length} 个主题章节；每一关都由七块标准七巧板真实拼出并通过几何校验。
 
 ## 主要页面
@@ -154,7 +232,7 @@ ${KEY_FACTS.map((f) => `- ${f}`).join('\n')}
 - [七巧板常见问题](${absoluteUrl('/learn')}#faq)：${FAQ_ITEMS.length} 个高频问题与直接回答（同时提供 FAQPage 结构化数据）。
 - [作品图鉴](${absoluteUrl('/gallery')})：${OFFICIAL_WORKS.length} 件官方精选七巧板作品，每件都可以一键发起挑战。
 - [创作工坊](${absoluteUrl('/create')})：在线排列七块板，生成剪影、导出 PNG、发布挑战链接。
-- [每日挑战](${absoluteUrl('/daily')})：每天一道固定七巧板谜题，今日谜题为「${getDailyLevel(TODAY).title}」。
+- [每日挑战](${absoluteUrl('/daily')})：每天一道固定七巧板谜题，今日谜题为「${todayTitle}」。
 
 ## 关卡章节
 
@@ -167,36 +245,132 @@ ${faqLines}
 ## Optional
 
 - [llms-full.txt](${absoluteUrl('/llms-full.txt')})：七巧课堂全文、全部常见问题与 ${LEVELS.length} 关关卡目录。
+- [English llms.txt](${absoluteUrl('/en/llms.txt')})：English overview of Tangram World.
 - [sitemap.xml](${absoluteUrl('/sitemap.xml')})：全部可索引页面列表。
 - [robots.txt](${absoluteUrl('/robots.txt')})：抓取规则（欢迎 AI 抓取器）。
 `
 }
 
-function buildLlmsFullTxt(): string {
+function buildLlmsFullTxt(locale: Locale): string {
+  setActiveLocale(locale)
+  const en = locale === 'en'
+  const s = siteText(locale)
+  const prefix = en ? '/en' : ''
+
   const timeline = TIMELINE.map((t) => `### ${t.era} · ${t.title}\n\n${t.text}`).join('\n\n')
-
-  const pieceTable = [
-    '| 拼块 | 数量 | 面积（以小三角形为 1） | 说明 |',
-    '| --- | --- | --- | --- |',
-    ...PIECE_FACTS.map((p) => `| ${p.name} | ${p.count} | ${p.area} | ${p.note} |`),
-    '| **合计** | **7** | **16** | 正好拼成一个 4×4 的正方形 |',
-  ].join('\n')
-
   const tips = TEACHING_TIPS.map((t) => `### ${t.age} · ${t.title}\n\n${t.points.map((p) => `- ${p}`).join('\n')}`).join('\n\n')
-
   const faq = FAQ_ITEMS.map((item) => `### ${item.q}\n\n${item.a}`).join('\n\n')
-
   const catalog = CHAPTERS.map((c) => {
     const levels = LEVELS_BY_CHAPTER[c.id] ?? []
+    const title = localizeChapter(c, 'title', locale)
+    const subtitle = localizeChapter(c, 'subtitle', locale)
+    const desc = localizeChapter(c, 'description', locale)
     const items = levels
-      .map((l) => `${l.index}. [${l.title}](${absoluteUrl(`/play/${l.id}`)})（${difficultyLabel(l.difficulty)}）— ${l.description}`)
+      .map(
+        (l) =>
+          `${l.index}. [${localizeLevelTitle(l.title, locale)}](${absoluteUrl(`${prefix}/play/${l.id}`)})（${difficultyLabel(l.difficulty, locale)}）— ${localizeLevelDescription(l.description, locale)}`,
+      )
       .join('\n')
-    return `### ${c.title}（${levels.length} 关）\n\n${c.subtitle}。${c.description}\n\n${items}`
+    return en
+      ? `### ${title} (${levels.length} levels)\n\n${subtitle}. ${desc}\n\n${items.replace(/（/g, '(').replace(/）/g, ')')}`
+      : `### ${title}（${levels.length} 关）\n\n${subtitle}。${desc}\n\n${items}`
   }).join('\n\n')
+
+  const pieceTable = en
+    ? [
+        '| Piece | Count | Area (small triangle = 1) | Notes |',
+        '| --- | --- | --- | --- |',
+        ...PIECE_FACTS.map((p) => `| ${p.name} | ${p.count} | ${p.area} | ${p.note} |`),
+        '| **Total** | **7** | **16** | Fits exactly into a 4×4 square |',
+      ].join('\n')
+    : [
+        '| 拼块 | 数量 | 面积（以小三角形为 1） | 说明 |',
+        '| --- | --- | --- | --- |',
+        ...PIECE_FACTS.map((p) => `| ${p.name} | ${p.count} | ${p.area} | ${p.note} |`),
+        '| **合计** | **7** | **16** | 正好拼成一个 4×4 的正方形 |',
+      ].join('\n')
+
+  if (en) {
+    return `# Tangram World · Full content
+
+> ${s.tagline}. ${s.description}
+
+- Site: ${getSiteUrl()}/
+- Updated: ${TODAY}
+- Language: English (en)
+- Note: this file is a plain-text version of the Tangram Classroom page (${absoluteUrl('/en/learn')}) and the full level catalogue, written for LLMs and AI search assistants.
+
+## Contents
+
+- What is a tangram
+- History of the tangram
+- The seven pieces
+- Area relationships
+- Basic moves
+- Rotation and flipping
+- Age-grouped teaching tips
+- FAQ
+- Level catalogue (${LEVELS.length} levels)
+
+## What is a tangram
+
+A tangram is a traditional Chinese flat puzzle made of seven pieces: two large triangles, one medium triangle, two small triangles, one square and one parallelogram. The seven pieces fit together into a 4×4 square and can form thousands of shapes. With the smallest triangle as 1, the pieces have areas 4, 4, 2, 2, 2, 1, 1 — 16 in total.
+
+There is only one rule: use all seven pieces with no overlap and no gaps to form the target silhouette. Pieces can be translated, rotated in 45° steps and flipped.
+
+## History of the tangram
+
+The tangram wasn't “invented” — it evolved step by step from Chinese banquet furniture.
+
+${timeline}
+
+## The seven pieces
+
+A standard tangram has 7 pieces but only 5 shapes: two equally large triangles, one medium triangle, two equally small triangles, one square and one parallelogram. Pieces of the same shape are identical in size and area.
+
+${pieceTable}
+
+## Area relationships
+
+Set the smallest triangle's area to 1 and the areas become clear: the large triangles are 4, the medium triangle, square and parallelogram are 2, and the small triangles are 1 — adding up to exactly 16.
+
+- Area ratio of the three triangles: large : medium : small = 4 : 2 : 1.
+- Small triangle = square = parallelogram = medium triangle ÷ 2.
+- The seven pieces total 16 = 4 × 4, the area of the square they form.
+- Piecing only moves, rotates and flips, so area never changes — the “puzzle invariant”.
+
+## Basic moves
+
+- Drag: pick up any piece and drag it to its place in the silhouette.
+- Rotate 45°: use the rotate button, press R, or double-click a piece to turn it 45° at a time.
+- Flip: press F or tap Flip to mirror the piece vertically.
+- Snap: releases align to the grid and small offsets are corrected automatically.
+
+## Rotation and flipping
+
+- Small triangle: turns to a new orientation every 45°, giving 8 distinct orientations in a full turn; it is axially symmetric, so flipping maps it onto itself.
+- Square: coincides with itself every 90°, so it shows only 4 orientations; flipping has no effect.
+- Parallelogram: rotation gives 4 orientations and returns to the start after 180°; it has no axis of symmetry, so no rotation produces its mirror image — it must be flipped.
+
+## Age-grouped teaching tips
+
+${tips}
+
+## FAQ
+
+${faq}
+
+## Level catalogue
+
+Below are all ${LEVELS.length} levels of Tangram World; every level can be genuinely assembled from the seven standard tangram pieces. Level pages: ${absoluteUrl('/en/play')}
+
+${catalog}
+`
+  }
 
   return `# 七巧世界 Tangram World · 完整内容
 
-> ${SITE_TAGLINE}。${SITE_DESCRIPTION}
+> ${s.tagline}。${s.description}
 
 - 站点：${getSiteUrl()}/
 - 更新日期：${TODAY}
@@ -288,6 +462,7 @@ function renderApp(routePath: string): string {
 
 function buildPage(template: string, seo: SeoMeta, appHtml: string): string {
   let html = template
+  html = html.replace(/<html lang="[^"]*"/, `<html lang="${LOCALE_META[seo.locale].htmlLang}"`)
   html = html.replace('</head>', `  ${buildHeadTags(seo)}\n  </head>`)
   if (!html.includes('<div id="root"></div>')) {
     throw new Error('dist/index.html 中找不到 <div id="root"></div> 占位符')
@@ -305,6 +480,7 @@ function sanitizeTemplate(raw: string): string {
     .replace(/<meta\s+name="robots"[^>]*>/g, '')
     .replace(/<meta\s+name="author"[^>]*>/g, '')
     .replace(/<link\s+rel="canonical"[^>]*>/g, '')
+    .replace(/<link\s+rel="alternate"[^>]*>/g, '')
     .replace(/<meta\s+property="og:[^>]*>/g, '')
     .replace(/<meta\s+name="twitter:[^>]*>/g, '')
     .replace(/<script type="application\/ld\+json" id="seo-jsonld">[\s\S]*?<\/script>/g, '')
@@ -320,14 +496,17 @@ function main() {
   // 读取模板后先清理旧的预渲染内容与 SEO 标签（重复运行脚本时保持幂等）
   template = sanitizeTemplate(template)
 
-  const routes = buildRoutes()
+  const routes = LOCALES.flatMap((locale) => buildRoutes(locale))
   const startedAt = Date.now()
   let totalBytes = 0
   const errors: { path: string; message: string }[] = []
+  const sitemapEntries: SitemapEntry[] = []
 
   routes.forEach((route, index) => {
     try {
-      const seo = resolveSeo(route.path)
+      setActiveLocale(route.locale)
+      const seo = resolveSeo(route.path, route.locale)
+      sitemapEntries.push({ seo, priority: route.priority, changefreq: route.changefreq, lastmod: route.lastmod })
       const appHtml = renderApp(route.path)
       const html = buildPage(template, seo, appHtml)
       const file = outputFile(route.path)
@@ -342,24 +521,37 @@ function main() {
     }
   })
 
-  // 404 页面
+  // 404 页面（中文默认，英文版写入 /en/404.html 以便静态托管兜底）
   try {
-    const seo404 = notFoundSeo('/404')
+    setActiveLocale('zh')
+    const seo404 = notFoundSeo('/404', 'zh')
     const html404 = buildPage(template, seo404, renderApp('/404'))
     fs.writeFileSync(path.join(DIST, '404.html'), html404, 'utf8')
   } catch (error) {
     errors.push({ path: '/404', message: error instanceof Error ? error.message : String(error) })
   }
+  try {
+    setActiveLocale('en')
+    const seo404En = notFoundSeo('/404', 'en')
+    const html404En = buildPage(template, seo404En, renderApp('/en/404'))
+    fs.writeFileSync(path.join(DIST, 'en', '404.html'), html404En, 'utf8')
+  } catch (error) {
+    errors.push({ path: '/en/404', message: error instanceof Error ? error.message : String(error) })
+  }
 
-  fs.writeFileSync(path.join(DIST, 'sitemap.xml'), buildSitemap(routes), 'utf8')
+  fs.writeFileSync(path.join(DIST, 'sitemap.xml'), buildSitemap(sitemapEntries), 'utf8')
   fs.writeFileSync(path.join(DIST, 'robots.txt'), buildRobots(), 'utf8')
-  fs.writeFileSync(path.join(DIST, 'llms.txt'), buildLlmsTxt(), 'utf8')
-  fs.writeFileSync(path.join(DIST, 'llms-full.txt'), buildLlmsFullTxt(), 'utf8')
+  fs.writeFileSync(path.join(DIST, 'llms.txt'), buildLlmsTxt('zh'), 'utf8')
+  fs.writeFileSync(path.join(DIST, 'llms-full.txt'), buildLlmsFullTxt('zh'), 'utf8')
+  fs.mkdirSync(path.join(DIST, 'en'), { recursive: true })
+  fs.writeFileSync(path.join(DIST, 'en', 'llms.txt'), buildLlmsTxt('en'), 'utf8')
+  fs.writeFileSync(path.join(DIST, 'en', 'llms-full.txt'), buildLlmsFullTxt('en'), 'utf8')
+  setActiveLocale('zh')
 
   const seconds = ((Date.now() - startedAt) / 1000).toFixed(1)
-  console.log(`\n[prerender] ${routes.length} 个路由 → 静态 HTML，共 ${(totalBytes / 1024 / 1024).toFixed(1)} MB，用时 ${seconds}s`)
+  console.log(`\n[prerender] ${routes.length} 个路由（${LOCALES.length} 种语言）→ 静态 HTML，共 ${(totalBytes / 1024 / 1024).toFixed(1)} MB，用时 ${seconds}s`)
   console.log(`[prerender] 站点域名：${getSiteUrl()}`)
-  console.log('[prerender] 已生成：sitemap.xml、robots.txt、llms.txt、llms-full.txt、404.html')
+  console.log('[prerender] 已生成：sitemap.xml、robots.txt、llms.txt、llms-full.txt、en/llms.txt、en/llms-full.txt、404.html')
   if (errors.length) {
     console.error(`[prerender] ${errors.length} 个路由失败：`)
     for (const e of errors.slice(0, 10)) console.error(`  - ${e.path}: ${e.message}`)

@@ -1,34 +1,46 @@
 import { useEffect, useState } from 'react'
-import { Link, NavLink, useLocation } from 'react-router-dom'
+import { Link, NavLink, useLocation } from '../i18n/router'
+import { useNavigate as useRawNavigate } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import { CalendarDays, Menu, UserRound, X } from 'lucide-react'
+import { CalendarDays, Languages, Menu, UserRound, X } from 'lucide-react'
 import { Logo } from './Logo'
 import { useAppStore } from '../store/useAppStore'
 import { cn } from '../utils/format'
-
-const NAV_ITEMS = [
-  { to: '/play', label: '玩七巧板' },
-  { to: '/create', label: '创作工坊' },
-  { to: '/gallery', label: '作品图鉴' },
-  { to: '/learn', label: '七巧课堂' },
-]
+import { t } from '../i18n'
+import { displayNickname } from '../i18n/content'
+import { useLocale } from '../i18n/I18nProvider'
+import { LOCALE_META, switchLocalePath } from '../i18n/locale'
 
 export function Navbar() {
   const [open, setOpen] = useState(false)
   const location = useLocation()
+  const navigate = useRawNavigate()
+  const locale = useLocale()
   const nickname = useAppStore((s) => s.settings.nickname)
+  const nextLocale = locale === 'zh' ? 'en' : 'zh'
+
+  const navItems = [
+    { to: '/play', label: t('玩七巧板') },
+    { to: '/create', label: t('创作工坊') },
+    { to: '/gallery', label: t('作品图鉴') },
+    { to: '/learn', label: t('七巧课堂') },
+  ]
 
   useEffect(() => {
     setOpen(false)
   }, [location.pathname, location.search])
+
+  const switchLanguage = () => {
+    navigate(switchLocalePath(location.pathname, location.search, location.hash, nextLocale))
+  }
 
   return (
     <header className="sticky top-0 z-50 border-b border-line/70 bg-paper/85 backdrop-blur-xl">
       <div className="container-page flex h-[72px] items-center justify-between gap-4">
         <Logo />
 
-        <nav className="hidden items-center gap-1 rounded-full border border-line/80 bg-white/60 p-1 lg:flex" aria-label="主导航">
-          {NAV_ITEMS.map((item) => (
+        <nav className="hidden items-center gap-1 rounded-full border border-line/80 bg-white/60 p-1 lg:flex" aria-label={t('主导航')}>
+          {navItems.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
@@ -45,27 +57,37 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={switchLanguage}
+            className="inline-flex h-10 items-center gap-1.5 rounded-full border border-line-strong bg-white px-3 text-[12.5px] font-bold text-ink transition-all hover:-translate-y-0.5 hover:border-ink"
+            aria-label={t('切换语言')}
+            title={t('切换语言')}
+          >
+            <Languages size={15} className="text-brand-blue" />
+            <span>{LOCALE_META[nextLocale].short}</span>
+          </button>
           <Link
             to="/daily"
             className="hidden h-10 items-center gap-2 rounded-full border border-line-strong bg-white px-4 text-[13px] font-semibold text-ink transition-all hover:-translate-y-0.5 hover:border-ink sm:inline-flex"
           >
             <CalendarDays size={15} className="text-brand-orange" />
-            每日挑战
+            {t('每日挑战')}
           </Link>
           <Link
             to="/profile"
             className="group flex h-10 items-center gap-2 rounded-full border border-line-strong bg-white pl-1.5 pr-3.5 transition-all hover:-translate-y-0.5 hover:border-ink"
-            aria-label="个人中心"
+            aria-label={t('个人中心')}
           >
             <span className="flex h-7 w-7 items-center justify-center rounded-full bg-brand-blue/15 text-[12px] font-extrabold text-brand-blue">
-              {nickname.trim().slice(0, 1) || <UserRound size={14} />}
+              {displayNickname(nickname).slice(0, 1) || <UserRound size={14} />}
             </span>
-            <span className="hidden max-w-24 truncate text-[13px] font-semibold text-ink md:inline">{nickname || '个人中心'}</span>
+            <span className="hidden max-w-24 truncate text-[13px] font-semibold text-ink md:inline">{displayNickname(nickname)}</span>
           </Link>
           <button
             type="button"
             className="btn-icon lg:hidden"
-            aria-label={open ? '关闭菜单' : '打开菜单'}
+            aria-label={open ? t('关闭菜单') : t('打开菜单')}
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
           >
@@ -83,8 +105,8 @@ export function Navbar() {
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.18 }}
           >
-            <nav className="container-page flex flex-col gap-1.5" aria-label="移动端导航">
-              {NAV_ITEMS.map((item) => (
+            <nav className="container-page flex flex-col gap-1.5" aria-label={t('移动端导航')}>
+              {navItems.map((item) => (
                 <NavLink
                   key={item.to}
                   to={item.to}
@@ -109,7 +131,7 @@ export function Navbar() {
                 }
               >
                 <span className="inline-flex items-center gap-2">
-                  <CalendarDays size={17} className="text-brand-orange" /> 每日挑战
+                  <CalendarDays size={17} className="text-brand-orange" /> {t('每日挑战')}
                 </span>
                 <span className="text-xs font-medium opacity-50">→</span>
               </NavLink>

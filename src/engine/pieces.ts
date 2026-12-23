@@ -1,4 +1,5 @@
 import type { PieceId, PieceType, Point } from './types'
+import { pieceText } from '../i18n/content'
 
 export const PALETTE = {
   blue: '#5B8DEF',
@@ -38,8 +39,12 @@ export interface PieceDef {
 export const PIECE_DEFS: Record<PieceType, PieceDef> = {
   large_triangle: {
     type: 'large_triangle',
-    name: '大三角形',
-    shortName: '大三角',
+    get name() {
+      return pieceText('large_triangle', 'name')
+    },
+    get shortName() {
+      return pieceText('large_triangle', 'shortName')
+    },
     area: 4,
     local: [
       { x: -2, y: 0 },
@@ -47,12 +52,18 @@ export const PIECE_DEFS: Record<PieceType, PieceDef> = {
       { x: 0, y: 2 },
     ],
     color: PALETTE.blue,
-    formula: '两条直角边 2√2，斜边 4',
+    get formula() {
+      return pieceText('large_triangle', 'formula')
+    },
   },
   medium_triangle: {
     type: 'medium_triangle',
-    name: '中三角形',
-    shortName: '中三角',
+    get name() {
+      return pieceText('medium_triangle', 'name')
+    },
+    get shortName() {
+      return pieceText('medium_triangle', 'shortName')
+    },
     area: 2,
     local: [
       { x: -1, y: -1 },
@@ -60,12 +71,18 @@ export const PIECE_DEFS: Record<PieceType, PieceDef> = {
       { x: -1, y: 1 },
     ],
     color: PALETTE.green,
-    formula: '两条直角边 2，斜边 2√2',
+    get formula() {
+      return pieceText('medium_triangle', 'formula')
+    },
   },
   small_triangle: {
     type: 'small_triangle',
-    name: '小三角形',
-    shortName: '小三角',
+    get name() {
+      return pieceText('small_triangle', 'name')
+    },
+    get shortName() {
+      return pieceText('small_triangle', 'shortName')
+    },
     area: 1,
     local: [
       { x: -1, y: 0 },
@@ -73,12 +90,18 @@ export const PIECE_DEFS: Record<PieceType, PieceDef> = {
       { x: 0, y: 1 },
     ],
     color: PALETTE.yellow,
-    formula: '两条直角边 √2，斜边 2',
+    get formula() {
+      return pieceText('small_triangle', 'formula')
+    },
   },
   square: {
     type: 'square',
-    name: '正方形',
-    shortName: '正方形',
+    get name() {
+      return pieceText('square', 'name')
+    },
+    get shortName() {
+      return pieceText('square', 'shortName')
+    },
     area: 2,
     local: [
       { x: 0, y: -1 },
@@ -87,12 +110,18 @@ export const PIECE_DEFS: Record<PieceType, PieceDef> = {
       { x: -1, y: 0 },
     ],
     color: PALETTE.orange,
-    formula: '边长 √2',
+    get formula() {
+      return pieceText('square', 'formula')
+    },
   },
   parallelogram: {
     type: 'parallelogram',
-    name: '平行四边形',
-    shortName: '平行四边形',
+    get name() {
+      return pieceText('parallelogram', 'name')
+    },
+    get shortName() {
+      return pieceText('parallelogram', 'shortName')
+    },
     area: 2,
     local: [
       { x: -1.5, y: -0.5 },
@@ -101,17 +130,13 @@ export const PIECE_DEFS: Record<PieceType, PieceDef> = {
       { x: -0.5, y: 0.5 },
     ],
     color: PALETTE.sky,
-    formula: '边长 2 与 √2，高 1',
+    get formula() {
+      return pieceText('parallelogram', 'formula')
+    },
   },
 }
 
-export const PIECE_TYPES: PieceType[] = [
-  'large_triangle',
-  'medium_triangle',
-  'small_triangle',
-  'square',
-  'parallelogram',
-]
+export const PIECE_TYPES: PieceType[] = ['large_triangle', 'medium_triangle', 'small_triangle', 'square', 'parallelogram']
 
 export const STANDARD_PIECES: { id: PieceId; type: PieceType }[] = [
   { id: 'L1', type: 'large_triangle' },

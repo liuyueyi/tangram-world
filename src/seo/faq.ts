@@ -1,3 +1,6 @@
+import { getActiveLocale } from '../i18n/locale'
+import { FAQ_EN } from '../i18n/content'
+
 export interface FaqItem {
   q: string
   a: string
@@ -8,7 +11,7 @@ export interface FaqItem {
  * 同一份数据同时驱动：七巧课堂页面的可见 FAQ 区块、FAQPage 结构化数据、llms.txt。
  * 回答采用「先给结论、再补细节」的写法，便于生成式搜索引擎直接引用。
  */
-export const FAQ_ITEMS: FaqItem[] = [
+const RAW_FAQ_ITEMS: FaqItem[] = [
   {
     q: '七巧板是什么？',
     a: '七巧板（Tangram）是中国传统的平面拼图玩具，由七块板组成：两块大三角形、一块中三角形、两块小三角形、一块正方形和一块平行四边形。七块板可以严丝合缝拼成一个正方形，也能拼出成千上万种不同的图形。',
@@ -42,3 +45,12 @@ export const FAQ_ITEMS: FaqItem[] = [
     a: '不需要注册，也不用下载，浏览器打开即可游玩。闯关进度、星星、每日挑战记录和你的创作都保存在当前浏览器的本地存储中，不会上传到服务器；清除浏览器数据会同时清除本地进度。',
   },
 ]
+
+export const FAQ_ITEMS: FaqItem[] = RAW_FAQ_ITEMS.map((raw, index) => ({
+  get q() {
+    return getActiveLocale() === 'en' ? (FAQ_EN[index]?.q ?? raw.q) : raw.q
+  },
+  get a() {
+    return getActiveLocale() === 'en' ? (FAQ_EN[index]?.a ?? raw.a) : raw.a
+  },
+}))
