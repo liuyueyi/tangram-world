@@ -198,7 +198,9 @@ export async function handleApi(req: ApiRequest): Promise<ApiResponse> {
     const headers = req.headers || {}
     const cookies = parseCookies(getHeader(headers, 'cookie'))
     const secure = isSecureRequest(headers)
-    const user = await getSessionUser(cookies)
+    // providers 探测不依赖会话与数据库，确保登录配置接口在会话异常时也能返回
+    const isProvidersRoute = method === 'GET' && path === 'auth/providers'
+    const user = isProvidersRoute ? null : await getSessionUser(cookies)
 
     // ---------------------- 认证相关 ----------------------
     if (method === 'GET' && path === 'auth/providers') {

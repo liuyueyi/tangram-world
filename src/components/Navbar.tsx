@@ -17,7 +17,6 @@ export function Navbar() {
   const [userMenuOpen, setUserMenuOpen] = useState(false)
   const userMenuRef = useRef<HTMLDivElement | null>(null)
   const authUser = useAuthStore((s) => s.user)
-  const backendAvailable = useAuthStore((s) => s.backendAvailable)
   const openLoginModal = useAuthStore((s) => s.openLoginModal)
   const logoutAuth = useAuthStore((s) => s.logout)
   const location = useLocation()
@@ -148,15 +147,13 @@ export function Navbar() {
                 </span>
                 <span className="hidden max-w-24 truncate text-[13px] font-semibold text-ink md:inline">{displayNickname(nickname)}</span>
               </Link>
-              {backendAvailable && (
-                <button
-                  type="button"
-                  onClick={() => openLoginModal(location.pathname)}
-                  className="hidden h-10 items-center gap-1.5 rounded-full bg-ink px-4 text-[13px] font-bold text-white transition-all hover:-translate-y-0.5 sm:inline-flex"
-                >
-                  <LogIn size={14} /> {t('登录')}
-                </button>
-              )}
+              <button
+                type="button"
+                onClick={() => openLoginModal(location.pathname)}
+                className="hidden h-10 items-center gap-1.5 rounded-full bg-ink px-4 text-[13px] font-bold text-white transition-all hover:-translate-y-0.5 sm:inline-flex"
+              >
+                <LogIn size={14} /> {t('登录')}
+              </button>
             </>
           )}
           <button
@@ -223,18 +220,16 @@ export function Navbar() {
                   </button>
                 </div>
               ) : (
-                backendAvailable && (
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setOpen(false)
-                      openLoginModal(location.pathname)
-                    }}
-                    className="mt-2 flex w-full items-center justify-center gap-2 rounded-2xl bg-ink px-4 py-3.5 text-[15px] font-bold text-white"
-                  >
-                    <LogIn size={16} /> {t('登录 / 注册账号')}
-                  </button>
-                )
+                <button
+                  type="button"
+                  onClick={() => {
+                    setOpen(false)
+                    openLoginModal(location.pathname)
+                  }}
+                  className="mt-2 flex w-full items-center justify-center gap-2 rounded-2xl bg-ink px-4 py-3.5 text-[15px] font-bold text-white"
+                >
+                  <LogIn size={16} /> {t('登录 / 注册账号')}
+                </button>
               )}
             </nav>
           </motion.div>

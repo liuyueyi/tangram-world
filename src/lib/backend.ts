@@ -31,16 +31,20 @@ export async function apiRequest<T>(path: string, options: { method?: string; bo
   if (contentType.includes('application/json')) {
     data = (await response.json().catch(() => ({}))) as Record<string, unknown>
   } else {
-    // GitHub Pages 等纯静态托管没有 /api 接口
-    throw new ApiError(t('当前环境未连接在线数据库（纯静态托管不支持服务端接口）'), 'BACKEND_UNAVAILABLE', response.status || 503)
+    // 非 JSON 响应：纯静态托管 404、函数启动失败返回 HTML、或被平台权限拦截
+    let detail = t('接口返回非 JSON 响应（HTTP {p0}），服务端函数可能未正常启动', { p0: response.status })
+    if (response.status === 404) {
+      detail = t('接口 /api 返回 404，可能未部署到支持服务端函数的平台（如 GitHub Pages），或函数未构建成功')
+    } else if (response.status === 401 || response.status === 403) {
+      detail = t('接口访问被拦截（HTTP {p0}），请检查 Vercel Deployment Protection 权限设置或重新登录', { p0: response.status })
+    }
+    throw new ApiError(detail, 'BACKEND_UNAVAILABLE', response.status || 503)
   }
 
   if (!response.ok) {
-    throw new ApiError(
-      typeof data.error === 'string' ? t(data.error) : t('请求失败，请稍后重试'),
-      typeof data.code === 'string' ? data.code : 'HTTP_ERROR',
-      response.status,
-    )
+    const rawError = typeof data.error === 'string' ? data.error : ''
+    const baseMessage = rawError ? t(rawError) : t('请求失败，请稍后重试')
+    throw new ApiError(`${baseMessage}（HTTP ${response.status}）`, typeof data.code === 'string' ? data.code : 'HTTP_ERROR', response.status)
   }
   return data as T
 }

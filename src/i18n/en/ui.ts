@@ -827,4 +827,10 @@ export const EN_UI: Record<string, string> = {
   "接口不存在": "Endpoint not found.",
   "旋转与翻转": "Rotation & Flipping",
   "教学建议": "Teaching Tips",
+  "重试": "Retry",
+  "重试连接": "Retry connection",
+  "连接服务器失败": "Failed to connect to the server",
+  "接口返回非 JSON 响应（HTTP {p0}），服务端函数可能未正常启动": "API returned a non-JSON response (HTTP {p0}); the serverless function may not have started properly.",
+  "接口 /api 返回 404，可能未部署到支持服务端函数的平台（如 GitHub Pages），或函数未构建成功": "API /api returned 404. It may be hosted on a static-only platform (e.g. GitHub Pages), or the serverless function failed to build.",
+  "接口访问被拦截（HTTP {p0}），请检查 Vercel Deployment Protection 权限设置或重新登录": "API access was blocked (HTTP {p0}). Please check Vercel Deployment Protection settings or sign in again.",
 }

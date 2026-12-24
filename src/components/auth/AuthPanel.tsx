@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { AlertCircle, ArrowLeft, Check, Loader2, Mail, Sparkles } from 'lucide-react'
+import { AlertCircle, ArrowLeft, Check, Loader2, Mail, RefreshCw, Sparkles } from 'lucide-react'
 import { t } from '../../i18n'
 import { useAuthStore, type AuthUser } from '../../store/useAuthStore'
 import { cn } from '../../utils/format'
@@ -40,7 +40,18 @@ interface AuthPanelProps {
 }
 
 export function AuthPanel({ onSuccess, compact = false, initialError = null, titleAsH1 = false }: AuthPanelProps) {
-  const { providers, backendAvailable, sendEmailCode, verifyEmailCode, loginWithOAuth } = useAuthStore()
+  const { providers, backendAvailable, backendError, sendEmailCode, verifyEmailCode, loginWithOAuth, retryInit } = useAuthStore()
+  const authStatus = useAuthStore((s) => s.status)
+  const [retrying, setRetrying] = useState(false)
+
+  const handleRetry = async () => {
+    setRetrying(true)
+    try {
+      await retryInit()
+    } finally {
+      setRetrying(false)
+    }
+  }
 
   const [email, setEmail] = useState('')
   const [code, setCode] = useState('')
@@ -104,12 +115,27 @@ export function AuthPanel({ onSuccess, compact = false, initialError = null, tit
   }
 
   if (!backendAvailable) {
+    const isStaticHint = !backendError || backendError.includes('404') || backendError.includes('GitHub Pages')
     return (
       <div className="rounded-2xl bg-brand-orange/10 p-4 text-left text-[13px] leading-relaxed text-ink-soft">
         <p className="flex items-center gap-2 font-bold text-ink">
           <AlertCircle size={16} className="text-brand-orange" /> {t('在线账号服务暂未连接')}
         </p>
-        <p className="mt-1.5">{t('当前访问环境是纯静态托管（例如 GitHub Pages），没有运行数据库接口。请访问部署在 Vercel 上的版本使用在线登录与排行榜。')}</p>
+        {isStaticHint && (
+          <p className="mt-1.5">{t('当前访问环境是纯静态托管（例如 GitHub Pages），没有运行数据库接口。请访问部署在 Vercel 上的版本使用在线登录与排行榜。')}</p>
+        )}
+        {backendError && (
+          <p className="mt-2 rounded-xl bg-white/80 px-3 py-2 text-xs font-medium text-ink">{backendError}</p>
+        )}
+        <button
+          type="button"
+          onClick={() => void handleRetry()}
+          disabled={retrying || authStatus === 'loading'}
+          className="btn btn-outline mt-3 h-9 px-3.5 text-xs"
+        >
+          {retrying || authStatus === 'loading' ? <Loader2 size={14} className="animate-spin" /> : <RefreshCw size={14} />}
+          {t('重试连接')}
+        </button>
       </div>
     )
   }
@@ -136,6 +162,17 @@ export function AuthPanel({ onSuccess, compact = false, initialError = null, tit
         </p>
       </div>
 
+      {backendError && !error && (
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-brand-orange/10 px-3.5 py-2.5 text-left text-[13px] font-medium text-ink">
+          <span className="flex items-start gap-2">
+            <AlertCircle size={15} className="mt-0.5 shrink-0 text-brand-orange" />
+            <span>{backendError}</span>
+          </span>
+          <button type="button" onClick={() => void handleRetry()} disabled={retrying} className="inline-flex items-center gap-1 text-xs font-bold text-brand-orange hover:underline">
+            <RefreshCw size={12} /> {t('重试')}
+          </button>
+        </div>
+      )}
       {error && (
         <div className="mt-4 flex items-start gap-2 rounded-2xl bg-[#FDECEC] px-3.5 py-2.5 text-left text-[13px] font-medium text-[#C0392B]">
           <AlertCircle size={15} className="mt-0.5 shrink-0" />
