@@ -52,21 +52,21 @@ export function ScoreSubmitCard({ levelId, timeSeconds, moves, pieces }: ScoreSu
   if (!backendAvailable) return null
 
   return (
-    <div className="mt-5 rounded-[22px] border border-line bg-paper/80 p-4 text-left">
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center gap-2 text-[14px] font-extrabold text-ink">
-          <Trophy size={16} className="text-brand-yellow" style={{ color: '#D9A81E' }} />
+    <div className="mt-3 rounded-[18px] border border-line bg-paper/80 p-2.5 text-left">
+      <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
+        <div className="flex items-center gap-1.5 text-[13px] font-extrabold text-ink">
+          <Trophy size={14} style={{ color: '#D9A81E' }} />
           {t('本关排行榜')}
         </div>
-        <span className="text-[12px] font-semibold text-ink-soft">
+        <span className="text-[11.5px] font-semibold text-ink-soft">
           {t('本次')}：{formatLeaderboardTime(timeMs)} · {t('{p0} 步', { p0: moves })}
         </span>
       </div>
 
       {!result ? (
-        <div className="mt-3 space-y-2.5">
+        <div className="mt-2 space-y-2">
           {user ? (
-            <p className="text-[12.5px] text-ink-soft">
+            <p className="text-[12px] leading-relaxed text-ink-soft">
               {t('将以账号昵称「{p0}」提交成绩（已校验拼块解法，同名次只保留你的最好成绩）', { p0: user.nickname })}
             </p>
           ) : (
@@ -77,20 +77,20 @@ export function ScoreSubmitCard({ levelId, timeSeconds, moves, pieces }: ScoreSu
                   onChange={(e) => setNickname(e.target.value.slice(0, 14))}
                   placeholder={t('输入上榜昵称')}
                   maxLength={14}
-                  className="field h-10 flex-1 text-[13px]"
+                  className="field h-9 flex-1 text-[13px]"
                   aria-label={t('上榜昵称')}
                 />
                 <button
                   type="button"
                   disabled={busy}
                   onClick={() => void handleSubmit()}
-                  className="btn btn-primary h-10 shrink-0 px-4 text-[13px]"
+                  className="btn btn-primary h-9 shrink-0 px-3.5 text-[12.5px]"
                 >
-                  {busy ? <Loader2 size={15} className="animate-spin" /> : <Send size={14} />}
+                  {busy ? <Loader2 size={14} className="animate-spin" /> : <Send size={13} />}
                   {t('上榜')}
                 </button>
               </div>
-              <p className="mt-1.5 text-[11.5px] leading-relaxed text-muted">
+              <p className="mt-1 text-[11px] leading-relaxed text-muted">
                 {t('游客可直接上榜（会标注「游客」）。')}{' '}
                 <button type="button" onClick={() => openLoginModal()} className="font-semibold text-brand-blue hover:underline">
                   {t('登录账号')}
@@ -101,24 +101,24 @@ export function ScoreSubmitCard({ levelId, timeSeconds, moves, pieces }: ScoreSu
           )}
 
           {user && (
-            <button type="button" disabled={busy} onClick={() => void handleSubmit()} className="btn btn-primary h-10 w-full text-[13px]">
-              {busy ? <Loader2 size={15} className="animate-spin" /> : <Send size={14} />}
+            <button type="button" disabled={busy} onClick={() => void handleSubmit()} className="btn btn-primary h-9 w-full text-[12.5px]">
+              {busy ? <Loader2 size={14} className="animate-spin" /> : <Send size={13} />}
               {t('提交成绩上榜')}
             </button>
           )}
 
-          {error && <p className="text-[12px] font-medium text-[#C0392B]">{error}</p>}
+          {error && <p className="text-[11.5px] font-medium text-[#C0392B]">{error}</p>}
         </div>
       ) : (
-        <div className="mt-3 space-y-3">
-          <div className="flex flex-wrap items-center gap-2 rounded-2xl bg-brand-green/12 px-3 py-2 text-[12px] font-bold text-[#2E7D52]">
-            <Check size={15} />
+        <div className="mt-2 space-y-2">
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 rounded-xl bg-brand-green/12 px-2.5 py-1.5 text-[11.5px] font-bold text-[#2E7D52]">
+            <Check size={14} />
             <span>{t('成绩已上榜')}</span>
             <span className="font-semibold text-ink-soft">
               · {t('耗时榜第 {p0} 名', { p0: result.me?.timeRank ?? '-' })} · {t('步数榜第 {p0} 名', { p0: result.me?.movesRank ?? '-' })}
             </span>
           </div>
-          <LeaderboardTabs data={result} kind={kind} onChangeKind={setKind} limit={8} />
+          <LeaderboardTabs data={result} kind={kind} onChangeKind={setKind} limit={3} compact hideMyBest />
         </div>
       )}
     </div>

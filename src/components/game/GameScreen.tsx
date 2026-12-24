@@ -1354,101 +1354,124 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
       </Modal>
 
       {/* Completion modal */}
-      <Modal open={showComplete} onClose={() => setShowComplete(false)} className="max-w-lg text-center">
-        <div
-          className="mx-auto flex h-20 w-20 items-center justify-center rounded-full"
-          style={{
-            backgroundColor: tint,
-          }}
-        >
+      <Modal open={showComplete} onClose={() => setShowComplete(false)} className="max-w-lg text-center" compact>
+        <div className="flex items-center justify-center gap-3 text-left">
           <div
-            className="flex h-14 w-14 items-center justify-center rounded-full text-white"
+            className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full"
             style={{
-              backgroundColor: accent,
+              backgroundColor: tint,
             }}
           >
-            <Sparkles size={26} />
+            <div
+              className="flex h-9 w-9 items-center justify-center rounded-full text-white"
+              style={{
+                backgroundColor: accent,
+              }}
+            >
+              <Sparkles size={17} />
+            </div>
+          </div>
+          <div className="min-w-0">
+            <p className="text-[10.5px] font-bold uppercase tracking-[0.16em] text-muted">
+              {mode === 'campaign' ? t('关卡完成') : mode === 'daily' ? t('今日挑战完成') : t('挑战成功')}
+            </p>
+            <h2 className="text-[22px] font-extrabold leading-tight tracking-[-0.03em] text-ink">
+              {mode === 'campaign' ? t('拼好啦！') : mode === 'daily' ? t('今天也拼出来了！') : t('你还原了它！')}
+            </h2>
+            <p className="text-[12.5px] leading-snug text-ink-soft">「{title}」</p>
           </div>
         </div>
-        <p className="mt-5 text-xs font-bold uppercase tracking-[0.18em] text-muted">
-          {mode === 'campaign' ? t('关卡完成') : mode === 'daily' ? t('今日挑战完成') : t('挑战成功')}
-        </p>
-        <h2 className="mt-1.5 text-[28px] font-extrabold tracking-[-0.03em] text-ink">
-          {mode === 'campaign' ? t('拼好啦！') : mode === 'daily' ? t('今天也拼出来了！') : t('你还原了它！')}
-        </h2>
-        <p className="mt-1 text-[15px] text-ink-soft">「{title}」</p>
 
-        <div className="mt-4 flex items-center justify-center gap-1.5">
-          <Stars value={resultStars} size={30} />
+        <div className="mt-2 flex items-center justify-center gap-1.5">
+          <Stars value={resultStars} size={24} />
         </div>
-        <p className="mt-1 text-xs font-semibold text-muted">
+        <p className="mt-0.5 text-[11.5px] font-semibold text-muted">
           {resultStars === 3 ? t('无提示完成，空间感满分') : resultStars === 2 ? t('用了少量提示，依然很棒') : t('在提示的帮助下完成了挑战')}
         </p>
 
-        <div className="mt-6 grid grid-cols-3 gap-2.5">
-          <div className="rounded-2xl bg-paper px-3 py-3.5">
-            <div className="text-[11px] font-semibold text-muted">{t('用时')}</div>
-            <div className="mt-1 text-lg font-extrabold tabular-nums text-ink">{formatTime(elapsed)}</div>
+        <div className="mt-2.5 grid grid-cols-3 gap-2">
+          <div className="rounded-xl bg-paper px-2 py-2">
+            <div className="text-[10.5px] font-semibold text-muted">{t('用时')}</div>
+            <div className="mt-0.5 text-[15px] font-extrabold tabular-nums text-ink">{formatTime(elapsed)}</div>
           </div>
-          <div className="rounded-2xl bg-paper px-3 py-3.5">
-            <div className="text-[11px] font-semibold text-muted">{t('步数')}</div>
-            <div className="mt-1 text-lg font-extrabold tabular-nums text-ink">{moves}</div>
+          <div className="rounded-xl bg-paper px-2 py-2">
+            <div className="text-[10.5px] font-semibold text-muted">{t('步数')}</div>
+            <div className="mt-0.5 text-[15px] font-extrabold tabular-nums text-ink">{moves}</div>
           </div>
-          <div className="rounded-2xl bg-paper px-3 py-3.5">
-            <div className="text-[11px] font-semibold text-muted">{t('提示')}</div>
-            <div className="mt-1 text-lg font-extrabold tabular-nums text-ink">{hintsUsed}</div>
+          <div className="rounded-xl bg-paper px-2 py-2">
+            <div className="text-[10.5px] font-semibold text-muted">{t('提示')}</div>
+            <div className="mt-0.5 text-[15px] font-extrabold tabular-nums text-ink">{hintsUsed}</div>
           </div>
         </div>
         {level && !isChallenge && (
           <ScoreSubmitCard levelId={level.id} timeSeconds={elapsed} moves={moves} pieces={pieces} />
         )}
 
-        <div className="mt-6 flex flex-col gap-2.5">
+        <div className="mt-3.5 flex flex-col gap-2">
           {mode === 'campaign' && nextLevel && (
-            <button type="button" className="btn btn-primary w-full" onClick={() => navigate(`/play/${nextLevel.id}`)}>
+            <button type="button" className="btn btn-primary h-11 w-full text-[14px]" onClick={() => navigate(`/play/${nextLevel.id}`)}>
               {t('下一关 ·')} {nextLevel.title} <ArrowRight size={16} />
             </button>
           )}
           {mode === 'daily' && (
-            <button type="button" className="btn btn-primary w-full" onClick={handleDailyShare}>
+            <button type="button" className="btn btn-primary h-11 w-full text-[14px]" onClick={handleDailyShare}>
               {copied ? <Check size={16} /> : <Share2 size={16} />}
               {copied ? t('成绩已复制，去分享吧') : t('分享今日成绩')}
             </button>
           )}
           {mode === 'challenge' && (
             <>
-              <button type="button" className="btn btn-primary w-full" onClick={() => navigate('/create')}>
+              <button type="button" className="btn btn-primary h-11 w-full text-[14px]" onClick={() => navigate('/create')}>
                 <Pencil size={16} /> {t('我也要创作')}{' '}
               </button>
-              <button type="button" className="btn btn-outline w-full" onClick={handleChallengeShare}>
+              <button type="button" className="btn btn-outline h-11 w-full text-[14px]" onClick={handleChallengeShare}>
                 {copied ? <Check size={16} /> : <Copy size={16} />}
                 {copied ? t('挑战链接已复制') : t('复制挑战链接')}
               </button>
             </>
           )}
 
-          {!isChallenge && level && (
-            <button type="button" className="btn btn-outline w-full" onClick={() => navigate(`/create?from=${level.id}`)}>
-              <Pencil size={16} /> {t('修改这个图形')}{' '}
-            </button>
+          {!isChallenge && level && shareWork ? (
+            <div className="grid grid-cols-2 gap-2">
+              <button type="button" className="btn btn-outline btn-sm h-10 min-w-0 px-3 text-[13px]" onClick={() => navigate(`/create?from=${level.id}`)}>
+                <Pencil size={15} /> {t('修改这个图形')}{' '}
+              </button>
+              <button
+                type="button"
+                className="btn btn-outline btn-sm h-10 min-w-0 px-3 text-[13px]"
+                onClick={() => {
+                  setShowComplete(false)
+                  setPosterOpen(true)
+                }}
+              >
+                <ImageIcon size={15} /> {t('分享这一关')}
+              </button>
+            </div>
+          ) : (
+            <>
+              {!isChallenge && level && (
+                <button type="button" className="btn btn-outline btn-sm h-10 w-full text-[13px]" onClick={() => navigate(`/create?from=${level.id}`)}>
+                  <Pencil size={15} /> {t('修改这个图形')}{' '}
+                </button>
+              )}
+              {shareWork && (
+                <button
+                  type="button"
+                  className="btn btn-outline btn-sm h-10 w-full text-[13px]"
+                  onClick={() => {
+                    setShowComplete(false)
+                    setPosterOpen(true)
+                  }}
+                >
+                  <ImageIcon size={15} /> {isChallenge ? t('生成挑战分享图') : t('分享这一关')}
+                </button>
+              )}
+            </>
           )}
 
-          {shareWork && (
-            <button
-              type="button"
-              className="btn btn-outline w-full"
-              onClick={() => {
-                setShowComplete(false)
-                setPosterOpen(true)
-              }}
-            >
-              <ImageIcon size={16} /> {isChallenge ? t('生成挑战分享图') : t('分享这一关')}
-            </button>
-          )}
-
-          <div className="mt-1 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-[13px] font-semibold text-ink-soft">
+          <div className="mt-0.5 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-[12.5px] font-semibold text-ink-soft">
             <button type="button" className="inline-flex items-center gap-1.5 hover:text-ink" onClick={restart}>
-              <Play size={13} /> {t('再玩一次')}{' '}
+              <Play size={12} /> {t('再玩一次')}{' '}
             </button>
             {mode === 'campaign' && (
               <Link to={`/play/${level?.chapterId ?? 'geometry'}`} className="inline-flex items-center gap-1.5 hover:text-ink">

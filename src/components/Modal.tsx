@@ -11,9 +11,11 @@ interface ModalProps {
   className?: string
   /** hide the default close button */
   hideClose?: boolean
+  /** 更小的内边距与更高的最大高度，适合内容较多的弹窗 */
+  compact?: boolean
   labelledBy?: string
 }
-export function Modal({ open, onClose, children, className, hideClose = false, labelledBy }: ModalProps) {
+export function Modal({ open, onClose, children, className, hideClose = false, compact = false, labelledBy }: ModalProps) {
   useEffect(() => {
     if (!open) return
     const onKey = (e: KeyboardEvent) => {
@@ -52,7 +54,8 @@ export function Modal({ open, onClose, children, className, hideClose = false, l
             aria-modal="true"
             aria-labelledby={labelledBy}
             className={cn(
-              'relative z-10 max-h-[92vh] w-full overflow-y-auto rounded-[32px] bg-white p-6 shadow-lift sm:p-8',
+              'relative z-10 w-full overflow-y-auto rounded-[28px] bg-white shadow-lift sm:rounded-[32px]',
+              compact ? 'max-h-[94vh] p-4 sm:p-5' : 'max-h-[92vh] p-6 sm:p-8',
               !className?.includes('max-w-') && 'max-w-lg',
               className,
             )}
