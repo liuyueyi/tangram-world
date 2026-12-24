@@ -23,6 +23,7 @@ import {
   RotateCw,
   Share2,
   Sparkles,
+  Trophy,
   Undo2,
   Redo2,
 } from 'lucide-react'
@@ -51,6 +52,8 @@ import { buildChallengeUrl, centerSharedPieces, copyText } from '../../utils/sha
 import { playSound } from '../../utils/sound'
 import { Modal } from '../Modal'
 import { MobileBoard } from './MobileBoard'
+import { LeaderboardModal } from '../leaderboard/LeaderboardModal'
+import { ScoreSubmitCard } from '../leaderboard/ScoreSubmitCard'
 import { SharePosterModal } from '../SharePosterModal'
 import type { PosterWork } from '../../utils/sharePoster'
 import { Silhouette } from '../Silhouette'
@@ -178,6 +181,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
   const [showGrid, setShowGrid] = useState(settings.showGrid)
   const [copied, setCopied] = useState(false)
   const [posterOpen, setPosterOpen] = useState(false)
+  const [leaderboardOpen, setLeaderboardOpen] = useState(false)
   const [silhouetteZoom, setSilhouetteZoom] = useState(false)
   const [isCompact, setIsCompact] = useState(false)
   const [lockedIds, setLockedIds] = useState<Set<PieceId>>(() => new Set())
@@ -901,6 +905,17 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
                 <Lightbulb size={15} /> {t('提示')}
                 {hintLevel > 0 && <span className="rounded-full bg-white/70 px-1 text-[10px] font-extrabold">{hintLevel}/3</span>}
               </button>
+              {level && !isChallenge && (
+                <button
+                  type="button"
+                  onClick={() => setLeaderboardOpen(true)}
+                  className="mobile-tool-btn"
+                  aria-label={t('查看排行榜')}
+                  title={t('查看排行榜')}
+                >
+                  <Trophy size={16} />
+                </button>
+              )}
             </div>
           </div>
         </div>
@@ -1082,6 +1097,17 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
               >
                 <Grid3X3 size={14} />
               </button>
+              {!isChallenge && level && (
+                <button
+                  type="button"
+                  onClick={() => setLeaderboardOpen(true)}
+                  className="btn-icon h-8 w-8"
+                  aria-label={t('查看排行榜')}
+                  title={t('查看排行榜')}
+                >
+                  <Trophy size={14} className="text-[#D9A81E]" />
+                </button>
+              )}
             </div>
           </div>
 
@@ -1310,6 +1336,10 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
       </div>
       )}
 
+      {level && !isChallenge && (
+        <LeaderboardModal open={leaderboardOpen} onClose={() => setLeaderboardOpen(false)} level={level} />
+      )}
+
       {/* 目标剪影放大查看 */}
       <Modal open={silhouetteZoom} onClose={() => setSilhouetteZoom(false)} className="max-w-sm text-center">
         <p className="text-xs font-bold uppercase tracking-[0.16em] text-muted">{t('目标剪影')}</p>
@@ -1324,7 +1354,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
       </Modal>
 
       {/* Completion modal */}
-      <Modal open={showComplete} onClose={() => setShowComplete(false)} className="max-w-md text-center">
+      <Modal open={showComplete} onClose={() => setShowComplete(false)} className="max-w-lg text-center">
         <div
           className="mx-auto flex h-20 w-20 items-center justify-center rounded-full"
           style={{
@@ -1369,6 +1399,9 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
             <div className="mt-1 text-lg font-extrabold tabular-nums text-ink">{hintsUsed}</div>
           </div>
         </div>
+        {level && !isChallenge && (
+          <ScoreSubmitCard levelId={level.id} timeSeconds={elapsed} moves={moves} pieces={pieces} />
+        )}
 
         <div className="mt-6 flex flex-col gap-2.5">
           {mode === 'campaign' && nextLevel && (

@@ -1,0 +1,65 @@
+import { t } from '../i18n'
+
+const basePrefix = (import.meta.env?.BASE_URL || '/').replace(/\/+$/, '')
+export const API_BASE = `${basePrefix}/api`
+
+export class ApiError extends Error {
+  code: string
+  status: number
+  constructor(message: string, code = 'UNKNOWN', status = 500) {
+    super(message)
+    this.code = code
+    this.status = status
+  }
+}
+
+export async function apiRequest<T>(path: string, options: { method?: string; body?: unknown } = {}): Promise<T> {
+  let response: Response
+  try {
+    response = await fetch(`${API_BASE}${path}`, {
+      method: options.method || 'GET',
+      credentials: 'include',
+      headers: options.body !== undefined ? { 'Content-Type': 'application/json' } : undefined,
+      body: options.body !== undefined ? JSON.stringify(options.body) : undefined,
+    })
+  } catch {
+    throw new ApiError(t('网络连接失败，请检查网络后重试'), 'NETWORK_ERROR', 0)
+  }
+
+  const contentType = response.headers.get('content-type') || ''
+  let data: Record<string, unknown> = {}
+  if (contentType.includes('application/json')) {
+    data = (await response.json().catch(() => ({}))) as Record<string, unknown>
+  } else {
+    // GitHub Pages 等纯静态托管没有 /api 接口
+    throw new ApiError(t('当前环境未连接在线数据库（纯静态托管不支持服务端接口）'), 'BACKEND_UNAVAILABLE', response.status || 503)
+  }
+
+  if (!response.ok) {
+    throw new ApiError(
+      typeof data.error === 'string' ? t(data.error) : t('请求失败，请稍后重试'),
+      typeof data.code === 'string' ? data.code : 'HTTP_ERROR',
+      response.status,
+    )
+  }
+  return data as T
+}
+
+const GUEST_STORAGE_KEY = 'tangram-guest-id'
+
+/** 获取或创建稳定的游客标识，用于游客成绩归属 */
+export function getGuestId(): string {
+  try {
+    const existing = window.localStorage.getItem(GUEST_STORAGE_KEY)
+    if (existing && /^[A-Za-z0-9_-]{6,64}$/.test(existing)) return existing
+    const generated = (typeof crypto !== 'undefined' && crypto.randomUUID ? crypto.randomUUID() : Math.random().toString(36).slice(2)).replace(/-/g, '')
+    window.localStorage.setItem(GUEST_STORAGE_KEY, generated)
+    return generated
+  } catch {
+    return 'guest_fallback_' + Math.random().toString(36).slice(2, 10)
+  }
+}
+
+export function oauthLoginUrl(provider: 'google' | 'github', nextPath: string): string {
+  return `${API_BASE}/auth/oauth/${provider}?next=${encodeURIComponent(nextPath)}`
+}

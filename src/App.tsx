@@ -4,6 +4,7 @@ import { ArrowLeft, Compass, Home } from 'lucide-react'
 import { Navbar } from './components/Navbar'
 import { Footer } from './components/Footer'
 import { SeoManager } from './components/SeoManager'
+import { AuthBootstrap } from './components/auth/AuthBootstrap'
 import { RingMotif } from './components/RingMotif'
 import { I18nProvider } from './i18n/I18nProvider'
 import { Link } from './i18n/router'
@@ -19,6 +20,8 @@ import { WorkDetailPage } from './pages/WorkDetailPage'
 import { ChallengePage } from './pages/ChallengePage'
 import { LearnPage } from './pages/LearnPage'
 import { ProfilePage } from './pages/ProfilePage'
+import { LoginPage } from './pages/LoginPage'
+import { LeaderboardPage } from './pages/LeaderboardPage'
 
 /** 游戏进行中的沉浸式页面：不显示页脚，让注意力留在拼图上 */
 const IMMERSIVE_PATTERN = /^\/(play\/[^/]+|daily|challenge)\/?$/
@@ -82,6 +85,7 @@ function AppShell() {
         {t('跳到主要内容')}
       </a>
       <Navbar />
+      <AuthBootstrap />
       <main id="main-content" className="flex-1">
         <Outlet />
       </main>
@@ -102,6 +106,8 @@ function routeChildren() {
     <Route key="challenge" path="challenge" element={<ChallengePage />} />,
     <Route key="learn" path="learn" element={<LearnPage />} />,
     <Route key="profile" path="profile" element={<ProfilePage />} />,
+    <Route key="login" path="login" element={<LoginPage />} />,
+    <Route key="leaderboard" path="leaderboard" element={<LeaderboardPage />} />,
     <Route key="notfound" path="*" element={<NotFoundPage />} />,
   ]
 }

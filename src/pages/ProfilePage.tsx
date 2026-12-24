@@ -15,6 +15,8 @@ import {
   Info,
   Library,
   Lock,
+  LogIn,
+  LogOut,
   Medal,
   Palette,
   Pencil,
@@ -43,6 +45,7 @@ import { Silhouette } from '../components/Silhouette'
 import { Stars } from '../components/Stars'
 import { Modal } from '../components/Modal'
 import { RingMotif } from '../components/RingMotif'
+import { useAuthStore } from '../store/useAuthStore'
 const TABS = [
   {
     id: 'works',
@@ -207,6 +210,16 @@ export function ProfilePage() {
   const toggleFavorite = useAppStore((s) => s.toggleFavorite)
   const updateSettings = useAppStore((s) => s.updateSettings)
   const resetProgress = useAppStore((s) => s.resetProgress)
+  const authUser = useAuthStore((s) => s.user)
+  const backendAvailable = useAuthStore((s) => s.backendAvailable)
+  const openLoginModal = useAuthStore((s) => s.openLoginModal)
+  const logoutAuth = useAuthStore((s) => s.logout)
+  const updateAuthNickname = useAuthStore((s) => s.updateNickname)
+  const [accountNickname, setAccountNickname] = useState('')
+  const [accountBusy, setAccountBusy] = useState(false)
+  useEffect(() => {
+    if (authUser) setAccountNickname(authUser.nickname)
+  }, [authUser])
   const tabParam = params.get('tab')
   const activeTab: TabId = TABS.some((t) => t.id === tabParam) ? (tabParam as TabId) : 'works'
   const [toast, setToast] = useState<string | null>(null)
@@ -312,8 +325,11 @@ export function ProfilePage() {
         <div className="container-page relative pt-10 sm:pt-14">
           <div className="flex flex-col gap-7 lg:flex-row lg:items-end lg:justify-between">
             <div className="flex items-center gap-5">
-              <div className="relative flex h-20 w-20 shrink-0 items-center justify-center rounded-[28px] bg-ink text-[32px] font-extrabold text-white shadow-lift sm:h-24 sm:w-24">
-                {displayNickname(settings.nickname).slice(0, 1) || <UserRound size={32} />}
+              <div
+                className="relative flex h-20 w-20 shrink-0 items-center justify-center rounded-[28px] text-[32px] font-extrabold text-white shadow-lift sm:h-24 sm:w-24"
+                style={{ backgroundColor: authUser ? authUser.avatarColor : '#20242E' }}
+              >
+                {(authUser ? authUser.nickname : displayNickname(settings.nickname)).slice(0, 1) || <UserRound size={32} />}
                 <span className="absolute -bottom-1.5 -right-1.5 flex h-8 w-8 items-center justify-center rounded-full border-4 border-paper bg-brand-yellow text-ink">
                   <Star size={13} fill="currentColor" />
                 </span>
@@ -323,12 +339,35 @@ export function ProfilePage() {
                   <span className="h-2 w-2 rounded-full bg-brand-blue" /> {t('My Space · 个人中心')}{' '}
                 </span>
                 <h1 className="mt-2.5 text-[34px] font-extrabold leading-tight tracking-[-0.03em] text-ink sm:text-[42px]">
-                  {displayNickname(settings.nickname)}
+                  {authUser ? authUser.nickname : displayNickname(settings.nickname)}
                 </h1>
                 <p className="mt-2 inline-flex flex-wrap items-center gap-2 text-[13px] font-medium text-muted">
-                  <span className="rounded-full bg-white px-3 py-1 font-semibold text-ink-soft shadow-soft">{t('本地玩家')}</span>
-                  {t('无需注册 · 进度只保存在这台设备上')}{' '}
+                  <span className="rounded-full bg-white px-3 py-1 font-semibold text-ink-soft shadow-soft">
+                    {authUser ? t('云端账号') : t('本地玩家')}
+                  </span>
+                  {authUser ? authUser.email || t('已连接排行榜账号') : t('进度保存在本机 · 登录后使用账号昵称上榜')}{' '}
                 </p>
+                <div className="mt-3 flex flex-wrap items-center gap-2">
+                  {authUser ? (
+                    <button
+                      type="button"
+                      onClick={() => void logoutAuth()}
+                      className="inline-flex h-9 items-center gap-1.5 rounded-full border border-line-strong bg-white px-3.5 text-[12.5px] font-semibold text-ink-soft transition hover:border-ink hover:text-ink"
+                    >
+                      <LogOut size={13} /> {t('退出登录')}
+                    </button>
+                  ) : (
+                    backendAvailable && (
+                      <button
+                        type="button"
+                        onClick={() => openLoginModal()}
+                        className="inline-flex h-9 items-center gap-1.5 rounded-full bg-ink px-4 text-[12.5px] font-bold text-white transition hover:-translate-y-0.5"
+                      >
+                        <LogIn size={13} /> {t('登录 / 注册账号')}
+                      </button>
+                    )
+                  )}
+                </div>
               </div>
             </div>
 
@@ -833,6 +872,70 @@ export function ProfilePage() {
         {activeTab === 'settings' && (
           <div className="grid gap-5 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
             <div className="space-y-5">
+              {/* 云端账号 */}
+              <section className="rounded-[28px] border border-line bg-white p-6 shadow-soft sm:p-7">
+                <div className="flex items-center justify-between">
+                  <h3 className="text-[17px] font-extrabold tracking-[-0.01em] text-ink">{t('账号与排行榜')}</h3>
+                  <span
+                    className={cn(
+                      'rounded-full px-2.5 py-1 text-[11px] font-bold',
+                      authUser ? 'bg-brand-green/15 text-[#2E7D52]' : 'bg-paper-deep text-muted',
+                    )}
+                  >
+                    {authUser ? t('已登录') : t('未登录')}
+                  </span>
+                </div>
+                {authUser ? (
+                  <div className="mt-4 space-y-3">
+                    <p className="text-[12.5px] text-ink-soft">
+                      {t('绑定邮箱')}{authUser.email ? `：${authUser.email}` : t('：第三方账号')}
+                    </p>
+                    <div>
+                      <label className="text-[12px] font-bold text-ink-soft">{t('排行榜昵称')}</label>
+                      <div className="mt-1.5 flex items-center gap-2">
+                        <input
+                          value={accountNickname}
+                          onChange={(e) => setAccountNickname(e.target.value.slice(0, 14))}
+                          maxLength={14}
+                          className="field h-10"
+                          aria-label={t('排行榜昵称')}
+                        />
+                        <button
+                          type="button"
+                          disabled={accountBusy || !accountNickname.trim() || accountNickname.trim() === authUser.nickname}
+                          onClick={async () => {
+                            setAccountBusy(true)
+                            try {
+                              await updateAuthNickname(accountNickname.trim())
+                              setToast(t('昵称已更新，排行榜同步刷新'))
+                            } catch (err) {
+                              setToast(err instanceof Error ? err.message : t('修改失败，请稍后重试'))
+                            } finally {
+                              setAccountBusy(false)
+                            }
+                          }}
+                          className="btn btn-primary h-10 shrink-0 px-4 text-[12.5px]"
+                        >
+                          {t('保存')}
+                        </button>
+                      </div>
+                    </div>
+                    <p className="text-[12px] leading-relaxed text-muted">{t('修改后你在排行榜上的历史成绩昵称也会一并更新。闯关进度与本地作品仍保存在当前浏览器。')}</p>
+                  </div>
+                ) : (
+                  <div className="mt-3">
+                    <p className="text-[13px] leading-relaxed text-muted">
+                      {t('登录后可用专属昵称登上各关卡排行榜；游客上榜的成绩在你登录后也会自动合并到账号名下。')}
+                    </p>
+                    {backendAvailable && (
+                      <button type="button" onClick={() => openLoginModal()} className="btn btn-primary btn-sm mt-4">
+                        <LogIn size={14} /> {t('立即登录 / 注册')}
+                      </button>
+                    )}
+                  </div>
+                )}
+              </section>
+
               {/* 个人资料 */}
               <section className="rounded-[28px] border border-line bg-white p-6 shadow-soft sm:p-7">
                 <h3 className="text-[17px] font-extrabold tracking-[-0.01em] text-ink">{t('个人资料')}</h3>
@@ -925,7 +1028,7 @@ export function ProfilePage() {
               <section className="rounded-[28px] border border-line bg-white p-6 shadow-soft sm:p-7">
                 <h3 className="text-[17px] font-extrabold tracking-[-0.01em] text-ink">{t('本地数据')}</h3>
                 <p className="mt-1 text-[13px] leading-relaxed text-muted">
-                  {t('七巧世界无需注册，闯关进度、作品、收藏与设置都保存在当前浏览器的本地存储中，不会上传到服务器。')}{' '}
+                  {authUser ? t('闯关进度、作品、收藏与设置仍保存在当前浏览器本地；排行榜成绩和你的昵称保存在云端数据库。') : t('闯关进度、作品、收藏与设置保存在当前浏览器本地；只有你主动提交排行榜成绩时，相关成绩与昵称才会上传到云端。')}{' '}
                 </p>
                 <div className="mt-5 grid grid-cols-2 gap-3">
                   {[

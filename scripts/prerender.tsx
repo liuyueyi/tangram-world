@@ -61,8 +61,10 @@ function buildRoutes(locale: Locale): RouteDef[] {
   for (const work of OFFICIAL_WORKS) add(`/gallery/${work.id}`, '0.7', 'monthly')
   add('/create', '0.7', 'monthly')
   add('/daily', '0.6', 'daily')
+  add('/leaderboard', '0.8', 'daily')
   // 以下页面参与预渲染，但 robots 为 noindex，不进入 sitemap
   add('/profile', '0.2', 'monthly')
+  add('/login', '0.2', 'monthly')
   add('/challenge', '0.2', 'monthly')
   return routes
 }

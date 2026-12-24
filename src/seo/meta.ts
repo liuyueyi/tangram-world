@@ -617,6 +617,38 @@ function challengeSeo(locale: Locale): SeoMeta {
   })
 }
 
+function leaderboardSeo(locale: Locale): SeoMeta {
+  const en = locale === 'en'
+  return build(locale, '/leaderboard', {
+    title: en ? 'Leaderboard: fastest times and fewest moves for every level | Tangram World' : '排行榜：各关卡最快耗时与最少步数榜单 | 七巧世界',
+    description: en
+      ? 'Compete on per-level tangram leaderboards for fastest completion time and fewest moves. Verified placements, signed-in and guest entries.'
+      : '挑战每一关七巧板的耗时榜与步数榜：用时越短、步数越少排名越靠前，所有成绩经服务端解法校验，支持登录或游客昵称上榜。',
+    ogType: 'website',
+    keywords: en ? 'tangram leaderboard,tangram speedrun,puzzle ranking' : '七巧板排行榜,拼图耗时榜,最少步数榜',
+    jsonLd: [
+      webPageNode(
+        locale,
+        '/leaderboard',
+        en ? 'Leaderboard' : '排行榜',
+        en ? 'Fastest times and fewest moves per tangram level' : '各关卡最快耗时与最少步数榜单',
+      ),
+    ],
+  })
+}
+
+function loginSeo(locale: Locale): SeoMeta {
+  const en = locale === 'en'
+  return build(locale, '/login', {
+    title: en ? 'Sign in | Tangram World' : '登录 / 注册账号 | 七巧世界',
+    description: en ? 'Sign in with email verification code, Google or GitHub to appear on the leaderboard with your nickname.' : '使用邮箱验证码或 Google、GitHub 登录七巧世界，以专属昵称登上排行榜。',
+    robots: NOINDEX,
+    ogType: 'website',
+    keywords: en ? 'tangram login' : '七巧世界登录',
+    jsonLd: [webPageNode(locale, '/login', en ? 'Sign in' : '登录七巧世界', en ? 'Sign in to Tangram World' : '登录七巧世界账号')],
+  })
+}
+
 export function notFoundSeo(basePath = '/404', locale: Locale = getActiveLocale()): SeoMeta {
   const en = locale === 'en'
   return build(locale, basePath, {
@@ -645,6 +677,8 @@ export function resolveSeo(rawPathname: string, localeArg?: Locale): SeoMeta {
   if (pathname === '/create') return createSeo(locale)
   if (pathname === '/daily') return dailySeo(locale)
   if (pathname === '/profile') return profileSeo(locale)
+  if (pathname === '/leaderboard') return leaderboardSeo(locale)
+  if (pathname === '/login') return loginSeo(locale)
   if (pathname === '/challenge') return challengeSeo(locale)
 
   const playMatch = /^\/play\/([^/]+)$/.exec(pathname)

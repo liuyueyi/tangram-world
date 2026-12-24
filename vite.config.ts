@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
+import { localApiPlugin } from './scripts/vite-api-plugin'
 
 /**
  * 部署适配：
@@ -15,7 +16,7 @@ const siteUrl =
 
 export default defineConfig({
   base,
-  plugins: [react(), tailwindcss()],
+  plugins: [react(), tailwindcss(), localApiPlugin()],
   define: {
     // 正式域名在构建时注入，供 canonical / og:url / JSON-LD / sitemap / llms.txt 使用
     __SITE_URL__: JSON.stringify(siteUrl),
