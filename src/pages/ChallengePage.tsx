@@ -1,15 +1,37 @@
 import { t } from '../i18n'
-import { useMemo } from 'react'
+import { useEffect, useMemo } from 'react'
 import { Link, useSearchParams } from '../i18n/router'
 import { ArrowLeft, Images } from 'lucide-react'
 import { GameScreen } from '../components/game/GameScreen'
 import { useAppStore } from '../store/useAppStore'
 import { centerSharedPieces, decodeWork, encodeWork } from '../utils/share'
+import { trackCommunityPlay } from '../lib/worksApi'
+import { dateKey } from '../utils/format'
+
+const WORK_ID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
+
 export function ChallengePage() {
   const [params] = useSearchParams()
   const encoded = params.get('work') ?? ''
+  const wid = params.get('wid') ?? ''
+  const fromExplore = params.get('from') === 'explore' || WORK_ID_PATTERN.test(wid)
   const works = useAppStore((s) => s.works)
   const decoded = useMemo(() => (encoded ? decodeWork(encoded) : null), [encoded])
+
+  // 来自剪影广场的挑战：进入时上报一次挑战次数（服务端按玩家每天去重）
+  useEffect(() => {
+    if (!WORK_ID_PATTERN.test(wid)) return
+    const key = `tangram-community-played-${wid}-${dateKey()}`
+    try {
+      if (sessionStorage.getItem(key)) return
+      sessionStorage.setItem(key, '1')
+    } catch {
+      // sessionStorage 不可用时直接上报，由服务端去重
+    }
+    trackCommunityPlay(wid).catch(() => {
+      // 统计失败不影响挑战体验
+    })
+  }, [wid])
 
   // 如果这条挑战链接正好对应本地的某件作品，就使用本地记录（保留作者身份与挑战次数）
   const work = useMemo(() => {
@@ -42,23 +64,32 @@ export function ChallengePage() {
   return (
     <div>
       <div className="container-page pt-4">
-        <Link to="/gallery" className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted hover:text-ink">
-          <ArrowLeft size={14} /> {t('返回作品图鉴')}{' '}
+        <Link
+          to={fromExplore ? '/explore' : '/gallery'}
+          className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted hover:text-ink"
+        >
+          <ArrowLeft size={14} /> {fromExplore ? t('返回剪影广场') : t('返回作品图鉴')}{' '}
         </Link>
       </div>
       <GameScreen
         key={work.id}
         mode="challenge"
         work={work}
+        backTo={fromExplore ? '/explore' : undefined}
         crumbs={[
           {
             name: t('首页'),
             to: '/',
           },
-          {
-            name: t('作品图鉴'),
-            to: '/gallery',
-          },
+          fromExplore
+            ? {
+                name: t('剪影广场'),
+                to: '/explore',
+              }
+            : {
+                name: t('作品图鉴'),
+                to: '/gallery',
+              },
           {
             name: work.title,
           },

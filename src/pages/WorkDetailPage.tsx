@@ -1,7 +1,7 @@
 import { t } from '../i18n'
 import { useMemo, useState } from 'react'
 import { Link, useNavigate, useParams } from '../i18n/router'
-import { ArrowLeft, ArrowRight, Check, Copy, Eye, Heart, Image as ImageIcon, Palette, Pencil, Play, Share2, Sparkles, Trash2 } from 'lucide-react'
+import { ArrowLeft, ArrowRight, Check, Copy, Eye, Globe2, Heart, Image as ImageIcon, Palette, Pencil, Play, Share2, Sparkles, Trash2 } from 'lucide-react'
 import { OFFICIAL_WORKS } from '../data/presets'
 import { categoryStyle } from '../data/styles'
 import { authorLabel, categoryLabel } from '../i18n/content'
@@ -14,6 +14,7 @@ import { Silhouette } from '../components/Silhouette'
 import { DifficultyDots } from '../components/Stars'
 import { Modal } from '../components/Modal'
 import { SharePosterModal } from '../components/SharePosterModal'
+import { CommunityPublishModal } from '../components/CommunityPublishModal'
 import { RingMotif } from '../components/RingMotif'
 export function WorkDetailPage() {
   const { workId } = useParams()
@@ -30,6 +31,7 @@ export function WorkDetailPage() {
   const [copied, setCopied] = useState(false)
   const [deleteOpen, setDeleteOpen] = useState(false)
   const [posterOpen, setPosterOpen] = useState(false)
+  const [communityOpen, setCommunityOpen] = useState(false)
   const related = useMemo(() => {
     if (!work) return []
     const all = [...OFFICIAL_WORKS, ...works]
@@ -260,6 +262,9 @@ export function WorkDetailPage() {
               <Link to={`/create?work=${work.id}`} className="btn btn-soft btn-sm">
                 <Pencil size={14} /> {t('编辑作品')}{' '}
               </Link>
+              <button type="button" onClick={() => setCommunityOpen(true)} className="btn btn-soft btn-sm">
+                <Globe2 size={14} /> {t('发布到剪影广场')}{' '}
+              </button>
               <button type="button" onClick={() => setDeleteOpen(true)} className="btn btn-soft btn-sm text-brand-orange hover:bg-brand-orange/10">
                 <Trash2 size={14} /> {t('删除作品')}{' '}
               </button>
@@ -352,6 +357,7 @@ export function WorkDetailPage() {
       )}
 
       <SharePosterModal open={posterOpen} onClose={() => setPosterOpen(false)} work={work} />
+      <CommunityPublishModal open={communityOpen} onClose={() => setCommunityOpen(false)} work={work} />
 
       <Modal open={deleteOpen} onClose={() => setDeleteOpen(false)} className="max-w-sm text-center">
         <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-brand-orange/12 text-brand-orange">

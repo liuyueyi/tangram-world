@@ -27,12 +27,12 @@ export function LogoMark({ size = 40 }: { size?: number }) {
 export function Logo({ inverse = false, compact = false, className }: LogoProps) {
   const locale = useLocale()
   return (
-    <Link to="/" className={cn('group inline-flex items-center gap-3', className)} aria-label={`${t('七巧世界')} · ${t('首页')}`}>
+    <Link to="/" className={cn('group inline-flex shrink-0 items-center gap-3', className)} aria-label={`${t('七巧世界')} · ${t('首页')}`}>
       <span className="transition-transform duration-500 group-hover:rotate-[-8deg]">
         <LogoMark size={40} />
       </span>
       {!compact && (
-        <span className="flex flex-col leading-none">
+        <span className="flex flex-col whitespace-nowrap leading-none">
           <span className={cn('text-[19px] font-extrabold tracking-[-0.03em]', inverse ? 'text-white' : 'text-ink')}>
             {locale === 'en' ? 'Tangram World' : '七巧世界'}
           </span>

@@ -21,6 +21,10 @@ const getColumns = () => [
         to: '/create',
       },
       {
+        label: '剪影广场',
+        to: '/explore',
+      },
+      {
         label: '作品图鉴',
         to: '/gallery',
       },

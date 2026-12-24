@@ -7,6 +7,7 @@ import {
   ChevronLeft,
   Download,
   FlipHorizontal2,
+  Globe2,
   Grid3X3,
   Hand,
   Layers,
@@ -44,6 +45,7 @@ import { useAppStore } from '../store/useAppStore'
 import { cn, clamp } from '../utils/format'
 import { exportPiecesAsPng } from '../utils/exportImage'
 import { SharePosterModal } from '../components/SharePosterModal'
+import { CommunityPublishModal } from '../components/CommunityPublishModal'
 import { Breadcrumbs } from '../components/Breadcrumbs'
 const GRID = 0.5
 const SNAP_THRESHOLD = 0.2
@@ -276,6 +278,8 @@ export function CreatePage() {
   const [editingWorkId, setEditingWorkId] = useState<string | null>(initial.editingWorkId)
   const [shareWork, setShareWork] = useState<WorkRecord | null>(null)
   const [posterOpen, setPosterOpen] = useState(false)
+  const [communityWork, setCommunityWork] = useState<WorkRecord | null>(null)
+  const [communityOpen, setCommunityOpen] = useState(false)
   const [toast, setToast] = useState<{
     text: string
     tone?: 'ok' | 'warn'
@@ -838,6 +842,11 @@ export function CreatePage() {
     setShareWork(work)
     setPosterOpen(true)
   }
+  const handlePublishCommunity = () => {
+    const work = handleSave(true)
+    setCommunityWork(work)
+    setCommunityOpen(true)
+  }
 
   // ---------------------------------------------------------------------------
   // Render
@@ -865,7 +874,7 @@ export function CreatePage() {
           <h1 className="display mt-2 text-[28px] text-ink sm:text-[34px]">{t('在线拼七巧板，出你自己的题。')}</h1>
         </div>
         <p className="max-w-md text-[13.5px] leading-relaxed text-muted">
-          {t('在自由画布上拖动、旋转、翻转七块标准七巧板，一键生成黑色剪影，导出 PNG，或把作品发布成一条挑战链接。')}{' '}
+          {t('在自由画布上拖动、旋转、翻转七块标准七巧板，一键生成黑色剪影，导出 PNG，发布成挑战链接，或分享到剪影广场让其他玩家挑战。')}{' '}
         </p>
       </header>
 
@@ -1105,6 +1114,9 @@ export function CreatePage() {
               <div className="flex flex-wrap items-center gap-2">
                 <button type="button" onClick={handleExport} disabled={saving} className="btn btn-outline btn-sm">
                   <Download size={15} /> {saving ? t('导出中…') : t('导出 PNG')}
+                </button>
+                <button type="button" onClick={handlePublishCommunity} className="btn btn-outline btn-sm">
+                  <Globe2 size={15} /> {t('发布到剪影广场')}{' '}
                 </button>
                 <button type="button" onClick={handlePublish} className="btn btn-primary btn-sm">
                   <Share2 size={15} /> {t('发布为挑战')}{' '}
@@ -1350,6 +1362,7 @@ export function CreatePage() {
 
       {/* Share poster modal：发布挑战直接弹出，集成挑战链接、复制与打开挑战页预览 */}
       <SharePosterModal open={posterOpen} onClose={() => setPosterOpen(false)} work={shareWork} />
+      <CommunityPublishModal open={communityOpen} onClose={() => setCommunityOpen(false)} work={communityWork} />
 
       {/* Toast */}
       <AnimatePresence>

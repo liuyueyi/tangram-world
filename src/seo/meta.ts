@@ -637,6 +637,28 @@ function leaderboardSeo(locale: Locale): SeoMeta {
   })
 }
 
+function exploreSeo(locale: Locale): SeoMeta {
+  const en = locale === 'en'
+  return build(locale, '/explore', {
+    title: en ? 'Silhouette Plaza: community tangram challenges | Tangram World' : '剪影广场：玩家自由创作的七巧板剪影挑战 | 七巧世界',
+    description: en
+      ? 'Browse tangram silhouettes created and shared by Tangram World players. Pick one and rebuild it with the seven standard pieces, or publish your own creation for others to solve.'
+      : '剪影广场汇集玩家自由创作的七巧板剪影：只展示黑色轮廓，不剧透配色。挑一个顺眼的剪影用七块标准板还原，也可以发布自己的创作让其他玩家来挑战。',
+    ogType: 'website',
+    keywords: en
+      ? 'tangram community,share tangram puzzle,tangram silhouette challenge'
+      : '七巧板剪影,玩家创作,七巧板挑战分享,剪影广场',
+    jsonLd: [
+      webPageNode(
+        locale,
+        '/explore',
+        en ? 'Silhouette Plaza' : '剪影广场',
+        en ? 'Community-created tangram silhouettes to solve' : '玩家自由创作的七巧板剪影，供所有玩家挑战',
+      ),
+    ],
+  })
+}
+
 function loginSeo(locale: Locale): SeoMeta {
   const en = locale === 'en'
   return build(locale, '/login', {
@@ -674,6 +696,7 @@ export function resolveSeo(rawPathname: string, localeArg?: Locale): SeoMeta {
   if (pathname === '/learn') return learnSeo(locale)
   if (pathname === '/play') return playSeo(locale)
   if (pathname === '/gallery') return gallerySeo(locale)
+  if (pathname === '/explore') return exploreSeo(locale)
   if (pathname === '/create') return createSeo(locale)
   if (pathname === '/daily') return dailySeo(locale)
   if (pathname === '/profile') return profileSeo(locale)

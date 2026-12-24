@@ -59,6 +59,7 @@ function buildRoutes(locale: Locale): RouteDef[] {
   for (const level of LEVELS) add(`/play/${level.id}`, '0.6', 'monthly')
   add('/gallery', '0.8', 'weekly')
   for (const work of OFFICIAL_WORKS) add(`/gallery/${work.id}`, '0.7', 'monthly')
+  add('/explore', '0.8', 'daily')
   add('/create', '0.7', 'monthly')
   add('/daily', '0.6', 'daily')
   add('/leaderboard', '0.8', 'daily')
@@ -194,6 +195,7 @@ ${getKeyFacts(locale)
 - [Tangram Classroom](${absoluteUrl(`${prefix}/learn`)}): tangram history, the seven pieces, area ratios, rotation and flipping, classic constructions and age-grouped teaching tips.
 - [Tangram FAQ](${absoluteUrl(`${prefix}/learn`)}#faq): ${FAQ_ITEMS.length} frequently asked questions with direct answers (also provided as FAQPage structured data).
 - [Gallery](${absoluteUrl(`${prefix}/gallery`)}): ${OFFICIAL_WORKS.length} featured tangram works, each ready to challenge in one click.
+- [Silhouette Plaza](${absoluteUrl(`${prefix}/explore`)}): community-created tangram silhouettes shared by players — browse them, take on a challenge, or publish your own creation for others to solve.
 - [Studio](${absoluteUrl(`${prefix}/create`)}): arrange the seven pieces online, generate a silhouette, export PNG and publish challenge links.
 - [Daily Challenge](${absoluteUrl(`${prefix}/daily`)}): one fixed tangram puzzle every day — today's puzzle is “${todayTitle}”.
 
@@ -233,6 +235,7 @@ ${getKeyFacts(locale)
 - [七巧课堂](${absoluteUrl('/learn')})：七巧板的历史、七块板的组成、面积比例、旋转与翻转、经典构造与分龄教学建议。
 - [七巧板常见问题](${absoluteUrl('/learn')}#faq)：${FAQ_ITEMS.length} 个高频问题与直接回答（同时提供 FAQPage 结构化数据）。
 - [作品图鉴](${absoluteUrl('/gallery')})：${OFFICIAL_WORKS.length} 件官方精选七巧板作品，每件都可以一键发起挑战。
+- [剪影广场](${absoluteUrl('/explore')})：玩家自由创作并分享的七巧板剪影，可以直接挑选挑战，也可以在创作工坊发布自己的剪影让其他玩家来还原。
 - [创作工坊](${absoluteUrl('/create')})：在线排列七块板，生成剪影、导出 PNG、发布挑战链接。
 - [每日挑战](${absoluteUrl('/daily')})：每天一道固定七巧板谜题，今日谜题为「${todayTitle}」。
 

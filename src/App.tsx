@@ -17,6 +17,7 @@ import { GamePage } from './pages/GamePage'
 import { DailyPage } from './pages/DailyPage'
 import { CreatePage } from './pages/CreatePage'
 import { GalleryPage } from './pages/GalleryPage'
+import { CommunityPage } from './pages/CommunityPage'
 import { WorkDetailPage } from './pages/WorkDetailPage'
 import { ChallengePage } from './pages/ChallengePage'
 import { LearnPage } from './pages/LearnPage'
@@ -104,6 +105,7 @@ function routeChildren() {
     <Route key="daily" path="daily" element={<DailyPage />} />,
     <Route key="create" path="create" element={<CreatePage />} />,
     <Route key="gallery" path="gallery" element={<GalleryPage />} />,
+    <Route key="explore" path="explore" element={<CommunityPage />} />,
     <Route key="work" path="gallery/:workId" element={<WorkDetailPage />} />,
     <Route key="challenge" path="challenge" element={<ChallengePage />} />,
     <Route key="learn" path="learn" element={<LearnPage />} />,

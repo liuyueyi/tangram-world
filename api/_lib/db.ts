@@ -140,4 +140,30 @@ const SCHEMA_STATEMENTS = [
     created_at TIMESTAMPTZ NOT NULL DEFAULT now()
   )`,
   `CREATE INDEX IF NOT EXISTS idx_submissions_key_time ON score_submissions(player_key, created_at DESC)`,
+  `CREATE TABLE IF NOT EXISTS shared_works (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    payload TEXT NOT NULL,
+    payload_hash TEXT NOT NULL UNIQUE,
+    title TEXT NOT NULL,
+    author TEXT NOT NULL,
+    category TEXT NOT NULL DEFAULT '创意图形',
+    description TEXT,
+    difficulty INT NOT NULL DEFAULT 3,
+    user_id UUID REFERENCES users(id) ON DELETE SET NULL,
+    player_key TEXT NOT NULL,
+    is_guest BOOLEAN NOT NULL DEFAULT false,
+    avatar_color TEXT NOT NULL DEFAULT '#5B8DEF',
+    plays INT NOT NULL DEFAULT 0,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+  )`,
+  `CREATE INDEX IF NOT EXISTS idx_shared_works_created ON shared_works(created_at DESC)`,
+  `CREATE INDEX IF NOT EXISTS idx_shared_works_plays ON shared_works(plays DESC, created_at DESC)`,
+  `CREATE INDEX IF NOT EXISTS idx_shared_works_player ON shared_works(player_key, created_at DESC)`,
+  `CREATE TABLE IF NOT EXISTS shared_work_plays (
+    work_id UUID NOT NULL REFERENCES shared_works(id) ON DELETE CASCADE,
+    player_key TEXT NOT NULL,
+    played_on DATE NOT NULL DEFAULT CURRENT_DATE,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    PRIMARY KEY (work_id, player_key, played_on)
+  )`,
 ]

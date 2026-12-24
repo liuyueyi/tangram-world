@@ -22,6 +22,7 @@ import {
 } from './auth.ts'
 import { isEmailServiceConfigured, sendVerificationEmail } from './email.ts'
 import { isValidLevelId, verifySubmission } from './puzzle.ts'
+import { WORK_CATEGORIES, decodeWorkPayload, isValidWorkId, payloadHash } from './works.ts'
 
 export interface ApiRequest {
   method: string
@@ -182,6 +183,60 @@ async function buildLeaderboardPayload(levelId: string, limit: number, meKeys: s
 
 function validGuestId(value: unknown): value is string {
   return typeof value === 'string' && /^[A-Za-z0-9_-]{6,64}$/.test(value)
+}
+
+// ---------------------------------------------------------------------------
+// 剪影广场（玩家自由分享的创作剪影）
+// ---------------------------------------------------------------------------
+
+interface SharedWorkRow {
+  id: string
+  title: string
+  author: string
+  category: string
+  description: string | null
+  difficulty: number
+  payload: string
+  plays: number
+  is_guest: boolean
+  avatar_color: string
+  player_key: string
+  created_at: string | Date
+}
+
+const SHARED_WORK_COLUMNS =
+  'id, title, author, category, description, difficulty, payload, plays, is_guest, avatar_color, player_key, created_at'
+
+function formatSharedWork(row: SharedWorkRow, playerKey: string | null) {
+  return {
+    id: row.id,
+    title: row.title,
+    author: row.author,
+    category: row.category,
+    description: row.description || undefined,
+    difficulty: Number(row.difficulty) || 3,
+    payload: row.payload,
+    plays: Number(row.plays) || 0,
+    isGuest: Boolean(row.is_guest),
+    avatarColor: row.avatar_color || '#5B8DEF',
+    isMine: Boolean(playerKey && row.player_key === playerKey),
+    createdAt: new Date(row.created_at).getTime(),
+  }
+}
+
+async function getSharedWorkStats() {
+  const rows = await queryRows<{ total: number; today: number; plays: number }>(
+    `SELECT COUNT(*)::int AS total,
+            COUNT(*) FILTER (WHERE created_at >= date_trunc('day', now()))::int AS today,
+            COALESCE(SUM(plays), 0)::int AS plays
+     FROM shared_works`,
+  )
+  const row = rows[0]
+  return {
+    total: Number(row?.total ?? 0),
+    today: Number(row?.today ?? 0),
+    plays: Number(row?.plays ?? 0),
+  }
 }
 
 // ---------------------------------------------------------------------------
@@ -550,6 +605,155 @@ export async function handleApi(req: ApiRequest): Promise<ApiResponse> {
       }
       await queryRows('DELETE FROM leaderboard_entries WHERE player_key = $1', [guestKey])
       return json(200, { ok: true, merged: mergedCount })
+    }
+
+    // ---------------------- 剪影广场 ----------------------
+    if (method === 'GET' && path === 'works') {
+      const categoryParam = url.searchParams.get('category') || ''
+      const category = (WORK_CATEGORIES as readonly string[]).includes(categoryParam) ? categoryParam : ''
+      const sort = url.searchParams.get('sort') === 'hot' ? 'hot' : 'latest'
+      const q = (url.searchParams.get('q') || '')
+        .replace(/[%_\\]/g, '')
+        .trim()
+        .slice(0, 40)
+      const mineOnly = url.searchParams.get('mine') === '1'
+      const limit = Math.min(48, Math.max(1, Number(url.searchParams.get('limit') || 24) || 24))
+      const offset = Math.max(0, Number(url.searchParams.get('offset') || 0) || 0)
+      const guestId = url.searchParams.get('guestId')
+      const playerKey = user ? `user:${user.id}` : validGuestId(guestId) ? `guest:${guestId}` : null
+
+      const where: string[] = []
+      const params: unknown[] = []
+      if (category) {
+        params.push(category)
+        where.push(`category = $${params.length}`)
+      }
+      if (q) {
+        params.push(`%${q}%`)
+        where.push(`(title ILIKE $${params.length} OR author ILIKE $${params.length})`)
+      }
+      if (mineOnly) {
+        if (!playerKey) return json(200, { total: 0, items: [], stats: await getSharedWorkStats() })
+        params.push(playerKey)
+        where.push(`player_key = $${params.length}`)
+      }
+      const whereSql = where.length ? `WHERE ${where.join(' AND ')}` : ''
+      const orderSql = sort === 'hot' ? 'ORDER BY plays DESC, created_at DESC' : 'ORDER BY created_at DESC'
+      const listParams = [...params, limit, offset]
+      const rows = await queryRows<SharedWorkRow>(
+        `SELECT ${SHARED_WORK_COLUMNS} FROM shared_works ${whereSql} ${orderSql} LIMIT $${params.length + 1} OFFSET $${params.length + 2}`,
+        listParams,
+      )
+      const countRows = await queryRows<{ total: number }>(`SELECT COUNT(*)::int AS total FROM shared_works ${whereSql}`, params)
+      return json(200, {
+        total: Number(countRows[0]?.total ?? 0),
+        items: rows.map((row) => formatSharedWork(row, playerKey)),
+        stats: await getSharedWorkStats(),
+      })
+    }
+
+    if (method === 'POST' && path === 'works') {
+      const payload = typeof body.payload === 'string' ? body.payload.trim() : ''
+      const decoded = decodeWorkPayload(payload)
+      if (!decoded) return json(400, { error: '作品数据无效，请重新生成后再发布', code: 'INVALID_WORK' })
+
+      let playerKey: string
+      let author: string
+      let avatarColor: string
+      let isGuest: boolean
+      let userId: string | null
+      if (user) {
+        // 登录用户统一使用账号昵称，避免冒充他人
+        playerKey = `user:${user.id}`
+        author = user.nickname
+        avatarColor = user.avatarColor
+        isGuest = false
+        userId = user.id
+      } else {
+        const guestId = body.guestId
+        if (!validGuestId(guestId)) return json(400, { error: '缺少游客标识，请刷新页面后重试', code: 'MISSING_GUEST_ID' })
+        playerKey = `guest:${guestId}`
+        author = sanitizeNickname(body.nickname, decoded.author || '一位七巧玩家')
+        avatarColor = pickAvatarColor(playerKey)
+        isGuest = true
+        userId = null
+      }
+
+      // 限流：同一身份 24 小时内最多发布 20 个剪影
+      const recent = await queryRows<{ count: number }>(
+        "SELECT COUNT(*)::int AS count FROM shared_works WHERE player_key = $1 AND created_at > now() - interval '24 hours'",
+        [playerKey],
+      )
+      if (Number(recent[0]?.count ?? 0) >= 20) {
+        return json(429, { error: '今天发布的作品有点多，明天再来吧', code: 'RATE_LIMITED' })
+      }
+
+      const hash = payloadHash(payload)
+      const inserted = await queryRows<SharedWorkRow>(
+        `INSERT INTO shared_works (payload, payload_hash, title, author, category, description, difficulty, user_id, player_key, is_guest, avatar_color)
+         VALUES ($1, $2, $3, $4, $5, $6, $7, $8::uuid, $9, $10, $11)
+         ON CONFLICT (payload_hash) DO NOTHING
+         RETURNING ${SHARED_WORK_COLUMNS}`,
+        [
+          payload,
+          hash,
+          decoded.title,
+          author,
+          decoded.category,
+          decoded.description,
+          decoded.difficulty,
+          userId,
+          playerKey,
+          isGuest,
+          avatarColor,
+        ],
+      )
+      if (inserted.length) {
+        return json(201, { ok: true, duplicate: false, work: formatSharedWork(inserted[0], playerKey) })
+      }
+      const existing = await queryRows<SharedWorkRow>(`SELECT ${SHARED_WORK_COLUMNS} FROM shared_works WHERE payload_hash = $1 LIMIT 1`, [hash])
+      return json(200, { ok: true, duplicate: true, work: formatSharedWork(existing[0], playerKey) })
+    }
+
+    const workPlayMatch = /^works\/([^/]+)\/play$/.exec(path)
+    if (method === 'POST' && workPlayMatch) {
+      const workId = workPlayMatch[1]
+      if (!isValidWorkId(workId)) return json(404, { error: '作品不存在', code: 'WORK_NOT_FOUND' })
+      const exists = await queryRows<{ id: string }>('SELECT id FROM shared_works WHERE id = $1::uuid', [workId])
+      if (!exists.length) return json(404, { error: '作品不存在', code: 'WORK_NOT_FOUND' })
+      const guestId = body.guestId
+      const playerKey = user
+        ? `user:${user.id}`
+        : validGuestId(guestId)
+          ? `guest:${guestId}`
+          : `ip:${getClientIp(req).slice(0, 64)}`
+      // 同一玩家同一天对同一作品只计一次挑战
+      const insertedPlay = await queryRows<{ work_id: string }>(
+        `INSERT INTO shared_work_plays (work_id, player_key) VALUES ($1::uuid, $2)
+         ON CONFLICT (work_id, player_key, played_on) DO NOTHING
+         RETURNING work_id`,
+        [workId, playerKey],
+      )
+      if (insertedPlay.length) {
+        await queryRows('UPDATE shared_works SET plays = plays + 1 WHERE id = $1::uuid', [workId])
+      }
+      const playsRows = await queryRows<{ plays: number }>('SELECT plays FROM shared_works WHERE id = $1::uuid', [workId])
+      return json(200, { ok: true, plays: Number(playsRows[0]?.plays ?? 0) })
+    }
+
+    const workMatch = /^works\/([^/]+)$/.exec(path)
+    if (method === 'DELETE' && workMatch) {
+      const workId = workMatch[1]
+      if (!isValidWorkId(workId)) return json(404, { error: '作品不存在', code: 'WORK_NOT_FOUND' })
+      const guestId = url.searchParams.get('guestId') || body.guestId
+      const playerKey = user ? `user:${user.id}` : validGuestId(guestId) ? `guest:${guestId}` : null
+      if (!playerKey) return json(401, { error: '请先登录或刷新页面后重试', code: 'UNAUTHORIZED' })
+      const deleted = await queryRows<{ id: string }>(
+        'DELETE FROM shared_works WHERE id = $1::uuid AND player_key = $2 RETURNING id',
+        [workId, playerKey],
+      )
+      if (!deleted.length) return json(404, { error: '作品不存在或无权下架', code: 'WORK_NOT_FOUND' })
+      return json(200, { ok: true })
     }
 
     return json(404, { error: '接口不存在' })

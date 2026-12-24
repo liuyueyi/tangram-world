@@ -67,6 +67,8 @@ interface GameScreenProps {
   dailyDate?: string
   /** 顶部可见面包屑（与页面 BreadcrumbList 结构化数据一致） */
   crumbs?: Crumb[]
+  /** 覆盖返回按钮的跳转目标（例如从剪影广场进入挑战时返回 /explore） */
+  backTo?: string
 }
 const GRID = 0.5
 const SNAP_THRESHOLD = 0.2
@@ -82,7 +84,7 @@ interface DragState {
   lastX: number
   lastY: number
 }
-export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenProps) {
+export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backToOverride }: GameScreenProps) {
   const navigate = useNavigate()
   const settings = useAppStore((s) => s.settings)
   const completeLevel = useAppStore((s) => s.completeLevel)
@@ -127,7 +129,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
           p0: level?.index ?? 1,
           p1: chapter?.title ?? t('七巧闯关'),
         })
-  const backTo = isChallenge ? '/gallery' : mode === 'daily' ? '/' : `/play/${level?.chapterId ?? 'geometry'}`
+  const backTo = backToOverride || (isChallenge ? '/gallery' : mode === 'daily' ? '/' : `/play/${level?.chapterId ?? 'geometry'}`)
   const nextLevel = mode === 'campaign' && level ? LEVELS.find((l) => l.index === level.index + 1) : undefined
   // 每个关卡（含每日挑战）都能包装成可分享作品，复用挑战分享图弹窗；挑战模式直接用原作品
   const shareWork = useMemo<PosterWork | null>(() => {
@@ -1484,8 +1486,8 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
               </Link>
             )}
             {isChallenge && (
-              <Link to="/gallery" className="inline-flex items-center gap-1.5 hover:text-ink">
-                {t('浏览作品图鉴')}{' '}
+              <Link to={backToOverride || '/gallery'} className="inline-flex items-center gap-1.5 hover:text-ink">
+                {backToOverride === '/explore' ? t('浏览剪影广场') : t('浏览作品图鉴')}{' '}
               </Link>
             )}
           </div>

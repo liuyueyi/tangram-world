@@ -28,6 +28,7 @@ export function Navbar() {
   const navItems = [
     { to: '/play', label: t('玩七巧板') },
     { to: '/leaderboard', label: t('排行榜') },
+    { to: '/explore', label: t('剪影广场') },
     { to: '/create', label: t('创作工坊') },
     { to: '/gallery', label: t('作品图鉴') },
     { to: '/learn', label: t('七巧课堂') },
@@ -56,14 +57,14 @@ export function Navbar() {
       <div className="container-page flex h-[72px] items-center justify-between gap-4">
         <Logo />
 
-        <nav className="hidden items-center gap-1 rounded-full border border-line/80 bg-white/60 p-1 lg:flex" aria-label={t('主导航')}>
+        <nav className="hidden items-center gap-0 rounded-full border border-line/80 bg-white/60 p-1 xl:flex" aria-label={t('主导航')}>
           {navItems.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
               className={({ isActive }) =>
                 cn(
-                  'rounded-full px-4 py-2 text-[14px] font-semibold transition-all duration-200',
+                  'whitespace-nowrap rounded-full px-2.5 py-2 text-[13.5px] font-semibold transition-all duration-200',
                   isActive ? 'bg-ink text-white shadow-sm' : 'text-ink-soft hover:bg-paper-deep hover:text-ink',
                 )
               }
@@ -73,11 +74,11 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-1.5">
           <button
             type="button"
             onClick={switchLanguage}
-            className="inline-flex h-10 items-center gap-1.5 rounded-full border border-line-strong bg-white px-3 text-[12.5px] font-bold text-ink transition-all hover:-translate-y-0.5 hover:border-ink"
+            className="inline-flex h-10 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-line-strong bg-white px-2.5 text-[12.5px] font-bold text-ink transition-all hover:-translate-y-0.5 hover:border-ink"
             aria-label={t('切换语言')}
             title={t('切换语言')}
           >
@@ -86,7 +87,7 @@ export function Navbar() {
           </button>
           <Link
             to="/daily"
-            className="hidden h-10 items-center gap-2 rounded-full border border-line-strong bg-white px-4 text-[13px] font-semibold text-ink transition-all hover:-translate-y-0.5 hover:border-ink sm:inline-flex"
+            className="hidden h-10 items-center gap-2 whitespace-nowrap rounded-full border border-line-strong bg-white px-3 text-[13px] font-semibold text-ink transition-all hover:-translate-y-0.5 hover:border-ink sm:inline-flex"
           >
             <CalendarDays size={15} className="text-brand-orange" />
             {t('每日挑战')}
@@ -96,7 +97,7 @@ export function Navbar() {
               <button
                 type="button"
                 onClick={() => setUserMenuOpen((v) => !v)}
-                className="group flex h-10 items-center gap-2 rounded-full border border-line-strong bg-white pl-1.5 pr-3.5 transition-all hover:-translate-y-0.5 hover:border-ink"
+                className="group flex h-10 items-center gap-2 rounded-full border border-line-strong bg-white pl-1.5 pr-2 transition-all min-[1400px]:pr-3.5 hover:-translate-y-0.5 hover:border-ink"
                 aria-label={t('账号菜单')}
                 aria-expanded={userMenuOpen}
               >
@@ -106,7 +107,7 @@ export function Navbar() {
                 >
                   {authUser.nickname.slice(0, 1) || <UserRound size={14} />}
                 </span>
-                <span className="hidden max-w-24 truncate text-[13px] font-semibold text-ink md:inline">{authUser.nickname}</span>
+                <span className="hidden max-w-24 truncate text-[13px] font-semibold text-ink min-[1400px]:inline">{authUser.nickname}</span>
               </button>
               {userMenuOpen && (
                 <div className="absolute right-0 top-12 z-50 w-48 rounded-2xl border border-line bg-white p-1.5 shadow-lift">
@@ -139,18 +140,18 @@ export function Navbar() {
             <>
               <Link
                 to="/profile"
-                className="group flex h-10 items-center gap-2 rounded-full border border-line-strong bg-white pl-1.5 pr-3.5 transition-all hover:-translate-y-0.5 hover:border-ink"
+                className="group flex h-10 items-center gap-2 rounded-full border border-line-strong bg-white pl-1.5 pr-2 transition-all min-[1400px]:pr-3.5 hover:-translate-y-0.5 hover:border-ink"
                 aria-label={t('个人中心')}
               >
                 <span className="flex h-7 w-7 items-center justify-center rounded-full bg-brand-blue/15 text-[12px] font-extrabold text-brand-blue">
                   {displayNickname(nickname).slice(0, 1) || <UserRound size={14} />}
                 </span>
-                <span className="hidden max-w-24 truncate text-[13px] font-semibold text-ink md:inline">{displayNickname(nickname)}</span>
+                <span className="hidden max-w-24 truncate text-[13px] font-semibold text-ink min-[1400px]:inline">{displayNickname(nickname)}</span>
               </Link>
               <button
                 type="button"
                 onClick={() => openLoginModal(location.pathname)}
-                className="hidden h-10 items-center gap-1.5 rounded-full bg-ink px-4 text-[13px] font-bold text-white transition-all hover:-translate-y-0.5 sm:inline-flex"
+                className="hidden h-10 items-center gap-1.5 whitespace-nowrap rounded-full bg-ink px-3.5 text-[13px] font-bold text-white transition-all hover:-translate-y-0.5 sm:inline-flex"
               >
                 <LogIn size={14} /> {t('登录')}
               </button>
@@ -158,7 +159,7 @@ export function Navbar() {
           )}
           <button
             type="button"
-            className="btn-icon lg:hidden"
+            className="btn-icon xl:hidden"
             aria-label={open ? t('关闭菜单') : t('打开菜单')}
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
@@ -171,7 +172,7 @@ export function Navbar() {
       <AnimatePresence>
         {open && (
           <motion.div
-            className="absolute inset-x-0 top-[72px] z-50 border-b border-line bg-paper/98 px-4 pb-6 pt-3 shadow-lift backdrop-blur-xl lg:hidden"
+            className="absolute inset-x-0 top-[72px] z-50 border-b border-line bg-paper/98 px-4 pb-6 pt-3 shadow-lift backdrop-blur-xl xl:hidden"
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
