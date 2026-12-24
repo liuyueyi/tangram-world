@@ -299,6 +299,40 @@
   .text-balance {
     text-wrap: balance;
   }
+
+  .mobile-tool-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    border: 1px solid var(--color-line);
+    background: var(--color-paper-deep);
+    color: var(--color-ink);
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.15s ease, opacity 0.15s ease;
+  }
+
+  .mobile-tool-btn:active:not(:disabled) {
+    transform: scale(0.93);
+    background: #ebe8df;
+  }
+
+  .mobile-tool-btn:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+  }
+
+  .mobile-tool-btn-accent {
+    background: var(--color-ink);
+    border-color: var(--color-ink);
+    color: #fff;
+  }
+
+  .mobile-tool-btn-accent:active:not(:disabled) {
+    background: #2d3341;
+  }
 }
 
 @layer utilities {

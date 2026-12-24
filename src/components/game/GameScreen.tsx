@@ -14,6 +14,8 @@ import {
   Grid3X3,
   Image as ImageIcon,
   Lightbulb,
+  Lock,
+  LockOpen,
   Pencil,
   Play,
   RefreshCcw,
@@ -48,6 +50,7 @@ import { cn, dateKey, difficultyLabel, formatDateCN, formatTime, starsForHints }
 import { buildChallengeUrl, centerSharedPieces, copyText } from '../../utils/share'
 import { playSound } from '../../utils/sound'
 import { Modal } from '../Modal'
+import { MobileBoard } from './MobileBoard'
 import { SharePosterModal } from '../SharePosterModal'
 import type { PosterWork } from '../../utils/sharePoster'
 import { Silhouette } from '../Silhouette'
@@ -175,6 +178,54 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
   const [showGrid, setShowGrid] = useState(settings.showGrid)
   const [copied, setCopied] = useState(false)
   const [posterOpen, setPosterOpen] = useState(false)
+  const [silhouetteZoom, setSilhouetteZoom] = useState(false)
+  const [isCompact, setIsCompact] = useState(false)
+  const [lockedIds, setLockedIds] = useState<Set<PieceId>>(() => new Set())
+  const lockedIdsRef = useRef(lockedIds)
+  lockedIdsRef.current = lockedIds
+
+  useEffect(() => {
+    const mq = window.matchMedia('(max-width: 767px)')
+    const sync = () => setIsCompact(mq.matches)
+    sync()
+    mq.addEventListener('change', sync)
+    return () => mq.removeEventListener('change', sync)
+  }, [])
+
+  const lockPiece = useCallback((id: PieceId) => {
+    setLockedIds((prev) => {
+      if (prev.has(id)) return prev
+      const next = new Set(prev)
+      next.add(id)
+      return next
+    })
+  }, [])
+  const unlockPiece = useCallback((id: PieceId) => {
+    setLockedIds((prev) => {
+      if (!prev.has(id)) return prev
+      const next = new Set(prev)
+      next.delete(id)
+      return next
+    })
+  }, [])
+  const lockAllPlaced = useCallback(() => {
+    const ids = piecesRef.current.filter((p) => p.y < CANVAS.trayTop).map((p) => p.id)
+    if (!ids.length) return
+    setLockedIds((prev) => {
+      const next = new Set(prev)
+      ids.forEach((id) => next.add(id))
+      return next
+    })
+    playSound('snap', settings.sound)
+  }, [settings.sound])
+  const unlockAllPieces = useCallback(() => {
+    setLockedIds(new Set())
+  }, [])
+  const applyLivePieces = useCallback((next: PieceState[]) => {
+    setPieces(next)
+    piecesRef.current = next
+  }, [])
+
   const accent = style.color
   const tint = style.tint
 
@@ -282,6 +333,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
     (delta: number) => {
       const id = selectedIdRef.current
       if (!id || completedRef.current) return
+      if (isCompact && lockedIdsRef.current.has(id) && (piecesRef.current.find((p) => p.id === id)?.y ?? CANVAS.height) < CANVAS.trayTop) return
       startTimer()
       const before = clonePieces(piecesRef.current)
       const next = before.map((p) =>
@@ -302,11 +354,12 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
       commit(next, before)
       playSound('rotate', settings.sound)
     },
-    [commit, settings.sound, startTimer],
+    [commit, isCompact, settings.sound, startTimer],
   )
   const flipSelected = useCallback(() => {
     const id = selectedIdRef.current
     if (!id || completedRef.current) return
+    if (isCompact && lockedIdsRef.current.has(id)) return
     startTimer()
     const before = clonePieces(piecesRef.current)
     const next = before.map((p) =>
@@ -319,7 +372,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
     )
     commit(next, before)
     playSound('flip', settings.sound)
-  }, [commit, settings.sound, startTimer])
+  }, [commit, isCompact, settings.sound, startTimer])
   const undo = useCallback(() => {
     if (completedRef.current || !past.length) return
     const prev = past[past.length - 1]
@@ -369,6 +422,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
     setGuides(null)
     setDragId(null)
     dragRef.current = null
+    setLockedIds(new Set())
   }, [])
   const resetPuzzle = useCallback(() => {
     if (completedRef.current) {
@@ -598,7 +652,14 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
     if (hintLevel < 3) return ''
     return multiPolygonToPath(unionPieces(solution))
   }, [hintLevel, solution])
+  const mobileHintGhost = useMemo(
+    () => ghostPieces.map((p) => ({ id: p.id, points: pointsToSvg(getPiecePolygon(p)), color: p.color })),
+    [ghostPieces],
+  )
+  const mobileRingHint = hintLevel >= 1 && topSolutionPiece && !completed ? { x: topSolutionPiece.x, y: topSolutionPiece.y, color: accent } : null
   const coveragePct = Math.round((match?.coverage ?? 0) * 100)
+  const hasPlacedOnBoard = pieces.some((p) => p.y < CANVAS.trayTop)
+  const hasLockedOnBoard = pieces.some((p) => p.y < CANVAS.trayTop && lockedIds.has(p.id))
   const hasOverlap = (match?.overlap ?? 0) > 0.06
   const selectedMeta = selectedPiece
     ? `${PIECE_DEFS[selectedPiece.type].name} ${selectedPiece.id} · ${selectedPiece.rotation}°${selectedPiece.flipped ? t(' · 已翻转') : ''}`
@@ -631,10 +692,46 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
   // Render
   // ---------------------------------------------------------------------------
   return (
-    <div className="container-page pb-24 pt-6 sm:pt-8">
-      {crumbs && crumbs.length > 0 && <Breadcrumbs className="mb-4" items={crumbs} />}
-      {/* Top bar */}
-      <div className="flex flex-wrap items-center justify-between gap-4">
+    <div className="container-page pb-16 pt-2.5 sm:pb-24 sm:pt-8">
+      {crumbs && crumbs.length > 0 && <Breadcrumbs className="mb-4 hidden md:block" items={crumbs} />}
+
+      {/* 移动端紧凑顶栏：单行放下返回、标题、计时/步数与分享 */}
+      <div className="flex items-center justify-between gap-2 md:hidden">
+        <div className="flex min-w-0 items-center gap-2">
+          <Link to={backTo} className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-line bg-white text-ink" aria-label={t('返回')}>
+            <ArrowLeft size={17} />
+          </Link>
+          <div className="min-w-0">
+            <div className="truncate text-[10px] font-bold uppercase tracking-[0.1em] text-muted">{kicker}</div>
+            <h1 className="truncate text-[17px] font-extrabold leading-tight tracking-[-0.02em] text-ink">{title}</h1>
+          </div>
+        </div>
+        <div className="flex shrink-0 items-center gap-2.5 text-xs font-semibold text-ink-soft">
+          {settings.showTimer && (
+            <span className="inline-flex items-center gap-1 tabular-nums">
+              <Clock size={13} className="text-muted" />
+              {formatTime(elapsed)}
+            </span>
+          )}
+          <span className="inline-flex items-center gap-1 tabular-nums">
+            <Footprints size={13} className="text-muted" />
+            {moves}
+          </span>
+          {shareWork && (
+            <button
+              type="button"
+              onClick={() => setPosterOpen(true)}
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-line bg-white text-ink"
+              aria-label={isChallenge ? t('分享挑战') : t('分享这一关')}
+            >
+              <Share2 size={15} />
+            </button>
+          )}
+        </div>
+      </div>
+
+      {/* 桌面端顶栏 */}
+      <div className="hidden flex-wrap items-center justify-between gap-3 md:flex sm:gap-4">
         <div className="flex min-w-0 items-center gap-3">
           <Link to={backTo} className="btn-icon" aria-label={t('返回')}>
             <ArrowLeft size={18} />
@@ -671,7 +768,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
               {moves} {t('步')}
             </span>
           </span>
-          <span className="chip bg-white text-ink-soft shadow-sm">
+          <span className="chip hidden bg-white text-ink-soft shadow-sm sm:inline-flex">
             <Lightbulb size={14} className="text-muted" />
             {hintsUsed} {t('次提示')}{' '}
           </span>
@@ -683,6 +780,131 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
         </div>
       </div>
 
+      {isCompact ? (
+        <div className="mt-3 flex flex-col gap-2.5">
+          {/* 紧凑目标剪影条：不与画布争夺首屏空间 */}
+          <button
+            type="button"
+            onClick={() => setSilhouetteZoom(true)}
+            className="flex items-center gap-3 rounded-2xl border border-line bg-white px-3 py-2 text-left"
+            aria-label={t('放大查看目标剪影')}
+          >
+            <div
+              className="relative flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-xl"
+              style={{ backgroundColor: tint }}
+            >
+              <Silhouette pieces={targetPieces} mode="silhouette" padding={4} />
+            </div>
+            <div className="min-w-0 flex-1">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-[11px] font-bold text-ink-soft">{t('目标剪影 · 点看大图')}</span>
+                <DifficultyDots level={difficulty} />
+              </div>
+              <div className="mt-1.5 flex items-center gap-2">
+                <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-paper-deep">
+                  <div
+                    className="h-full rounded-full transition-all duration-300"
+                    style={{ width: `${Math.min(100, coveragePct)}%`, backgroundColor: completed ? '#5DBB80' : accent }}
+                  />
+                </div>
+                <span className="w-8 text-right text-[11px] font-bold tabular-nums text-ink-soft">{coveragePct}%</span>
+              </div>
+            </div>
+          </button>
+
+          {hasOverlap && (
+            <div className="inline-flex items-center gap-1 self-center rounded-full bg-brand-orange/12 px-3 py-1 text-[11px] font-bold text-brand-orange">
+              <CircleAlert size={12} /> {t('拼块有重叠')}
+            </div>
+          )}
+
+          <MobileBoard
+            pieces={pieces}
+            selectedId={selectedId}
+            lockedIds={lockedIds}
+            targetSilhouette={targetSilhouette}
+            targetPath={targetPath}
+            hintLevel={hintLevel}
+            hintGhost={mobileHintGhost}
+            ghostPath={ghostPath}
+            ringHint={mobileRingHint}
+            completed={completed}
+            accent={accent}
+            dragId={dragId}
+            onSelect={setSelectedId}
+            onLivePieces={applyLivePieces}
+            onCommit={commit}
+            onDragIdChange={setDragId}
+            onLock={lockPiece}
+            onUnlock={unlockPiece}
+            onRotate={rotateSelected}
+            onFlip={flipSelected}
+            onStartTimer={startTimer}
+            onSelectSound={() => playSound('select', settings.sound)}
+            onSnapSound={() => playSound('snap', settings.sound)}
+          />
+
+          {/* 移动端快捷工具栏 */}
+          <div className="card flex items-center justify-between gap-1.5 p-2">
+            <div className="flex items-center gap-1">
+              <button
+                type="button"
+                onClick={undo}
+                disabled={!past.length || completed}
+                className="mobile-tool-btn"
+                aria-label={t('撤销')}
+                title={t('撤销')}
+              >
+                <Undo2 size={16} />
+              </button>
+              <button
+                type="button"
+                onClick={redo}
+                disabled={!future.length || completed}
+                className="mobile-tool-btn"
+                aria-label={t('重做')}
+                title={t('重做')}
+              >
+                <Redo2 size={16} />
+              </button>
+              <button type="button" onClick={resetPuzzle} className="mobile-tool-btn" aria-label={t('重置')} title={t('重置')}>
+                <RefreshCcw size={15} />
+              </button>
+            </div>
+            <div className="flex items-center gap-1.5">
+              {hasLockedOnBoard ? (
+                <button
+                  type="button"
+                  onClick={unlockAllPieces}
+                  className="inline-flex h-10 items-center gap-1 rounded-xl border border-line bg-white px-2.5 text-[12px] font-semibold text-ink"
+                  aria-label={t('全部解锁')}
+                >
+                  <LockOpen size={15} /> {t('解锁')}
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  onClick={lockAllPlaced}
+                  disabled={!hasPlacedOnBoard || completed}
+                  className="inline-flex h-10 items-center gap-1 rounded-xl border border-line bg-white px-2.5 text-[12px] font-semibold text-ink disabled:opacity-35"
+                  aria-label={t('锁定已放置拼块')}
+                >
+                  <Lock size={15} /> {t('锁定已放')}
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={requestHint}
+                disabled={hintLevel >= 3 || completed}
+                className="inline-flex h-10 items-center gap-1 rounded-xl bg-brand-yellow/25 px-2.5 text-[12px] font-semibold text-ink disabled:opacity-40"
+              >
+                <Lightbulb size={15} /> {t('提示')}
+                {hintLevel > 0 && <span className="rounded-full bg-white/70 px-1 text-[10px] font-extrabold">{hintLevel}/3</span>}
+              </button>
+            </div>
+          </div>
+        </div>
+      ) : (
       <div className="mt-6 grid gap-5 lg:grid-cols-[320px_minmax(0,1fr)] lg:items-start">
         {/* Sidebar */}
         <aside className="order-2 flex flex-col gap-4 lg:order-1 lg:sticky lg:top-24">
@@ -1086,6 +1308,20 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
           </div>
         </section>
       </div>
+      )}
+
+      {/* 目标剪影放大查看 */}
+      <Modal open={silhouetteZoom} onClose={() => setSilhouetteZoom(false)} className="max-w-sm text-center">
+        <p className="text-xs font-bold uppercase tracking-[0.16em] text-muted">{t('目标剪影')}</p>
+        <h3 className="mt-1 text-[22px] font-extrabold text-ink">{title}</h3>
+        <div className="relative mx-auto mt-4 flex h-72 w-72 items-center justify-center overflow-hidden rounded-3xl" style={{ backgroundColor: tint }}>
+          <div className="absolute inset-0 dotted-bg opacity-40" />
+          <div className="relative h-[86%] w-[86%]">
+            <Silhouette pieces={targetPieces} mode="silhouette" padding={3} />
+          </div>
+        </div>
+        <p className="mt-4 text-[13px] leading-relaxed text-ink-soft">{description}</p>
+      </Modal>
 
       {/* Completion modal */}
       <Modal open={showComplete} onClose={() => setShowComplete(false)} className="max-w-md text-center">
