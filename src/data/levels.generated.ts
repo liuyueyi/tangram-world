@@ -7288,8 +7288,90 @@ export const LEVELS: TangramLevel[] = [
     "author": "七巧世界编辑部"
   },
   {
-    "id": "ani-01",
+    "id": "geo-89",
     "index": 89,
+    "title": "数字 2",
+    "chapterId": "geometry",
+    "category": "几何",
+    "difficulty": 3,
+    "description": "经典七巧板数字造型：几块板旋转了 45°，斜边与直边交错，拼块中心也不在格点上——把拼块拖到相邻拼块或剪影边缘附近，会自动吸附对齐。",
+    "regionHint": "先看「数字 2」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 5.042893,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10.585787,
+        "y": 7.042893,
+        "rotation": 315,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.585787,
+        "y": 4.457107,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11.292893,
+        "y": 3.75,
+        "rotation": 225,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.707107,
+        "y": 7.75,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 9.87868,
+        "y": 5.164214,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.414213,
+        "y": 7.75,
+        "rotation": 45,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "ani-01",
+    "index": 90,
     "title": "小鱼",
     "chapterId": "animals",
     "category": "动物",
@@ -7371,7 +7453,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-02",
-    "index": 90,
+    "index": 91,
     "title": "小鸭",
     "chapterId": "animals",
     "category": "动物",
@@ -7453,7 +7535,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-03",
-    "index": 91,
+    "index": 92,
     "title": "小鸟",
     "chapterId": "animals",
     "category": "动物",
@@ -7535,7 +7617,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-04",
-    "index": 92,
+    "index": 93,
     "title": "游鱼",
     "chapterId": "animals",
     "category": "动物",
@@ -7617,7 +7699,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-05",
-    "index": 93,
+    "index": 94,
     "title": "摆尾的鱼",
     "chapterId": "animals",
     "category": "动物",
@@ -7699,7 +7781,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-06",
-    "index": 94,
+    "index": 95,
     "title": "小鸟（一）",
     "chapterId": "animals",
     "category": "动物",
@@ -7781,7 +7863,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-07",
-    "index": 95,
+    "index": 96,
     "title": "小鸟（二）",
     "chapterId": "animals",
     "category": "动物",
@@ -7863,7 +7945,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-08",
-    "index": 96,
+    "index": 97,
     "title": "小鸟（三）",
     "chapterId": "animals",
     "category": "动物",
@@ -7945,7 +8027,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-09",
-    "index": 97,
+    "index": 98,
     "title": "小鸟（四）",
     "chapterId": "animals",
     "category": "动物",
@@ -8027,7 +8109,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-10",
-    "index": 98,
+    "index": 99,
     "title": "小鸟（五）",
     "chapterId": "animals",
     "category": "动物",
@@ -8109,7 +8191,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-11",
-    "index": 99,
+    "index": 100,
     "title": "小鸟（六）",
     "chapterId": "animals",
     "category": "动物",
@@ -8191,7 +8273,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-12",
-    "index": 100,
+    "index": 101,
     "title": "小鸟（七）",
     "chapterId": "animals",
     "category": "动物",
@@ -8273,7 +8355,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-13",
-    "index": 101,
+    "index": 102,
     "title": "小鸟（八）",
     "chapterId": "animals",
     "category": "动物",
@@ -8355,7 +8437,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-14",
-    "index": 102,
+    "index": 103,
     "title": "小鸟（九）",
     "chapterId": "animals",
     "category": "动物",
@@ -8437,7 +8519,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-15",
-    "index": 103,
+    "index": 104,
     "title": "小鸟（十）",
     "chapterId": "animals",
     "category": "动物",
@@ -8519,7 +8601,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-16",
-    "index": 104,
+    "index": 105,
     "title": "小鸟（十一）",
     "chapterId": "animals",
     "category": "动物",
@@ -8601,7 +8683,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-17",
-    "index": 105,
+    "index": 106,
     "title": "小鸟（十二）",
     "chapterId": "animals",
     "category": "动物",
@@ -8683,7 +8765,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-18",
-    "index": 106,
+    "index": 107,
     "title": "小鸟（十三）",
     "chapterId": "animals",
     "category": "动物",
@@ -8765,7 +8847,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-19",
-    "index": 107,
+    "index": 108,
     "title": "小鸟（十四）",
     "chapterId": "animals",
     "category": "动物",
@@ -8847,7 +8929,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-20",
-    "index": 108,
+    "index": 109,
     "title": "小鸟（十五）",
     "chapterId": "animals",
     "category": "动物",
@@ -8929,7 +9011,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-21",
-    "index": 109,
+    "index": 110,
     "title": "向左的小鸭",
     "chapterId": "animals",
     "category": "动物",
@@ -9011,7 +9093,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-22",
-    "index": 110,
+    "index": 111,
     "title": "小鸟（十六）",
     "chapterId": "animals",
     "category": "动物",
@@ -9093,7 +9175,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-23",
-    "index": 111,
+    "index": 112,
     "title": "小鸟（十七）",
     "chapterId": "animals",
     "category": "动物",
@@ -9175,7 +9257,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-24",
-    "index": 112,
+    "index": 113,
     "title": "小鸟（十八）",
     "chapterId": "animals",
     "category": "动物",
@@ -9257,7 +9339,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-25",
-    "index": 113,
+    "index": 114,
     "title": "小鸟（十九）",
     "chapterId": "animals",
     "category": "动物",
@@ -9339,7 +9421,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-26",
-    "index": 114,
+    "index": 115,
     "title": "小鸟（二十）",
     "chapterId": "animals",
     "category": "动物",
@@ -9421,7 +9503,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-27",
-    "index": 115,
+    "index": 116,
     "title": "小鸟（二十一）",
     "chapterId": "animals",
     "category": "动物",
@@ -9503,7 +9585,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-28",
-    "index": 116,
+    "index": 117,
     "title": "小鸟（二十二）",
     "chapterId": "animals",
     "category": "动物",
@@ -9585,7 +9667,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-29",
-    "index": 117,
+    "index": 118,
     "title": "小鸟（二十三）",
     "chapterId": "animals",
     "category": "动物",
@@ -9667,7 +9749,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-30",
-    "index": 118,
+    "index": 119,
     "title": "小鸟（二十四）",
     "chapterId": "animals",
     "category": "动物",
@@ -9749,7 +9831,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-31",
-    "index": 119,
+    "index": 120,
     "title": "小鸟（二十五）",
     "chapterId": "animals",
     "category": "动物",
@@ -9831,7 +9913,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-32",
-    "index": 120,
+    "index": 121,
     "title": "小鸟（二十六）",
     "chapterId": "animals",
     "category": "动物",
@@ -9913,7 +9995,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-33",
-    "index": 121,
+    "index": 122,
     "title": "小鸟（二十七）",
     "chapterId": "animals",
     "category": "动物",
@@ -9995,7 +10077,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-34",
-    "index": 122,
+    "index": 123,
     "title": "小鸟（二十八）",
     "chapterId": "animals",
     "category": "动物",
@@ -10077,7 +10159,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-35",
-    "index": 123,
+    "index": 124,
     "title": "小鸟（二十九）",
     "chapterId": "animals",
     "category": "动物",
@@ -10159,7 +10241,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-36",
-    "index": 124,
+    "index": 125,
     "title": "小鸟（三十）",
     "chapterId": "animals",
     "category": "动物",
@@ -10241,7 +10323,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-37",
-    "index": 125,
+    "index": 126,
     "title": "小鸟（三十一）",
     "chapterId": "animals",
     "category": "动物",
@@ -10323,7 +10405,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-38",
-    "index": 126,
+    "index": 127,
     "title": "小鸟（三十二）",
     "chapterId": "animals",
     "category": "动物",
@@ -10405,7 +10487,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-39",
-    "index": 127,
+    "index": 128,
     "title": "小鸟（三十三）",
     "chapterId": "animals",
     "category": "动物",
@@ -10487,7 +10569,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-40",
-    "index": 128,
+    "index": 129,
     "title": "小鸟（三十四）",
     "chapterId": "animals",
     "category": "动物",
@@ -10569,7 +10651,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-41",
-    "index": 129,
+    "index": 130,
     "title": "小鸟（三十五）",
     "chapterId": "animals",
     "category": "动物",
@@ -10651,7 +10733,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-42",
-    "index": 130,
+    "index": 131,
     "title": "向右游的鱼",
     "chapterId": "animals",
     "category": "动物",
@@ -10733,7 +10815,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-43",
-    "index": 131,
+    "index": 132,
     "title": "回游的鱼",
     "chapterId": "animals",
     "category": "动物",
@@ -10815,7 +10897,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-44",
-    "index": 132,
+    "index": 133,
     "title": "向左的小鸟",
     "chapterId": "animals",
     "category": "动物",
@@ -10897,7 +10979,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-45",
-    "index": 133,
+    "index": 134,
     "title": "翻飞的小鸟",
     "chapterId": "animals",
     "category": "动物",
@@ -10979,7 +11061,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-46",
-    "index": 134,
+    "index": 135,
     "title": "回望的小鸟",
     "chapterId": "animals",
     "category": "动物",
@@ -11061,7 +11143,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-47",
-    "index": 135,
+    "index": 136,
     "title": "坐猫",
     "chapterId": "animals",
     "category": "动物",
@@ -11143,7 +11225,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-48",
-    "index": 136,
+    "index": 137,
     "title": "经典动物剪影 01",
     "chapterId": "animals",
     "category": "动物",
@@ -11225,7 +11307,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-49",
-    "index": 137,
+    "index": 138,
     "title": "经典动物剪影 02",
     "chapterId": "animals",
     "category": "动物",
@@ -11307,7 +11389,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-50",
-    "index": 138,
+    "index": 139,
     "title": "经典动物剪影 04",
     "chapterId": "animals",
     "category": "动物",
@@ -11389,7 +11471,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-51",
-    "index": 139,
+    "index": 140,
     "title": "经典动物剪影 05",
     "chapterId": "animals",
     "category": "动物",
@@ -11471,7 +11553,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-52",
-    "index": 140,
+    "index": 141,
     "title": "经典动物剪影 06",
     "chapterId": "animals",
     "category": "动物",
@@ -11553,7 +11635,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-53",
-    "index": 141,
+    "index": 142,
     "title": "经典动物剪影 07",
     "chapterId": "animals",
     "category": "动物",
@@ -11635,7 +11717,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-54",
-    "index": 142,
+    "index": 143,
     "title": "经典动物剪影 08",
     "chapterId": "animals",
     "category": "动物",
@@ -11717,7 +11799,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-55",
-    "index": 143,
+    "index": 144,
     "title": "经典动物剪影 09",
     "chapterId": "animals",
     "category": "动物",
@@ -11799,7 +11881,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-56",
-    "index": 144,
+    "index": 145,
     "title": "经典动物剪影 10",
     "chapterId": "animals",
     "category": "动物",
@@ -11881,7 +11963,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-57",
-    "index": 145,
+    "index": 146,
     "title": "经典动物剪影 11",
     "chapterId": "animals",
     "category": "动物",
@@ -11963,7 +12045,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-58",
-    "index": 146,
+    "index": 147,
     "title": "经典动物剪影 12",
     "chapterId": "animals",
     "category": "动物",
@@ -12045,7 +12127,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-59",
-    "index": 147,
+    "index": 148,
     "title": "经典动物剪影 13",
     "chapterId": "animals",
     "category": "动物",
@@ -12127,7 +12209,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-60",
-    "index": 148,
+    "index": 149,
     "title": "经典动物剪影 14",
     "chapterId": "animals",
     "category": "动物",
@@ -12209,7 +12291,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-61",
-    "index": 149,
+    "index": 150,
     "title": "经典动物剪影 15",
     "chapterId": "animals",
     "category": "动物",
@@ -12291,7 +12373,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-62",
-    "index": 150,
+    "index": 151,
     "title": "经典动物剪影 16",
     "chapterId": "animals",
     "category": "动物",
@@ -12373,7 +12455,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-63",
-    "index": 151,
+    "index": 152,
     "title": "经典动物剪影 17",
     "chapterId": "animals",
     "category": "动物",
@@ -12455,7 +12537,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-64",
-    "index": 152,
+    "index": 153,
     "title": "经典动物剪影 18",
     "chapterId": "animals",
     "category": "动物",
@@ -12537,7 +12619,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-65",
-    "index": 153,
+    "index": 154,
     "title": "经典动物剪影 19",
     "chapterId": "animals",
     "category": "动物",
@@ -12619,7 +12701,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-66",
-    "index": 154,
+    "index": 155,
     "title": "经典动物剪影 20",
     "chapterId": "animals",
     "category": "动物",
@@ -12701,7 +12783,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-67",
-    "index": 155,
+    "index": 156,
     "title": "经典动物剪影 21",
     "chapterId": "animals",
     "category": "动物",
@@ -12783,7 +12865,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-68",
-    "index": 156,
+    "index": 157,
     "title": "经典动物剪影 22",
     "chapterId": "animals",
     "category": "动物",
@@ -12865,7 +12947,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-69",
-    "index": 157,
+    "index": 158,
     "title": "经典动物剪影 23",
     "chapterId": "animals",
     "category": "动物",
@@ -12947,7 +13029,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-70",
-    "index": 158,
+    "index": 159,
     "title": "经典动物剪影 24",
     "chapterId": "animals",
     "category": "动物",
@@ -13029,7 +13111,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-71",
-    "index": 159,
+    "index": 160,
     "title": "经典动物剪影 25",
     "chapterId": "animals",
     "category": "动物",
@@ -13111,7 +13193,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-72",
-    "index": 160,
+    "index": 161,
     "title": "经典动物剪影 26",
     "chapterId": "animals",
     "category": "动物",
@@ -13193,7 +13275,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-73",
-    "index": 161,
+    "index": 162,
     "title": "经典动物剪影 27",
     "chapterId": "animals",
     "category": "动物",
@@ -13275,7 +13357,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-74",
-    "index": 162,
+    "index": 163,
     "title": "经典动物剪影 28",
     "chapterId": "animals",
     "category": "动物",
@@ -13357,7 +13439,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-75",
-    "index": 163,
+    "index": 164,
     "title": "经典动物剪影 29",
     "chapterId": "animals",
     "category": "动物",
@@ -13439,7 +13521,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-76",
-    "index": 164,
+    "index": 165,
     "title": "经典动物剪影 30",
     "chapterId": "animals",
     "category": "动物",
@@ -13521,7 +13603,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-77",
-    "index": 165,
+    "index": 166,
     "title": "经典动物剪影 31",
     "chapterId": "animals",
     "category": "动物",
@@ -13603,7 +13685,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-78",
-    "index": 166,
+    "index": 167,
     "title": "经典动物剪影 32",
     "chapterId": "animals",
     "category": "动物",
@@ -13685,7 +13767,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-79",
-    "index": 167,
+    "index": 168,
     "title": "经典动物剪影 33",
     "chapterId": "animals",
     "category": "动物",
@@ -13767,7 +13849,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-80",
-    "index": 168,
+    "index": 169,
     "title": "经典动物剪影 34",
     "chapterId": "animals",
     "category": "动物",
@@ -13849,7 +13931,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-81",
-    "index": 169,
+    "index": 170,
     "title": "经典动物剪影 35",
     "chapterId": "animals",
     "category": "动物",
@@ -13931,7 +14013,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-82",
-    "index": 170,
+    "index": 171,
     "title": "经典动物剪影 36",
     "chapterId": "animals",
     "category": "动物",
@@ -14013,7 +14095,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-83",
-    "index": 171,
+    "index": 172,
     "title": "经典动物剪影 37",
     "chapterId": "animals",
     "category": "动物",
@@ -14095,7 +14177,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-84",
-    "index": 172,
+    "index": 173,
     "title": "经典动物剪影 38",
     "chapterId": "animals",
     "category": "动物",
@@ -14177,7 +14259,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-85",
-    "index": 173,
+    "index": 174,
     "title": "经典动物剪影 40",
     "chapterId": "animals",
     "category": "动物",
@@ -14259,7 +14341,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-86",
-    "index": 174,
+    "index": 175,
     "title": "经典动物剪影 41",
     "chapterId": "animals",
     "category": "动物",
@@ -14341,7 +14423,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-87",
-    "index": 175,
+    "index": 176,
     "title": "经典动物剪影 42",
     "chapterId": "animals",
     "category": "动物",
@@ -14423,7 +14505,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-88",
-    "index": 176,
+    "index": 177,
     "title": "经典动物剪影 43",
     "chapterId": "animals",
     "category": "动物",
@@ -14505,7 +14587,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-89",
-    "index": 177,
+    "index": 178,
     "title": "经典动物剪影 44",
     "chapterId": "animals",
     "category": "动物",
@@ -14587,7 +14669,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-90",
-    "index": 178,
+    "index": 179,
     "title": "经典动物剪影 45",
     "chapterId": "animals",
     "category": "动物",
@@ -14669,7 +14751,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-91",
-    "index": 179,
+    "index": 180,
     "title": "经典动物剪影 46",
     "chapterId": "animals",
     "category": "动物",
@@ -14751,7 +14833,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-92",
-    "index": 180,
+    "index": 181,
     "title": "经典动物剪影 47",
     "chapterId": "animals",
     "category": "动物",
@@ -14833,7 +14915,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-93",
-    "index": 181,
+    "index": 182,
     "title": "经典动物剪影 49",
     "chapterId": "animals",
     "category": "动物",
@@ -14915,7 +14997,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-94",
-    "index": 182,
+    "index": 183,
     "title": "经典动物剪影 50",
     "chapterId": "animals",
     "category": "动物",
@@ -14997,7 +15079,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-95",
-    "index": 183,
+    "index": 184,
     "title": "经典动物剪影 53",
     "chapterId": "animals",
     "category": "动物",
@@ -15079,7 +15161,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-96",
-    "index": 184,
+    "index": 185,
     "title": "经典动物剪影 55",
     "chapterId": "animals",
     "category": "动物",
@@ -15161,7 +15243,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-97",
-    "index": 185,
+    "index": 186,
     "title": "经典动物剪影 56",
     "chapterId": "animals",
     "category": "动物",
@@ -15243,7 +15325,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-98",
-    "index": 186,
+    "index": 187,
     "title": "经典动物剪影 57",
     "chapterId": "animals",
     "category": "动物",
@@ -15325,7 +15407,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-99",
-    "index": 187,
+    "index": 188,
     "title": "经典动物剪影 58",
     "chapterId": "animals",
     "category": "动物",
@@ -15407,7 +15489,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-100",
-    "index": 188,
+    "index": 189,
     "title": "经典动物剪影 59",
     "chapterId": "animals",
     "category": "动物",
@@ -15489,7 +15571,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-101",
-    "index": 189,
+    "index": 190,
     "title": "经典动物剪影 60",
     "chapterId": "animals",
     "category": "动物",
@@ -15571,7 +15653,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-102",
-    "index": 190,
+    "index": 191,
     "title": "经典动物剪影 61",
     "chapterId": "animals",
     "category": "动物",
@@ -15653,7 +15735,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-103",
-    "index": 191,
+    "index": 192,
     "title": "经典动物剪影 62",
     "chapterId": "animals",
     "category": "动物",
@@ -15735,7 +15817,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-104",
-    "index": 192,
+    "index": 193,
     "title": "经典动物剪影 63",
     "chapterId": "animals",
     "category": "动物",
@@ -15817,7 +15899,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-105",
-    "index": 193,
+    "index": 194,
     "title": "经典动物剪影 64",
     "chapterId": "animals",
     "category": "动物",
@@ -15899,7 +15981,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-106",
-    "index": 194,
+    "index": 195,
     "title": "经典动物剪影 65",
     "chapterId": "animals",
     "category": "动物",
@@ -15981,7 +16063,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-107",
-    "index": 195,
+    "index": 196,
     "title": "经典动物剪影 66",
     "chapterId": "animals",
     "category": "动物",
@@ -16063,7 +16145,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-108",
-    "index": 196,
+    "index": 197,
     "title": "经典动物剪影 67",
     "chapterId": "animals",
     "category": "动物",
@@ -16145,7 +16227,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-109",
-    "index": 197,
+    "index": 198,
     "title": "经典动物剪影 68",
     "chapterId": "animals",
     "category": "动物",
@@ -16227,7 +16309,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-110",
-    "index": 198,
+    "index": 199,
     "title": "经典动物剪影 69",
     "chapterId": "animals",
     "category": "动物",
@@ -16309,7 +16391,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-111",
-    "index": 199,
+    "index": 200,
     "title": "经典鱼形 72",
     "chapterId": "animals",
     "category": "动物",
@@ -16391,7 +16473,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-112",
-    "index": 200,
+    "index": 201,
     "title": "经典鱼形 73",
     "chapterId": "animals",
     "category": "动物",
@@ -16473,7 +16555,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-113",
-    "index": 201,
+    "index": 202,
     "title": "经典鱼形 74",
     "chapterId": "animals",
     "category": "动物",
@@ -16555,7 +16637,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-114",
-    "index": 202,
+    "index": 203,
     "title": "经典鱼形 75",
     "chapterId": "animals",
     "category": "动物",
@@ -16637,7 +16719,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-115",
-    "index": 203,
+    "index": 204,
     "title": "经典鱼形 76",
     "chapterId": "animals",
     "category": "动物",
@@ -16719,7 +16801,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-116",
-    "index": 204,
+    "index": 205,
     "title": "经典鱼形 77",
     "chapterId": "animals",
     "category": "动物",
@@ -16801,7 +16883,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-117",
-    "index": 205,
+    "index": 206,
     "title": "经典鱼形 78",
     "chapterId": "animals",
     "category": "动物",
@@ -16883,7 +16965,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-118",
-    "index": 206,
+    "index": 207,
     "title": "经典鱼形 79",
     "chapterId": "animals",
     "category": "动物",
@@ -16965,7 +17047,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-119",
-    "index": 207,
+    "index": 208,
     "title": "经典鱼形 81",
     "chapterId": "animals",
     "category": "动物",
@@ -17047,7 +17129,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-120",
-    "index": 208,
+    "index": 209,
     "title": "经典鱼形 82",
     "chapterId": "animals",
     "category": "动物",
@@ -17129,7 +17211,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-121",
-    "index": 209,
+    "index": 210,
     "title": "经典鱼形 83",
     "chapterId": "animals",
     "category": "动物",
@@ -17211,7 +17293,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-122",
-    "index": 210,
+    "index": 211,
     "title": "经典鱼形 84",
     "chapterId": "animals",
     "category": "动物",
@@ -17293,7 +17375,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-123",
-    "index": 211,
+    "index": 212,
     "title": "经典鱼形 85",
     "chapterId": "animals",
     "category": "动物",
@@ -17375,7 +17457,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-124",
-    "index": 212,
+    "index": 213,
     "title": "经典鱼形 86",
     "chapterId": "animals",
     "category": "动物",
@@ -17457,7 +17539,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-125",
-    "index": 213,
+    "index": 214,
     "title": "经典鱼形 87",
     "chapterId": "animals",
     "category": "动物",
@@ -17539,7 +17621,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-126",
-    "index": 214,
+    "index": 215,
     "title": "经典鱼形 88",
     "chapterId": "animals",
     "category": "动物",
@@ -17621,7 +17703,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-127",
-    "index": 215,
+    "index": 216,
     "title": "经典鱼形 89",
     "chapterId": "animals",
     "category": "动物",
@@ -17703,7 +17785,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-128",
-    "index": 216,
+    "index": 217,
     "title": "经典鱼形 90",
     "chapterId": "animals",
     "category": "动物",
@@ -17785,7 +17867,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-129",
-    "index": 217,
+    "index": 218,
     "title": "经典鱼形 91",
     "chapterId": "animals",
     "category": "动物",
@@ -17867,7 +17949,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-130",
-    "index": 218,
+    "index": 219,
     "title": "经典鱼形 92",
     "chapterId": "animals",
     "category": "动物",
@@ -17949,7 +18031,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-131",
-    "index": 219,
+    "index": 220,
     "title": "经典鱼形 93",
     "chapterId": "animals",
     "category": "动物",
@@ -18031,7 +18113,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-132",
-    "index": 220,
+    "index": 221,
     "title": "经典鱼形 94",
     "chapterId": "animals",
     "category": "动物",
@@ -18113,7 +18195,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-133",
-    "index": 221,
+    "index": 222,
     "title": "经典鱼形 95",
     "chapterId": "animals",
     "category": "动物",
@@ -18195,7 +18277,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-134",
-    "index": 222,
+    "index": 223,
     "title": "经典鱼形 96",
     "chapterId": "animals",
     "category": "动物",
@@ -18277,7 +18359,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-135",
-    "index": 223,
+    "index": 224,
     "title": "经典鱼形 97",
     "chapterId": "animals",
     "category": "动物",
@@ -18359,7 +18441,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-136",
-    "index": 224,
+    "index": 225,
     "title": "经典鱼形 98",
     "chapterId": "animals",
     "category": "动物",
@@ -18441,7 +18523,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-137",
-    "index": 225,
+    "index": 226,
     "title": "经典鱼形 99",
     "chapterId": "animals",
     "category": "动物",
@@ -18523,7 +18605,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-138",
-    "index": 226,
+    "index": 227,
     "title": "经典鱼形 100",
     "chapterId": "animals",
     "category": "动物",
@@ -18605,7 +18687,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-139",
-    "index": 227,
+    "index": 228,
     "title": "经典鱼形 101",
     "chapterId": "animals",
     "category": "动物",
@@ -18687,7 +18769,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-140",
-    "index": 228,
+    "index": 229,
     "title": "经典鱼形 102",
     "chapterId": "animals",
     "category": "动物",
@@ -18769,7 +18851,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-141",
-    "index": 229,
+    "index": 230,
     "title": "经典猫形 104",
     "chapterId": "animals",
     "category": "动物",
@@ -18851,7 +18933,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-142",
-    "index": 230,
+    "index": 231,
     "title": "经典猫形 105",
     "chapterId": "animals",
     "category": "动物",
@@ -18933,7 +19015,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-143",
-    "index": 231,
+    "index": 232,
     "title": "经典猫形 106",
     "chapterId": "animals",
     "category": "动物",
@@ -19015,7 +19097,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-144",
-    "index": 232,
+    "index": 233,
     "title": "经典猫形 107",
     "chapterId": "animals",
     "category": "动物",
@@ -19097,7 +19179,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-145",
-    "index": 233,
+    "index": 234,
     "title": "经典猫形 108",
     "chapterId": "animals",
     "category": "动物",
@@ -19179,7 +19261,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-146",
-    "index": 234,
+    "index": 235,
     "title": "经典猫形 109",
     "chapterId": "animals",
     "category": "动物",
@@ -19261,7 +19343,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-147",
-    "index": 235,
+    "index": 236,
     "title": "经典猫形 110",
     "chapterId": "animals",
     "category": "动物",
@@ -19343,7 +19425,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-148",
-    "index": 236,
+    "index": 237,
     "title": "经典猫形 111",
     "chapterId": "animals",
     "category": "动物",
@@ -19425,7 +19507,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-149",
-    "index": 237,
+    "index": 238,
     "title": "经典猫形 112",
     "chapterId": "animals",
     "category": "动物",
@@ -19507,7 +19589,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-150",
-    "index": 238,
+    "index": 239,
     "title": "经典猫形 113",
     "chapterId": "animals",
     "category": "动物",
@@ -19589,7 +19671,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-151",
-    "index": 239,
+    "index": 240,
     "title": "经典猫形 114",
     "chapterId": "animals",
     "category": "动物",
@@ -19671,7 +19753,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-152",
-    "index": 240,
+    "index": 241,
     "title": "经典猫形 115",
     "chapterId": "animals",
     "category": "动物",
@@ -19753,7 +19835,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-153",
-    "index": 241,
+    "index": 242,
     "title": "经典猫形 116",
     "chapterId": "animals",
     "category": "动物",
@@ -19835,7 +19917,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-154",
-    "index": 242,
+    "index": 243,
     "title": "经典猫形 117",
     "chapterId": "animals",
     "category": "动物",
@@ -19917,7 +19999,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-155",
-    "index": 243,
+    "index": 244,
     "title": "经典猫形 118",
     "chapterId": "animals",
     "category": "动物",
@@ -19999,7 +20081,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-156",
-    "index": 244,
+    "index": 245,
     "title": "经典猫形 119",
     "chapterId": "animals",
     "category": "动物",
@@ -20081,7 +20163,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-157",
-    "index": 245,
+    "index": 246,
     "title": "经典猫形 120",
     "chapterId": "animals",
     "category": "动物",
@@ -20163,7 +20245,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-158",
-    "index": 246,
+    "index": 247,
     "title": "经典猫形 121",
     "chapterId": "animals",
     "category": "动物",
@@ -20245,7 +20327,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-159",
-    "index": 247,
+    "index": 248,
     "title": "经典猫形 122",
     "chapterId": "animals",
     "category": "动物",
@@ -20327,7 +20409,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-160",
-    "index": 248,
+    "index": 249,
     "title": "经典猫形 123",
     "chapterId": "animals",
     "category": "动物",
@@ -20409,7 +20491,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-161",
-    "index": 249,
+    "index": 250,
     "title": "经典狗形 124",
     "chapterId": "animals",
     "category": "动物",
@@ -20491,7 +20573,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-162",
-    "index": 250,
+    "index": 251,
     "title": "经典狗形 125",
     "chapterId": "animals",
     "category": "动物",
@@ -20573,7 +20655,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-163",
-    "index": 251,
+    "index": 252,
     "title": "经典狗形 126",
     "chapterId": "animals",
     "category": "动物",
@@ -20655,7 +20737,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-164",
-    "index": 252,
+    "index": 253,
     "title": "经典狗形 127",
     "chapterId": "animals",
     "category": "动物",
@@ -20737,7 +20819,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-165",
-    "index": 253,
+    "index": 254,
     "title": "经典狗形 128",
     "chapterId": "animals",
     "category": "动物",
@@ -20819,7 +20901,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-166",
-    "index": 254,
+    "index": 255,
     "title": "经典狗形 129",
     "chapterId": "animals",
     "category": "动物",
@@ -20901,7 +20983,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-167",
-    "index": 255,
+    "index": 256,
     "title": "经典狗形 130",
     "chapterId": "animals",
     "category": "动物",
@@ -20983,7 +21065,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-168",
-    "index": 256,
+    "index": 257,
     "title": "经典狗形 131",
     "chapterId": "animals",
     "category": "动物",
@@ -21065,7 +21147,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-169",
-    "index": 257,
+    "index": 258,
     "title": "经典狗形 132",
     "chapterId": "animals",
     "category": "动物",
@@ -21147,7 +21229,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-170",
-    "index": 258,
+    "index": 259,
     "title": "经典狗形 133",
     "chapterId": "animals",
     "category": "动物",
@@ -21229,7 +21311,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-171",
-    "index": 259,
+    "index": 260,
     "title": "经典狗形 134",
     "chapterId": "animals",
     "category": "动物",
@@ -21311,7 +21393,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-172",
-    "index": 260,
+    "index": 261,
     "title": "经典狗形 135",
     "chapterId": "animals",
     "category": "动物",
@@ -21393,7 +21475,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-173",
-    "index": 261,
+    "index": 262,
     "title": "经典狗形 136",
     "chapterId": "animals",
     "category": "动物",
@@ -21475,7 +21557,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-174",
-    "index": 262,
+    "index": 263,
     "title": "经典狗形 137",
     "chapterId": "animals",
     "category": "动物",
@@ -21557,7 +21639,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-175",
-    "index": 263,
+    "index": 264,
     "title": "经典狗形 138",
     "chapterId": "animals",
     "category": "动物",
@@ -21639,7 +21721,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-176",
-    "index": 264,
+    "index": 265,
     "title": "经典狗形 139",
     "chapterId": "animals",
     "category": "动物",
@@ -21721,7 +21803,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-177",
-    "index": 265,
+    "index": 266,
     "title": "经典狗形 140",
     "chapterId": "animals",
     "category": "动物",
@@ -21803,7 +21885,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-178",
-    "index": 266,
+    "index": 267,
     "title": "经典狗形 141",
     "chapterId": "animals",
     "category": "动物",
@@ -21885,7 +21967,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-179",
-    "index": 267,
+    "index": 268,
     "title": "经典狗形 142",
     "chapterId": "animals",
     "category": "动物",
@@ -21967,7 +22049,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-180",
-    "index": 268,
+    "index": 269,
     "title": "经典狗形 143",
     "chapterId": "animals",
     "category": "动物",
@@ -22049,7 +22131,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-181",
-    "index": 269,
+    "index": 270,
     "title": "经典狗形 144",
     "chapterId": "animals",
     "category": "动物",
@@ -22131,7 +22213,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-182",
-    "index": 270,
+    "index": 271,
     "title": "经典狗形 145",
     "chapterId": "animals",
     "category": "动物",
@@ -22213,7 +22295,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-183",
-    "index": 271,
+    "index": 272,
     "title": "经典狗形 146",
     "chapterId": "animals",
     "category": "动物",
@@ -22295,7 +22377,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-184",
-    "index": 272,
+    "index": 273,
     "title": "经典狗形 147",
     "chapterId": "animals",
     "category": "动物",
@@ -22377,7 +22459,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-185",
-    "index": 273,
+    "index": 274,
     "title": "经典狗形 148",
     "chapterId": "animals",
     "category": "动物",
@@ -22459,7 +22541,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-186",
-    "index": 274,
+    "index": 275,
     "title": "经典狗形 149",
     "chapterId": "animals",
     "category": "动物",
@@ -22541,7 +22623,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "ani-187",
-    "index": 275,
+    "index": 276,
     "title": "经典狗形 150",
     "chapterId": "animals",
     "category": "动物",
@@ -22623,7 +22705,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-01",
-    "index": 276,
+    "index": 277,
     "title": "人",
     "chapterId": "people",
     "category": "人物",
@@ -22705,7 +22787,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-02",
-    "index": 277,
+    "index": 278,
     "title": "舞者",
     "chapterId": "people",
     "category": "人物",
@@ -22787,7 +22869,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-03",
-    "index": 278,
+    "index": 279,
     "title": "面向左的人",
     "chapterId": "people",
     "category": "人物",
@@ -22869,7 +22951,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-04",
-    "index": 279,
+    "index": 280,
     "title": "向左的舞者",
     "chapterId": "people",
     "category": "人物",
@@ -22951,7 +23033,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-05",
-    "index": 280,
+    "index": 281,
     "title": "经典人形 03",
     "chapterId": "people",
     "category": "人物",
@@ -23033,7 +23115,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-06",
-    "index": 281,
+    "index": 282,
     "title": "经典人形 04",
     "chapterId": "people",
     "category": "人物",
@@ -23115,7 +23197,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-07",
-    "index": 282,
+    "index": 283,
     "title": "经典人形 05",
     "chapterId": "people",
     "category": "人物",
@@ -23197,7 +23279,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-08",
-    "index": 283,
+    "index": 284,
     "title": "经典人形 06",
     "chapterId": "people",
     "category": "人物",
@@ -23279,7 +23361,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-09",
-    "index": 284,
+    "index": 285,
     "title": "经典人形 07",
     "chapterId": "people",
     "category": "人物",
@@ -23361,7 +23443,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-10",
-    "index": 285,
+    "index": 286,
     "title": "经典人形 08",
     "chapterId": "people",
     "category": "人物",
@@ -23443,7 +23525,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-11",
-    "index": 286,
+    "index": 287,
     "title": "经典人形 09",
     "chapterId": "people",
     "category": "人物",
@@ -23525,7 +23607,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-12",
-    "index": 287,
+    "index": 288,
     "title": "经典人形 10",
     "chapterId": "people",
     "category": "人物",
@@ -23607,7 +23689,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-13",
-    "index": 288,
+    "index": 289,
     "title": "经典人形 11",
     "chapterId": "people",
     "category": "人物",
@@ -23689,7 +23771,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-14",
-    "index": 289,
+    "index": 290,
     "title": "经典人形 12",
     "chapterId": "people",
     "category": "人物",
@@ -23771,7 +23853,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-15",
-    "index": 290,
+    "index": 291,
     "title": "经典人形 13",
     "chapterId": "people",
     "category": "人物",
@@ -23853,7 +23935,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-16",
-    "index": 291,
+    "index": 292,
     "title": "经典人形 14",
     "chapterId": "people",
     "category": "人物",
@@ -23935,7 +24017,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-17",
-    "index": 292,
+    "index": 293,
     "title": "经典人形 15",
     "chapterId": "people",
     "category": "人物",
@@ -24017,7 +24099,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-18",
-    "index": 293,
+    "index": 294,
     "title": "经典人形 16",
     "chapterId": "people",
     "category": "人物",
@@ -24099,7 +24181,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-19",
-    "index": 294,
+    "index": 295,
     "title": "经典人形 17",
     "chapterId": "people",
     "category": "人物",
@@ -24181,7 +24263,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-20",
-    "index": 295,
+    "index": 296,
     "title": "经典人形 18",
     "chapterId": "people",
     "category": "人物",
@@ -24263,7 +24345,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-21",
-    "index": 296,
+    "index": 297,
     "title": "经典人形 19",
     "chapterId": "people",
     "category": "人物",
@@ -24345,7 +24427,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-22",
-    "index": 297,
+    "index": 298,
     "title": "经典人形 20",
     "chapterId": "people",
     "category": "人物",
@@ -24427,7 +24509,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-23",
-    "index": 298,
+    "index": 299,
     "title": "经典人形 21",
     "chapterId": "people",
     "category": "人物",
@@ -24509,7 +24591,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-24",
-    "index": 299,
+    "index": 300,
     "title": "经典人形 22",
     "chapterId": "people",
     "category": "人物",
@@ -24591,7 +24673,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-25",
-    "index": 300,
+    "index": 301,
     "title": "经典人形 23",
     "chapterId": "people",
     "category": "人物",
@@ -24673,7 +24755,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-26",
-    "index": 301,
+    "index": 302,
     "title": "经典人形 24",
     "chapterId": "people",
     "category": "人物",
@@ -24755,7 +24837,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-27",
-    "index": 302,
+    "index": 303,
     "title": "经典人形 25",
     "chapterId": "people",
     "category": "人物",
@@ -24837,7 +24919,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-28",
-    "index": 303,
+    "index": 304,
     "title": "经典人形 26",
     "chapterId": "people",
     "category": "人物",
@@ -24919,7 +25001,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-29",
-    "index": 304,
+    "index": 305,
     "title": "经典人形 27",
     "chapterId": "people",
     "category": "人物",
@@ -25001,7 +25083,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-30",
-    "index": 305,
+    "index": 306,
     "title": "经典人形 28",
     "chapterId": "people",
     "category": "人物",
@@ -25083,7 +25165,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-31",
-    "index": 306,
+    "index": 307,
     "title": "经典人形 29",
     "chapterId": "people",
     "category": "人物",
@@ -25165,7 +25247,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-32",
-    "index": 307,
+    "index": 308,
     "title": "经典人形 30",
     "chapterId": "people",
     "category": "人物",
@@ -25247,7 +25329,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-33",
-    "index": 308,
+    "index": 309,
     "title": "经典人形 31",
     "chapterId": "people",
     "category": "人物",
@@ -25329,7 +25411,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-34",
-    "index": 309,
+    "index": 310,
     "title": "经典人形 34",
     "chapterId": "people",
     "category": "人物",
@@ -25411,7 +25493,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-35",
-    "index": 310,
+    "index": 311,
     "title": "经典人形 36",
     "chapterId": "people",
     "category": "人物",
@@ -25493,7 +25575,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-36",
-    "index": 311,
+    "index": 312,
     "title": "经典人形 37",
     "chapterId": "people",
     "category": "人物",
@@ -25575,7 +25657,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-37",
-    "index": 312,
+    "index": 313,
     "title": "经典人形 38",
     "chapterId": "people",
     "category": "人物",
@@ -25657,7 +25739,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-38",
-    "index": 313,
+    "index": 314,
     "title": "经典人形 39",
     "chapterId": "people",
     "category": "人物",
@@ -25739,7 +25821,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-39",
-    "index": 314,
+    "index": 315,
     "title": "经典人形 40",
     "chapterId": "people",
     "category": "人物",
@@ -25821,7 +25903,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-40",
-    "index": 315,
+    "index": 316,
     "title": "经典人形 41",
     "chapterId": "people",
     "category": "人物",
@@ -25903,7 +25985,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-41",
-    "index": 316,
+    "index": 317,
     "title": "经典人形 42",
     "chapterId": "people",
     "category": "人物",
@@ -25985,7 +26067,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-42",
-    "index": 317,
+    "index": 318,
     "title": "经典人形 43",
     "chapterId": "people",
     "category": "人物",
@@ -26067,7 +26149,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-43",
-    "index": 318,
+    "index": 319,
     "title": "经典人形 44",
     "chapterId": "people",
     "category": "人物",
@@ -26149,7 +26231,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-44",
-    "index": 319,
+    "index": 320,
     "title": "经典人形 45",
     "chapterId": "people",
     "category": "人物",
@@ -26231,7 +26313,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-45",
-    "index": 320,
+    "index": 321,
     "title": "经典人形 46",
     "chapterId": "people",
     "category": "人物",
@@ -26313,7 +26395,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-46",
-    "index": 321,
+    "index": 322,
     "title": "经典人形 47",
     "chapterId": "people",
     "category": "人物",
@@ -26395,7 +26477,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-47",
-    "index": 322,
+    "index": 323,
     "title": "经典人形 48",
     "chapterId": "people",
     "category": "人物",
@@ -26477,7 +26559,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-48",
-    "index": 323,
+    "index": 324,
     "title": "经典人形 49",
     "chapterId": "people",
     "category": "人物",
@@ -26559,7 +26641,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-49",
-    "index": 324,
+    "index": 325,
     "title": "经典人形 50",
     "chapterId": "people",
     "category": "人物",
@@ -26641,7 +26723,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-50",
-    "index": 325,
+    "index": 326,
     "title": "经典人形 51",
     "chapterId": "people",
     "category": "人物",
@@ -26723,7 +26805,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-51",
-    "index": 326,
+    "index": 327,
     "title": "经典人形 53",
     "chapterId": "people",
     "category": "人物",
@@ -26805,7 +26887,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-52",
-    "index": 327,
+    "index": 328,
     "title": "经典人形 54",
     "chapterId": "people",
     "category": "人物",
@@ -26887,7 +26969,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-53",
-    "index": 328,
+    "index": 329,
     "title": "经典人形 55",
     "chapterId": "people",
     "category": "人物",
@@ -26969,7 +27051,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-54",
-    "index": 329,
+    "index": 330,
     "title": "经典人形 56",
     "chapterId": "people",
     "category": "人物",
@@ -27051,7 +27133,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-55",
-    "index": 330,
+    "index": 331,
     "title": "经典人形 57",
     "chapterId": "people",
     "category": "人物",
@@ -27133,7 +27215,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-56",
-    "index": 331,
+    "index": 332,
     "title": "经典人形 58",
     "chapterId": "people",
     "category": "人物",
@@ -27215,7 +27297,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-57",
-    "index": 332,
+    "index": 333,
     "title": "经典人形 59",
     "chapterId": "people",
     "category": "人物",
@@ -27297,7 +27379,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-58",
-    "index": 333,
+    "index": 334,
     "title": "经典人形 60",
     "chapterId": "people",
     "category": "人物",
@@ -27379,7 +27461,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-59",
-    "index": 334,
+    "index": 335,
     "title": "经典人形 61",
     "chapterId": "people",
     "category": "人物",
@@ -27461,7 +27543,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-60",
-    "index": 335,
+    "index": 336,
     "title": "经典人形 62",
     "chapterId": "people",
     "category": "人物",
@@ -27543,7 +27625,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-61",
-    "index": 336,
+    "index": 337,
     "title": "经典人形 63",
     "chapterId": "people",
     "category": "人物",
@@ -27625,7 +27707,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-62",
-    "index": 337,
+    "index": 338,
     "title": "经典人形 64",
     "chapterId": "people",
     "category": "人物",
@@ -27707,7 +27789,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-63",
-    "index": 338,
+    "index": 339,
     "title": "经典人形 65",
     "chapterId": "people",
     "category": "人物",
@@ -27789,7 +27871,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-64",
-    "index": 339,
+    "index": 340,
     "title": "经典人形 66",
     "chapterId": "people",
     "category": "人物",
@@ -27871,7 +27953,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-65",
-    "index": 340,
+    "index": 341,
     "title": "经典人形 67",
     "chapterId": "people",
     "category": "人物",
@@ -27953,7 +28035,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-66",
-    "index": 341,
+    "index": 342,
     "title": "经典人形 68",
     "chapterId": "people",
     "category": "人物",
@@ -28035,7 +28117,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-67",
-    "index": 342,
+    "index": 343,
     "title": "经典人形 69",
     "chapterId": "people",
     "category": "人物",
@@ -28117,7 +28199,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-68",
-    "index": 343,
+    "index": 344,
     "title": "经典人形 70",
     "chapterId": "people",
     "category": "人物",
@@ -28199,7 +28281,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-69",
-    "index": 344,
+    "index": 345,
     "title": "经典人形 71",
     "chapterId": "people",
     "category": "人物",
@@ -28281,7 +28363,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-70",
-    "index": 345,
+    "index": 346,
     "title": "经典人形 72",
     "chapterId": "people",
     "category": "人物",
@@ -28363,7 +28445,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-71",
-    "index": 346,
+    "index": 347,
     "title": "经典人形 73",
     "chapterId": "people",
     "category": "人物",
@@ -28445,7 +28527,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-72",
-    "index": 347,
+    "index": 348,
     "title": "经典人形 74",
     "chapterId": "people",
     "category": "人物",
@@ -28527,7 +28609,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-73",
-    "index": 348,
+    "index": 349,
     "title": "经典人形 76",
     "chapterId": "people",
     "category": "人物",
@@ -28609,7 +28691,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-74",
-    "index": 349,
+    "index": 350,
     "title": "经典人形 77",
     "chapterId": "people",
     "category": "人物",
@@ -28691,7 +28773,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-75",
-    "index": 350,
+    "index": 351,
     "title": "经典人形 78",
     "chapterId": "people",
     "category": "人物",
@@ -28773,7 +28855,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-76",
-    "index": 351,
+    "index": 352,
     "title": "经典人形 79",
     "chapterId": "people",
     "category": "人物",
@@ -28855,7 +28937,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-77",
-    "index": 352,
+    "index": 353,
     "title": "经典人形 80",
     "chapterId": "people",
     "category": "人物",
@@ -28937,7 +29019,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-78",
-    "index": 353,
+    "index": 354,
     "title": "经典人形 81",
     "chapterId": "people",
     "category": "人物",
@@ -29019,7 +29101,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-79",
-    "index": 354,
+    "index": 355,
     "title": "经典人形 82",
     "chapterId": "people",
     "category": "人物",
@@ -29101,7 +29183,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-80",
-    "index": 355,
+    "index": 356,
     "title": "经典人形 83",
     "chapterId": "people",
     "category": "人物",
@@ -29183,7 +29265,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-81",
-    "index": 356,
+    "index": 357,
     "title": "经典人形 84",
     "chapterId": "people",
     "category": "人物",
@@ -29265,7 +29347,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-82",
-    "index": 357,
+    "index": 358,
     "title": "经典人形 85",
     "chapterId": "people",
     "category": "人物",
@@ -29347,7 +29429,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-83",
-    "index": 358,
+    "index": 359,
     "title": "经典人形 86",
     "chapterId": "people",
     "category": "人物",
@@ -29429,7 +29511,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-84",
-    "index": 359,
+    "index": 360,
     "title": "经典人形 87",
     "chapterId": "people",
     "category": "人物",
@@ -29511,7 +29593,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-85",
-    "index": 360,
+    "index": 361,
     "title": "经典人形 88",
     "chapterId": "people",
     "category": "人物",
@@ -29593,7 +29675,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-86",
-    "index": 361,
+    "index": 362,
     "title": "经典人形 89",
     "chapterId": "people",
     "category": "人物",
@@ -29675,7 +29757,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-87",
-    "index": 362,
+    "index": 363,
     "title": "经典人形 90",
     "chapterId": "people",
     "category": "人物",
@@ -29757,7 +29839,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "peo-88",
-    "index": 363,
+    "index": 364,
     "title": "经典人形 91",
     "chapterId": "people",
     "category": "人物",
@@ -29839,7 +29921,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-01",
-    "index": 364,
+    "index": 365,
     "title": "小船",
     "chapterId": "transport",
     "category": "交通",
@@ -29921,7 +30003,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-02",
-    "index": 365,
+    "index": 366,
     "title": "双帆船",
     "chapterId": "transport",
     "category": "交通",
@@ -30003,7 +30085,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-03",
-    "index": 366,
+    "index": 367,
     "title": "单帆船",
     "chapterId": "transport",
     "category": "交通",
@@ -30085,7 +30167,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-04",
-    "index": 367,
+    "index": 368,
     "title": "经典小船 01",
     "chapterId": "transport",
     "category": "交通",
@@ -30167,7 +30249,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-05",
-    "index": 368,
+    "index": 369,
     "title": "经典小船 02",
     "chapterId": "transport",
     "category": "交通",
@@ -30249,7 +30331,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-06",
-    "index": 369,
+    "index": 370,
     "title": "经典小船 03",
     "chapterId": "transport",
     "category": "交通",
@@ -30331,7 +30413,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-07",
-    "index": 370,
+    "index": 371,
     "title": "经典小船 04",
     "chapterId": "transport",
     "category": "交通",
@@ -30413,7 +30495,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-08",
-    "index": 371,
+    "index": 372,
     "title": "经典小船 05",
     "chapterId": "transport",
     "category": "交通",
@@ -30495,7 +30577,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-09",
-    "index": 372,
+    "index": 373,
     "title": "经典小船 06",
     "chapterId": "transport",
     "category": "交通",
@@ -30577,7 +30659,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-10",
-    "index": 373,
+    "index": 374,
     "title": "经典小船 07",
     "chapterId": "transport",
     "category": "交通",
@@ -30659,7 +30741,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-11",
-    "index": 374,
+    "index": 375,
     "title": "经典小船 08",
     "chapterId": "transport",
     "category": "交通",
@@ -30741,7 +30823,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-12",
-    "index": 375,
+    "index": 376,
     "title": "经典小船 09",
     "chapterId": "transport",
     "category": "交通",
@@ -30823,7 +30905,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-13",
-    "index": 376,
+    "index": 377,
     "title": "经典小船 10",
     "chapterId": "transport",
     "category": "交通",
@@ -30905,7 +30987,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-14",
-    "index": 377,
+    "index": 378,
     "title": "经典小船 11",
     "chapterId": "transport",
     "category": "交通",
@@ -30987,7 +31069,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-15",
-    "index": 378,
+    "index": 379,
     "title": "经典小船 12",
     "chapterId": "transport",
     "category": "交通",
@@ -31069,7 +31151,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-16",
-    "index": 379,
+    "index": 380,
     "title": "经典小船 13",
     "chapterId": "transport",
     "category": "交通",
@@ -31151,7 +31233,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-17",
-    "index": 380,
+    "index": 381,
     "title": "经典小船 14",
     "chapterId": "transport",
     "category": "交通",
@@ -31233,7 +31315,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-18",
-    "index": 381,
+    "index": 382,
     "title": "经典小船 15",
     "chapterId": "transport",
     "category": "交通",
@@ -31315,7 +31397,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-19",
-    "index": 382,
+    "index": 383,
     "title": "经典小船 17",
     "chapterId": "transport",
     "category": "交通",
@@ -31397,7 +31479,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-20",
-    "index": 383,
+    "index": 384,
     "title": "经典小船 18",
     "chapterId": "transport",
     "category": "交通",
@@ -31479,7 +31561,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-21",
-    "index": 384,
+    "index": 385,
     "title": "经典小船 19",
     "chapterId": "transport",
     "category": "交通",
@@ -31561,7 +31643,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-22",
-    "index": 385,
+    "index": 386,
     "title": "经典小船 21",
     "chapterId": "transport",
     "category": "交通",
@@ -31643,7 +31725,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-23",
-    "index": 386,
+    "index": 387,
     "title": "经典小船 22",
     "chapterId": "transport",
     "category": "交通",
@@ -31725,7 +31807,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-24",
-    "index": 387,
+    "index": 388,
     "title": "经典小船 23",
     "chapterId": "transport",
     "category": "交通",
@@ -31807,7 +31889,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-25",
-    "index": 388,
+    "index": 389,
     "title": "经典小船 24",
     "chapterId": "transport",
     "category": "交通",
@@ -31889,7 +31971,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-26",
-    "index": 389,
+    "index": 390,
     "title": "经典小船 25",
     "chapterId": "transport",
     "category": "交通",
@@ -31971,7 +32053,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-27",
-    "index": 390,
+    "index": 391,
     "title": "经典小船 26",
     "chapterId": "transport",
     "category": "交通",
@@ -32053,7 +32135,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-28",
-    "index": 391,
+    "index": 392,
     "title": "经典小船 27",
     "chapterId": "transport",
     "category": "交通",
@@ -32135,7 +32217,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-29",
-    "index": 392,
+    "index": 393,
     "title": "经典小船 28",
     "chapterId": "transport",
     "category": "交通",
@@ -32217,7 +32299,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-30",
-    "index": 393,
+    "index": 394,
     "title": "经典小船 29",
     "chapterId": "transport",
     "category": "交通",
@@ -32299,7 +32381,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-31",
-    "index": 394,
+    "index": 395,
     "title": "经典小船 32",
     "chapterId": "transport",
     "category": "交通",
@@ -32381,7 +32463,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-32",
-    "index": 395,
+    "index": 396,
     "title": "经典小船 33",
     "chapterId": "transport",
     "category": "交通",
@@ -32463,7 +32545,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-33",
-    "index": 396,
+    "index": 397,
     "title": "经典小船 34",
     "chapterId": "transport",
     "category": "交通",
@@ -32545,7 +32627,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-34",
-    "index": 397,
+    "index": 398,
     "title": "经典小船 35",
     "chapterId": "transport",
     "category": "交通",
@@ -32627,7 +32709,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-35",
-    "index": 398,
+    "index": 399,
     "title": "经典小船 36",
     "chapterId": "transport",
     "category": "交通",
@@ -32709,7 +32791,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-36",
-    "index": 399,
+    "index": 400,
     "title": "经典小船 37",
     "chapterId": "transport",
     "category": "交通",
@@ -32791,7 +32873,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-37",
-    "index": 400,
+    "index": 401,
     "title": "经典小船 38",
     "chapterId": "transport",
     "category": "交通",
@@ -32873,7 +32955,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-38",
-    "index": 401,
+    "index": 402,
     "title": "经典小船 39",
     "chapterId": "transport",
     "category": "交通",
@@ -32955,7 +33037,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-39",
-    "index": 402,
+    "index": 403,
     "title": "经典小船 40",
     "chapterId": "transport",
     "category": "交通",
@@ -33037,7 +33119,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-40",
-    "index": 403,
+    "index": 404,
     "title": "经典小船 41",
     "chapterId": "transport",
     "category": "交通",
@@ -33119,7 +33201,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-41",
-    "index": 404,
+    "index": 405,
     "title": "经典小船 43",
     "chapterId": "transport",
     "category": "交通",
@@ -33201,7 +33283,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-42",
-    "index": 405,
+    "index": 406,
     "title": "经典小船 44",
     "chapterId": "transport",
     "category": "交通",
@@ -33283,7 +33365,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-43",
-    "index": 406,
+    "index": 407,
     "title": "经典小船 46",
     "chapterId": "transport",
     "category": "交通",
@@ -33365,7 +33447,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-44",
-    "index": 407,
+    "index": 408,
     "title": "经典小船 47",
     "chapterId": "transport",
     "category": "交通",
@@ -33447,7 +33529,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-45",
-    "index": 408,
+    "index": 409,
     "title": "经典小船 48",
     "chapterId": "transport",
     "category": "交通",
@@ -33529,7 +33611,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-46",
-    "index": 409,
+    "index": 410,
     "title": "经典小船 49",
     "chapterId": "transport",
     "category": "交通",
@@ -33611,7 +33693,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-47",
-    "index": 410,
+    "index": 411,
     "title": "经典小船 50",
     "chapterId": "transport",
     "category": "交通",
@@ -33693,7 +33775,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "tra-48",
-    "index": 411,
+    "index": 412,
     "title": "经典小船 51",
     "chapterId": "transport",
     "category": "交通",
@@ -33775,7 +33857,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-01",
-    "index": 412,
+    "index": 413,
     "title": "坡顶小屋",
     "chapterId": "architecture",
     "category": "建筑",
@@ -33857,7 +33939,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-02",
-    "index": 413,
+    "index": 414,
     "title": "尖塔",
     "chapterId": "architecture",
     "category": "建筑",
@@ -33939,7 +34021,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-03",
-    "index": 414,
+    "index": 415,
     "title": "左坡小屋",
     "chapterId": "architecture",
     "category": "建筑",
@@ -34021,7 +34103,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-04",
-    "index": 415,
+    "index": 416,
     "title": "反向斜塔",
     "chapterId": "architecture",
     "category": "建筑",
@@ -34103,7 +34185,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-05",
-    "index": 416,
+    "index": 417,
     "title": "折坡长廊",
     "chapterId": "architecture",
     "category": "建筑",
@@ -34185,7 +34267,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-06",
-    "index": 417,
+    "index": 418,
     "title": "右坡小屋",
     "chapterId": "architecture",
     "category": "建筑",
@@ -34267,7 +34349,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-07",
-    "index": 418,
+    "index": 419,
     "title": "丁字塔楼",
     "chapterId": "architecture",
     "category": "建筑",
@@ -34349,7 +34431,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-08",
-    "index": 419,
+    "index": 420,
     "title": "折角塔",
     "chapterId": "architecture",
     "category": "建筑",
@@ -34431,7 +34513,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-09",
-    "index": 420,
+    "index": 421,
     "title": "斜顶长屋",
     "chapterId": "architecture",
     "category": "建筑",
@@ -34513,7 +34595,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-10",
-    "index": 421,
+    "index": 422,
     "title": "右斜顶长屋",
     "chapterId": "architecture",
     "category": "建筑",
@@ -34595,7 +34677,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-11",
-    "index": 422,
+    "index": 423,
     "title": "斜坡长廊",
     "chapterId": "architecture",
     "category": "建筑",
@@ -34677,7 +34759,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-12",
-    "index": 423,
+    "index": 424,
     "title": "宽檐塔楼",
     "chapterId": "architecture",
     "category": "建筑",
@@ -34759,7 +34841,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-13",
-    "index": 424,
+    "index": 425,
     "title": "斜塔",
     "chapterId": "architecture",
     "category": "建筑",
@@ -34841,7 +34923,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-14",
-    "index": 425,
+    "index": 426,
     "title": "经典建筑 02",
     "chapterId": "architecture",
     "category": "建筑",
@@ -34923,7 +35005,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-15",
-    "index": 426,
+    "index": 427,
     "title": "经典建筑 04",
     "chapterId": "architecture",
     "category": "建筑",
@@ -35005,7 +35087,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-16",
-    "index": 427,
+    "index": 428,
     "title": "经典建筑 06",
     "chapterId": "architecture",
     "category": "建筑",
@@ -35087,7 +35169,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-17",
-    "index": 428,
+    "index": 429,
     "title": "经典建筑 08",
     "chapterId": "architecture",
     "category": "建筑",
@@ -35169,7 +35251,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-18",
-    "index": 429,
+    "index": 430,
     "title": "经典建筑 09",
     "chapterId": "architecture",
     "category": "建筑",
@@ -35251,7 +35333,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-19",
-    "index": 430,
+    "index": 431,
     "title": "经典建筑 10",
     "chapterId": "architecture",
     "category": "建筑",
@@ -35333,7 +35415,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-20",
-    "index": 431,
+    "index": 432,
     "title": "经典建筑 11",
     "chapterId": "architecture",
     "category": "建筑",
@@ -35415,7 +35497,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-21",
-    "index": 432,
+    "index": 433,
     "title": "经典建筑 12",
     "chapterId": "architecture",
     "category": "建筑",
@@ -35497,7 +35579,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-22",
-    "index": 433,
+    "index": 434,
     "title": "经典建筑 13",
     "chapterId": "architecture",
     "category": "建筑",
@@ -35579,7 +35661,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-23",
-    "index": 434,
+    "index": 435,
     "title": "经典建筑 15",
     "chapterId": "architecture",
     "category": "建筑",
@@ -35661,7 +35743,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-24",
-    "index": 435,
+    "index": 436,
     "title": "经典建筑 16",
     "chapterId": "architecture",
     "category": "建筑",
@@ -35743,7 +35825,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-25",
-    "index": 436,
+    "index": 437,
     "title": "经典建筑 17",
     "chapterId": "architecture",
     "category": "建筑",
@@ -35825,7 +35907,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-26",
-    "index": 437,
+    "index": 438,
     "title": "经典建筑 18",
     "chapterId": "architecture",
     "category": "建筑",
@@ -35907,7 +35989,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-27",
-    "index": 438,
+    "index": 439,
     "title": "经典建筑 19",
     "chapterId": "architecture",
     "category": "建筑",
@@ -35989,7 +36071,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-28",
-    "index": 439,
+    "index": 440,
     "title": "经典建筑 21",
     "chapterId": "architecture",
     "category": "建筑",
@@ -36071,7 +36153,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-29",
-    "index": 440,
+    "index": 441,
     "title": "经典建筑 22",
     "chapterId": "architecture",
     "category": "建筑",
@@ -36153,7 +36235,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-30",
-    "index": 441,
+    "index": 442,
     "title": "经典建筑 23",
     "chapterId": "architecture",
     "category": "建筑",
@@ -36235,7 +36317,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-31",
-    "index": 442,
+    "index": 443,
     "title": "经典建筑 24",
     "chapterId": "architecture",
     "category": "建筑",
@@ -36317,7 +36399,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-32",
-    "index": 443,
+    "index": 444,
     "title": "经典建筑 25",
     "chapterId": "architecture",
     "category": "建筑",
@@ -36399,7 +36481,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-33",
-    "index": 444,
+    "index": 445,
     "title": "经典建筑 26",
     "chapterId": "architecture",
     "category": "建筑",
@@ -36481,7 +36563,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-34",
-    "index": 445,
+    "index": 446,
     "title": "经典建筑 27",
     "chapterId": "architecture",
     "category": "建筑",
@@ -36563,7 +36645,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-35",
-    "index": 446,
+    "index": 447,
     "title": "经典建筑 29",
     "chapterId": "architecture",
     "category": "建筑",
@@ -36645,7 +36727,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-36",
-    "index": 447,
+    "index": 448,
     "title": "经典建筑 30",
     "chapterId": "architecture",
     "category": "建筑",
@@ -36727,7 +36809,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-37",
-    "index": 448,
+    "index": 449,
     "title": "经典建筑 31",
     "chapterId": "architecture",
     "category": "建筑",
@@ -36809,7 +36891,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-38",
-    "index": 449,
+    "index": 450,
     "title": "经典建筑 32",
     "chapterId": "architecture",
     "category": "建筑",
@@ -36891,7 +36973,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-39",
-    "index": 450,
+    "index": 451,
     "title": "经典建筑 33",
     "chapterId": "architecture",
     "category": "建筑",
@@ -36973,7 +37055,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-40",
-    "index": 451,
+    "index": 452,
     "title": "经典建筑 34",
     "chapterId": "architecture",
     "category": "建筑",
@@ -37055,7 +37137,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-41",
-    "index": 452,
+    "index": 453,
     "title": "经典建筑 35",
     "chapterId": "architecture",
     "category": "建筑",
@@ -37137,7 +37219,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-42",
-    "index": 453,
+    "index": 454,
     "title": "经典建筑 36",
     "chapterId": "architecture",
     "category": "建筑",
@@ -37219,7 +37301,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-43",
-    "index": 454,
+    "index": 455,
     "title": "经典建筑 37",
     "chapterId": "architecture",
     "category": "建筑",
@@ -37301,7 +37383,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-44",
-    "index": 455,
+    "index": 456,
     "title": "经典建筑 38",
     "chapterId": "architecture",
     "category": "建筑",
@@ -37383,7 +37465,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-45",
-    "index": 456,
+    "index": 457,
     "title": "经典建筑 39",
     "chapterId": "architecture",
     "category": "建筑",
@@ -37465,7 +37547,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-46",
-    "index": 457,
+    "index": 458,
     "title": "经典建筑 40",
     "chapterId": "architecture",
     "category": "建筑",
@@ -37547,7 +37629,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-47",
-    "index": 458,
+    "index": 459,
     "title": "经典建筑 41",
     "chapterId": "architecture",
     "category": "建筑",
@@ -37629,7 +37711,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-48",
-    "index": 459,
+    "index": 460,
     "title": "经典建筑 44",
     "chapterId": "architecture",
     "category": "建筑",
@@ -37711,7 +37793,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-49",
-    "index": 460,
+    "index": 461,
     "title": "经典建筑 45",
     "chapterId": "architecture",
     "category": "建筑",
@@ -37793,7 +37875,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-50",
-    "index": 461,
+    "index": 462,
     "title": "经典建筑 47",
     "chapterId": "architecture",
     "category": "建筑",
@@ -37875,7 +37957,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-51",
-    "index": 462,
+    "index": 463,
     "title": "经典建筑 48",
     "chapterId": "architecture",
     "category": "建筑",
@@ -37957,7 +38039,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-52",
-    "index": 463,
+    "index": 464,
     "title": "经典建筑 49",
     "chapterId": "architecture",
     "category": "建筑",
@@ -38039,7 +38121,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-53",
-    "index": 464,
+    "index": 465,
     "title": "经典建筑 50",
     "chapterId": "architecture",
     "category": "建筑",
@@ -38121,7 +38203,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-54",
-    "index": 465,
+    "index": 466,
     "title": "经典建筑 51",
     "chapterId": "architecture",
     "category": "建筑",
@@ -38203,7 +38285,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-55",
-    "index": 466,
+    "index": 467,
     "title": "经典建筑 52",
     "chapterId": "architecture",
     "category": "建筑",
@@ -38285,7 +38367,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-56",
-    "index": 467,
+    "index": 468,
     "title": "经典建筑 53",
     "chapterId": "architecture",
     "category": "建筑",
@@ -38367,7 +38449,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-57",
-    "index": 468,
+    "index": 469,
     "title": "经典建筑 55",
     "chapterId": "architecture",
     "category": "建筑",
@@ -38449,7 +38531,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-58",
-    "index": 469,
+    "index": 470,
     "title": "经典建筑 58",
     "chapterId": "architecture",
     "category": "建筑",
@@ -38531,7 +38613,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-59",
-    "index": 470,
+    "index": 471,
     "title": "经典建筑 59",
     "chapterId": "architecture",
     "category": "建筑",
@@ -38613,7 +38695,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-60",
-    "index": 471,
+    "index": 472,
     "title": "经典建筑 60",
     "chapterId": "architecture",
     "category": "建筑",
@@ -38695,7 +38777,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-61",
-    "index": 472,
+    "index": 473,
     "title": "经典建筑 65",
     "chapterId": "architecture",
     "category": "建筑",
@@ -38777,7 +38859,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-62",
-    "index": 473,
+    "index": 474,
     "title": "经典建筑 67",
     "chapterId": "architecture",
     "category": "建筑",
@@ -38859,7 +38941,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-63",
-    "index": 474,
+    "index": 475,
     "title": "经典建筑 68",
     "chapterId": "architecture",
     "category": "建筑",
@@ -38941,7 +39023,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-64",
-    "index": 475,
+    "index": 476,
     "title": "经典建筑 69",
     "chapterId": "architecture",
     "category": "建筑",
@@ -39023,7 +39105,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-65",
-    "index": 476,
+    "index": 477,
     "title": "经典建筑 70",
     "chapterId": "architecture",
     "category": "建筑",
@@ -39105,7 +39187,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-66",
-    "index": 477,
+    "index": 478,
     "title": "经典建筑 74",
     "chapterId": "architecture",
     "category": "建筑",
@@ -39187,7 +39269,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-67",
-    "index": 478,
+    "index": 479,
     "title": "经典建筑 75",
     "chapterId": "architecture",
     "category": "建筑",
@@ -39269,7 +39351,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-68",
-    "index": 479,
+    "index": 480,
     "title": "经典建筑 76",
     "chapterId": "architecture",
     "category": "建筑",
@@ -39351,7 +39433,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-69",
-    "index": 480,
+    "index": 481,
     "title": "经典建筑 77",
     "chapterId": "architecture",
     "category": "建筑",
@@ -39433,7 +39515,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-70",
-    "index": 481,
+    "index": 482,
     "title": "经典建筑 80",
     "chapterId": "architecture",
     "category": "建筑",
@@ -39515,7 +39597,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "arc-71",
-    "index": 482,
+    "index": 483,
     "title": "经典建筑 81",
     "chapterId": "architecture",
     "category": "建筑",
@@ -39597,7 +39679,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-01",
-    "index": 483,
+    "index": 484,
     "title": "抽象构成 01",
     "chapterId": "creative",
     "category": "创意",
@@ -39679,7 +39761,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-02",
-    "index": 484,
+    "index": 485,
     "title": "抽象构成 02",
     "chapterId": "creative",
     "category": "创意",
@@ -39761,7 +39843,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-03",
-    "index": 485,
+    "index": 486,
     "title": "抽象构成 03",
     "chapterId": "creative",
     "category": "创意",
@@ -39843,7 +39925,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-04",
-    "index": 486,
+    "index": 487,
     "title": "抽象构成 04",
     "chapterId": "creative",
     "category": "创意",
@@ -39925,7 +40007,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-05",
-    "index": 487,
+    "index": 488,
     "title": "抽象构成 05",
     "chapterId": "creative",
     "category": "创意",
@@ -40007,7 +40089,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-06",
-    "index": 488,
+    "index": 489,
     "title": "抽象构成 06",
     "chapterId": "creative",
     "category": "创意",
@@ -40089,7 +40171,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-07",
-    "index": 489,
+    "index": 490,
     "title": "抽象构成 07",
     "chapterId": "creative",
     "category": "创意",
@@ -40171,7 +40253,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-08",
-    "index": 490,
+    "index": 491,
     "title": "抽象构成 08",
     "chapterId": "creative",
     "category": "创意",
@@ -40253,7 +40335,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-09",
-    "index": 491,
+    "index": 492,
     "title": "抽象构成 09",
     "chapterId": "creative",
     "category": "创意",
@@ -40335,7 +40417,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-10",
-    "index": 492,
+    "index": 493,
     "title": "抽象构成 10",
     "chapterId": "creative",
     "category": "创意",
@@ -40417,7 +40499,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-11",
-    "index": 493,
+    "index": 494,
     "title": "抽象构成 11",
     "chapterId": "creative",
     "category": "创意",
@@ -40499,7 +40581,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-12",
-    "index": 494,
+    "index": 495,
     "title": "抽象构成 12",
     "chapterId": "creative",
     "category": "创意",
@@ -40581,7 +40663,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-13",
-    "index": 495,
+    "index": 496,
     "title": "抽象构成 13",
     "chapterId": "creative",
     "category": "创意",
@@ -40663,7 +40745,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-14",
-    "index": 496,
+    "index": 497,
     "title": "抽象构成 14",
     "chapterId": "creative",
     "category": "创意",
@@ -40745,7 +40827,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-15",
-    "index": 497,
+    "index": 498,
     "title": "抽象构成 15",
     "chapterId": "creative",
     "category": "创意",
@@ -40827,7 +40909,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-16",
-    "index": 498,
+    "index": 499,
     "title": "抽象构成 16",
     "chapterId": "creative",
     "category": "创意",
@@ -40909,7 +40991,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-17",
-    "index": 499,
+    "index": 500,
     "title": "抽象构成 17",
     "chapterId": "creative",
     "category": "创意",
@@ -40991,7 +41073,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-18",
-    "index": 500,
+    "index": 501,
     "title": "抽象构成 18",
     "chapterId": "creative",
     "category": "创意",
@@ -41073,7 +41155,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-19",
-    "index": 501,
+    "index": 502,
     "title": "抽象构成 19",
     "chapterId": "creative",
     "category": "创意",
@@ -41155,7 +41237,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-20",
-    "index": 502,
+    "index": 503,
     "title": "抽象构成 20",
     "chapterId": "creative",
     "category": "创意",
@@ -41237,7 +41319,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-21",
-    "index": 503,
+    "index": 504,
     "title": "抽象构成 21",
     "chapterId": "creative",
     "category": "创意",
@@ -41319,7 +41401,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-22",
-    "index": 504,
+    "index": 505,
     "title": "抽象构成 22",
     "chapterId": "creative",
     "category": "创意",
@@ -41401,7 +41483,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-23",
-    "index": 505,
+    "index": 506,
     "title": "抽象构成 23",
     "chapterId": "creative",
     "category": "创意",
@@ -41483,7 +41565,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-24",
-    "index": 506,
+    "index": 507,
     "title": "抽象构成 24",
     "chapterId": "creative",
     "category": "创意",
@@ -41565,7 +41647,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-25",
-    "index": 507,
+    "index": 508,
     "title": "抽象构成 25",
     "chapterId": "creative",
     "category": "创意",
@@ -41647,7 +41729,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-26",
-    "index": 508,
+    "index": 509,
     "title": "抽象构成 26",
     "chapterId": "creative",
     "category": "创意",
@@ -41729,7 +41811,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-27",
-    "index": 509,
+    "index": 510,
     "title": "抽象构成 27",
     "chapterId": "creative",
     "category": "创意",
@@ -41811,7 +41893,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-28",
-    "index": 510,
+    "index": 511,
     "title": "抽象构成 28",
     "chapterId": "creative",
     "category": "创意",
@@ -41893,7 +41975,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-29",
-    "index": 511,
+    "index": 512,
     "title": "抽象构成 29",
     "chapterId": "creative",
     "category": "创意",
@@ -41975,7 +42057,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-30",
-    "index": 512,
+    "index": 513,
     "title": "抽象构成 30",
     "chapterId": "creative",
     "category": "创意",
@@ -42057,7 +42139,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-31",
-    "index": 513,
+    "index": 514,
     "title": "抽象构成 31",
     "chapterId": "creative",
     "category": "创意",
@@ -42139,7 +42221,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-32",
-    "index": 514,
+    "index": 515,
     "title": "抽象构成 32",
     "chapterId": "creative",
     "category": "创意",
@@ -42221,7 +42303,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-33",
-    "index": 515,
+    "index": 516,
     "title": "抽象构成 33",
     "chapterId": "creative",
     "category": "创意",
@@ -42303,7 +42385,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-34",
-    "index": 516,
+    "index": 517,
     "title": "抽象构成 34",
     "chapterId": "creative",
     "category": "创意",
@@ -42385,7 +42467,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-35",
-    "index": 517,
+    "index": 518,
     "title": "抽象构成 35",
     "chapterId": "creative",
     "category": "创意",
@@ -42467,7 +42549,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-36",
-    "index": 518,
+    "index": 519,
     "title": "抽象构成 36",
     "chapterId": "creative",
     "category": "创意",
@@ -42549,7 +42631,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-37",
-    "index": 519,
+    "index": 520,
     "title": "抽象构成 37",
     "chapterId": "creative",
     "category": "创意",
@@ -42631,7 +42713,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-38",
-    "index": 520,
+    "index": 521,
     "title": "抽象构成 38",
     "chapterId": "creative",
     "category": "创意",
@@ -42713,7 +42795,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-39",
-    "index": 521,
+    "index": 522,
     "title": "抽象构成 39",
     "chapterId": "creative",
     "category": "创意",
@@ -42795,7 +42877,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-40",
-    "index": 522,
+    "index": 523,
     "title": "抽象构成 40",
     "chapterId": "creative",
     "category": "创意",
@@ -42877,7 +42959,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-41",
-    "index": 523,
+    "index": 524,
     "title": "抽象构成 41",
     "chapterId": "creative",
     "category": "创意",
@@ -42959,7 +43041,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-42",
-    "index": 524,
+    "index": 525,
     "title": "抽象构成 42",
     "chapterId": "creative",
     "category": "创意",
@@ -43041,7 +43123,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-43",
-    "index": 525,
+    "index": 526,
     "title": "抽象构成 43",
     "chapterId": "creative",
     "category": "创意",
@@ -43123,7 +43205,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-44",
-    "index": 526,
+    "index": 527,
     "title": "抽象构成 44",
     "chapterId": "creative",
     "category": "创意",
@@ -43205,7 +43287,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-45",
-    "index": 527,
+    "index": 528,
     "title": "抽象构成 45",
     "chapterId": "creative",
     "category": "创意",
@@ -43287,7 +43369,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-46",
-    "index": 528,
+    "index": 529,
     "title": "抽象构成 46",
     "chapterId": "creative",
     "category": "创意",
@@ -43369,7 +43451,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-47",
-    "index": 529,
+    "index": 530,
     "title": "抽象构成 47",
     "chapterId": "creative",
     "category": "创意",
@@ -43451,7 +43533,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-48",
-    "index": 530,
+    "index": 531,
     "title": "抽象构成 48",
     "chapterId": "creative",
     "category": "创意",
@@ -43533,7 +43615,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-49",
-    "index": 531,
+    "index": 532,
     "title": "抽象构成 49",
     "chapterId": "creative",
     "category": "创意",
@@ -43615,7 +43697,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-50",
-    "index": 532,
+    "index": 533,
     "title": "抽象构成 50",
     "chapterId": "creative",
     "category": "创意",
@@ -43697,7 +43779,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-51",
-    "index": 533,
+    "index": 534,
     "title": "抽象构成 51",
     "chapterId": "creative",
     "category": "创意",
@@ -43779,7 +43861,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-52",
-    "index": 534,
+    "index": 535,
     "title": "抽象构成 52",
     "chapterId": "creative",
     "category": "创意",
@@ -43861,7 +43943,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-53",
-    "index": 535,
+    "index": 536,
     "title": "抽象构成 53",
     "chapterId": "creative",
     "category": "创意",
@@ -43943,7 +44025,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-54",
-    "index": 536,
+    "index": 537,
     "title": "抽象构成 54",
     "chapterId": "creative",
     "category": "创意",
@@ -44025,7 +44107,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-55",
-    "index": 537,
+    "index": 538,
     "title": "抽象构成 55",
     "chapterId": "creative",
     "category": "创意",
@@ -44107,7 +44189,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-56",
-    "index": 538,
+    "index": 539,
     "title": "抽象构成 56",
     "chapterId": "creative",
     "category": "创意",
@@ -44189,7 +44271,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-57",
-    "index": 539,
+    "index": 540,
     "title": "抽象构成 57",
     "chapterId": "creative",
     "category": "创意",
@@ -44271,7 +44353,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-58",
-    "index": 540,
+    "index": 541,
     "title": "抽象构成 58",
     "chapterId": "creative",
     "category": "创意",
@@ -44353,7 +44435,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-59",
-    "index": 541,
+    "index": 542,
     "title": "抽象构成 59",
     "chapterId": "creative",
     "category": "创意",
@@ -44435,7 +44517,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-60",
-    "index": 542,
+    "index": 543,
     "title": "抽象构成 60",
     "chapterId": "creative",
     "category": "创意",
@@ -44517,7 +44599,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-61",
-    "index": 543,
+    "index": 544,
     "title": "抽象构成 61",
     "chapterId": "creative",
     "category": "创意",
@@ -44599,7 +44681,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-62",
-    "index": 544,
+    "index": 545,
     "title": "抽象构成 62",
     "chapterId": "creative",
     "category": "创意",
@@ -44681,7 +44763,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-63",
-    "index": 545,
+    "index": 546,
     "title": "抽象构成 63",
     "chapterId": "creative",
     "category": "创意",
@@ -44763,7 +44845,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-64",
-    "index": 546,
+    "index": 547,
     "title": "抽象构成 64",
     "chapterId": "creative",
     "category": "创意",
@@ -44845,7 +44927,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-65",
-    "index": 547,
+    "index": 548,
     "title": "抽象构成 65",
     "chapterId": "creative",
     "category": "创意",
@@ -44927,7 +45009,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-66",
-    "index": 548,
+    "index": 549,
     "title": "抽象构成 66",
     "chapterId": "creative",
     "category": "创意",
@@ -45009,7 +45091,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-67",
-    "index": 549,
+    "index": 550,
     "title": "抽象构成 67",
     "chapterId": "creative",
     "category": "创意",
@@ -45091,7 +45173,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-68",
-    "index": 550,
+    "index": 551,
     "title": "抽象构成 68",
     "chapterId": "creative",
     "category": "创意",
@@ -45173,7 +45255,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-69",
-    "index": 551,
+    "index": 552,
     "title": "抽象构成 69",
     "chapterId": "creative",
     "category": "创意",
@@ -45255,7 +45337,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-70",
-    "index": 552,
+    "index": 553,
     "title": "抽象构成 70",
     "chapterId": "creative",
     "category": "创意",
@@ -45337,7 +45419,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-71",
-    "index": 553,
+    "index": 554,
     "title": "抽象构成 71",
     "chapterId": "creative",
     "category": "创意",
@@ -45419,7 +45501,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-72",
-    "index": 554,
+    "index": 555,
     "title": "抽象构成 72",
     "chapterId": "creative",
     "category": "创意",
@@ -45501,7 +45583,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-73",
-    "index": 555,
+    "index": 556,
     "title": "抽象构成 73",
     "chapterId": "creative",
     "category": "创意",
@@ -45583,7 +45665,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-74",
-    "index": 556,
+    "index": 557,
     "title": "抽象构成 74",
     "chapterId": "creative",
     "category": "创意",
@@ -45665,7 +45747,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-75",
-    "index": 557,
+    "index": 558,
     "title": "抽象构成 75",
     "chapterId": "creative",
     "category": "创意",
@@ -45747,7 +45829,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-76",
-    "index": 558,
+    "index": 559,
     "title": "抽象构成 76",
     "chapterId": "creative",
     "category": "创意",
@@ -45829,7 +45911,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-77",
-    "index": 559,
+    "index": 560,
     "title": "抽象构成 77",
     "chapterId": "creative",
     "category": "创意",
@@ -45911,7 +45993,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-78",
-    "index": 560,
+    "index": 561,
     "title": "抽象构成 78",
     "chapterId": "creative",
     "category": "创意",
@@ -45993,7 +46075,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-79",
-    "index": 561,
+    "index": 562,
     "title": "抽象构成 79",
     "chapterId": "creative",
     "category": "创意",
@@ -46075,7 +46157,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-80",
-    "index": 562,
+    "index": 563,
     "title": "抽象构成 80",
     "chapterId": "creative",
     "category": "创意",
@@ -46157,7 +46239,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-81",
-    "index": 563,
+    "index": 564,
     "title": "抽象构成 81",
     "chapterId": "creative",
     "category": "创意",
@@ -46239,7 +46321,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-82",
-    "index": 564,
+    "index": 565,
     "title": "抽象构成 82",
     "chapterId": "creative",
     "category": "创意",
@@ -46321,7 +46403,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-83",
-    "index": 565,
+    "index": 566,
     "title": "抽象构成 83",
     "chapterId": "creative",
     "category": "创意",
@@ -46403,7 +46485,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-84",
-    "index": 566,
+    "index": 567,
     "title": "抽象构成 84",
     "chapterId": "creative",
     "category": "创意",
@@ -46485,7 +46567,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-85",
-    "index": 567,
+    "index": 568,
     "title": "抽象构成 85",
     "chapterId": "creative",
     "category": "创意",
@@ -46567,7 +46649,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-86",
-    "index": 568,
+    "index": 569,
     "title": "抽象构成 86",
     "chapterId": "creative",
     "category": "创意",
@@ -46649,7 +46731,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-87",
-    "index": 569,
+    "index": 570,
     "title": "抽象构成 87",
     "chapterId": "creative",
     "category": "创意",
@@ -46731,7 +46813,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-88",
-    "index": 570,
+    "index": 571,
     "title": "抽象构成 88",
     "chapterId": "creative",
     "category": "创意",
@@ -46813,7 +46895,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-89",
-    "index": 571,
+    "index": 572,
     "title": "抽象构成 89",
     "chapterId": "creative",
     "category": "创意",
@@ -46895,7 +46977,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-90",
-    "index": 572,
+    "index": 573,
     "title": "抽象构成 90",
     "chapterId": "creative",
     "category": "创意",
@@ -46977,7 +47059,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-91",
-    "index": 573,
+    "index": 574,
     "title": "抽象构成 91",
     "chapterId": "creative",
     "category": "创意",
@@ -47059,7 +47141,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-92",
-    "index": 574,
+    "index": 575,
     "title": "抽象构成 92",
     "chapterId": "creative",
     "category": "创意",
@@ -47141,7 +47223,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-93",
-    "index": 575,
+    "index": 576,
     "title": "抽象构成 93",
     "chapterId": "creative",
     "category": "创意",
@@ -47223,7 +47305,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-94",
-    "index": 576,
+    "index": 577,
     "title": "抽象构成 94",
     "chapterId": "creative",
     "category": "创意",
@@ -47305,7 +47387,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-95",
-    "index": 577,
+    "index": 578,
     "title": "抽象构成 95",
     "chapterId": "creative",
     "category": "创意",
@@ -47387,7 +47469,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-96",
-    "index": 578,
+    "index": 579,
     "title": "抽象构成 96",
     "chapterId": "creative",
     "category": "创意",
@@ -47469,7 +47551,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-97",
-    "index": 579,
+    "index": 580,
     "title": "抽象构成 97",
     "chapterId": "creative",
     "category": "创意",
@@ -47551,7 +47633,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-98",
-    "index": 580,
+    "index": 581,
     "title": "抽象构成 98",
     "chapterId": "creative",
     "category": "创意",
@@ -47633,7 +47715,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-99",
-    "index": 581,
+    "index": 582,
     "title": "抽象构成 99",
     "chapterId": "creative",
     "category": "创意",
@@ -47715,7 +47797,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-100",
-    "index": 582,
+    "index": 583,
     "title": "抽象构成 100",
     "chapterId": "creative",
     "category": "创意",
@@ -47797,7 +47879,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-101",
-    "index": 583,
+    "index": 584,
     "title": "抽象构成 101",
     "chapterId": "creative",
     "category": "创意",
@@ -47879,7 +47961,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-102",
-    "index": 584,
+    "index": 585,
     "title": "抽象构成 102",
     "chapterId": "creative",
     "category": "创意",
@@ -47961,7 +48043,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-103",
-    "index": 585,
+    "index": 586,
     "title": "抽象构成 103",
     "chapterId": "creative",
     "category": "创意",
@@ -48043,7 +48125,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-104",
-    "index": 586,
+    "index": 587,
     "title": "抽象构成 104",
     "chapterId": "creative",
     "category": "创意",
@@ -48125,7 +48207,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-105",
-    "index": 587,
+    "index": 588,
     "title": "抽象构成 105",
     "chapterId": "creative",
     "category": "创意",
@@ -48207,7 +48289,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-106",
-    "index": 588,
+    "index": 589,
     "title": "抽象构成 106",
     "chapterId": "creative",
     "category": "创意",
@@ -48289,7 +48371,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-107",
-    "index": 589,
+    "index": 590,
     "title": "抽象构成 107",
     "chapterId": "creative",
     "category": "创意",
@@ -48371,7 +48453,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-108",
-    "index": 590,
+    "index": 591,
     "title": "抽象构成 108",
     "chapterId": "creative",
     "category": "创意",
@@ -48453,7 +48535,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-109",
-    "index": 591,
+    "index": 592,
     "title": "抽象构成 109",
     "chapterId": "creative",
     "category": "创意",
@@ -48535,7 +48617,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-110",
-    "index": 592,
+    "index": 593,
     "title": "抽象构成 110",
     "chapterId": "creative",
     "category": "创意",
@@ -48617,7 +48699,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-111",
-    "index": 593,
+    "index": 594,
     "title": "抽象构成 111",
     "chapterId": "creative",
     "category": "创意",
@@ -48699,7 +48781,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-112",
-    "index": 594,
+    "index": 595,
     "title": "抽象构成 112",
     "chapterId": "creative",
     "category": "创意",
@@ -48781,7 +48863,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-113",
-    "index": 595,
+    "index": 596,
     "title": "抽象构成 113",
     "chapterId": "creative",
     "category": "创意",
@@ -48863,7 +48945,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-114",
-    "index": 596,
+    "index": 597,
     "title": "抽象构成 114",
     "chapterId": "creative",
     "category": "创意",
@@ -48945,7 +49027,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-115",
-    "index": 597,
+    "index": 598,
     "title": "抽象构成 115",
     "chapterId": "creative",
     "category": "创意",
@@ -49027,7 +49109,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-116",
-    "index": 598,
+    "index": 599,
     "title": "抽象构成 116",
     "chapterId": "creative",
     "category": "创意",
@@ -49109,7 +49191,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-117",
-    "index": 599,
+    "index": 600,
     "title": "抽象构成 117",
     "chapterId": "creative",
     "category": "创意",
@@ -49191,7 +49273,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-118",
-    "index": 600,
+    "index": 601,
     "title": "抽象构成 118",
     "chapterId": "creative",
     "category": "创意",
@@ -49273,7 +49355,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-119",
-    "index": 601,
+    "index": 602,
     "title": "抽象构成 119",
     "chapterId": "creative",
     "category": "创意",
@@ -49355,7 +49437,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-120",
-    "index": 602,
+    "index": 603,
     "title": "抽象构成 120",
     "chapterId": "creative",
     "category": "创意",
@@ -49437,7 +49519,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-121",
-    "index": 603,
+    "index": 604,
     "title": "抽象构成 121",
     "chapterId": "creative",
     "category": "创意",
@@ -49519,7 +49601,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-122",
-    "index": 604,
+    "index": 605,
     "title": "抽象构成 122",
     "chapterId": "creative",
     "category": "创意",
@@ -49601,7 +49683,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-123",
-    "index": 605,
+    "index": 606,
     "title": "抽象构成 123",
     "chapterId": "creative",
     "category": "创意",
@@ -49683,7 +49765,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-124",
-    "index": 606,
+    "index": 607,
     "title": "抽象构成 124",
     "chapterId": "creative",
     "category": "创意",
@@ -49765,7 +49847,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-125",
-    "index": 607,
+    "index": 608,
     "title": "抽象构成 125",
     "chapterId": "creative",
     "category": "创意",
@@ -49847,7 +49929,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-126",
-    "index": 608,
+    "index": 609,
     "title": "抽象构成 126",
     "chapterId": "creative",
     "category": "创意",
@@ -49929,7 +50011,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-127",
-    "index": 609,
+    "index": 610,
     "title": "抽象构成 127",
     "chapterId": "creative",
     "category": "创意",
@@ -50011,7 +50093,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-128",
-    "index": 610,
+    "index": 611,
     "title": "抽象构成 128",
     "chapterId": "creative",
     "category": "创意",
@@ -50093,7 +50175,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-129",
-    "index": 611,
+    "index": 612,
     "title": "抽象构成 129",
     "chapterId": "creative",
     "category": "创意",
@@ -50175,7 +50257,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-130",
-    "index": 612,
+    "index": 613,
     "title": "抽象构成 130",
     "chapterId": "creative",
     "category": "创意",
@@ -50257,7 +50339,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-131",
-    "index": 613,
+    "index": 614,
     "title": "抽象构成 131",
     "chapterId": "creative",
     "category": "创意",
@@ -50339,7 +50421,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-132",
-    "index": 614,
+    "index": 615,
     "title": "抽象构成 132",
     "chapterId": "creative",
     "category": "创意",
@@ -50421,7 +50503,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-133",
-    "index": 615,
+    "index": 616,
     "title": "抽象构成 133",
     "chapterId": "creative",
     "category": "创意",
@@ -50503,7 +50585,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-134",
-    "index": 616,
+    "index": 617,
     "title": "抽象构成 134",
     "chapterId": "creative",
     "category": "创意",
@@ -50585,7 +50667,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-135",
-    "index": 617,
+    "index": 618,
     "title": "抽象构成 135",
     "chapterId": "creative",
     "category": "创意",
@@ -50667,7 +50749,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-136",
-    "index": 618,
+    "index": 619,
     "title": "抽象构成 136",
     "chapterId": "creative",
     "category": "创意",
@@ -50749,7 +50831,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-137",
-    "index": 619,
+    "index": 620,
     "title": "抽象构成 137",
     "chapterId": "creative",
     "category": "创意",
@@ -50831,7 +50913,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-138",
-    "index": 620,
+    "index": 621,
     "title": "抽象构成 138",
     "chapterId": "creative",
     "category": "创意",
@@ -50913,7 +50995,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-139",
-    "index": 621,
+    "index": 622,
     "title": "抽象构成 139",
     "chapterId": "creative",
     "category": "创意",
@@ -50995,7 +51077,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-140",
-    "index": 622,
+    "index": 623,
     "title": "抽象构成 140",
     "chapterId": "creative",
     "category": "创意",
@@ -51077,7 +51159,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-141",
-    "index": 623,
+    "index": 624,
     "title": "抽象构成 141",
     "chapterId": "creative",
     "category": "创意",
@@ -51159,7 +51241,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-142",
-    "index": 624,
+    "index": 625,
     "title": "抽象构成 142",
     "chapterId": "creative",
     "category": "创意",
@@ -51241,7 +51323,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-143",
-    "index": 625,
+    "index": 626,
     "title": "抽象构成 143",
     "chapterId": "creative",
     "category": "创意",
@@ -51323,7 +51405,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-144",
-    "index": 626,
+    "index": 627,
     "title": "抽象构成 144",
     "chapterId": "creative",
     "category": "创意",
@@ -51405,7 +51487,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-145",
-    "index": 627,
+    "index": 628,
     "title": "抽象构成 145",
     "chapterId": "creative",
     "category": "创意",
@@ -51487,7 +51569,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-146",
-    "index": 628,
+    "index": 629,
     "title": "抽象构成 146",
     "chapterId": "creative",
     "category": "创意",
@@ -51569,7 +51651,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-147",
-    "index": 629,
+    "index": 630,
     "title": "抽象构成 147",
     "chapterId": "creative",
     "category": "创意",
@@ -51651,7 +51733,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-148",
-    "index": 630,
+    "index": 631,
     "title": "抽象构成 148",
     "chapterId": "creative",
     "category": "创意",
@@ -51733,7 +51815,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-149",
-    "index": 631,
+    "index": 632,
     "title": "抽象构成 149",
     "chapterId": "creative",
     "category": "创意",
@@ -51815,7 +51897,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-150",
-    "index": 632,
+    "index": 633,
     "title": "抽象构成 150",
     "chapterId": "creative",
     "category": "创意",
@@ -51897,7 +51979,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-151",
-    "index": 633,
+    "index": 634,
     "title": "抽象构成 151",
     "chapterId": "creative",
     "category": "创意",
@@ -51979,7 +52061,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-152",
-    "index": 634,
+    "index": 635,
     "title": "抽象构成 152",
     "chapterId": "creative",
     "category": "创意",
@@ -52061,7 +52143,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-153",
-    "index": 635,
+    "index": 636,
     "title": "抽象构成 153",
     "chapterId": "creative",
     "category": "创意",
@@ -52143,7 +52225,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-154",
-    "index": 636,
+    "index": 637,
     "title": "抽象构成 154",
     "chapterId": "creative",
     "category": "创意",
@@ -52225,7 +52307,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-155",
-    "index": 637,
+    "index": 638,
     "title": "抽象构成 155",
     "chapterId": "creative",
     "category": "创意",
@@ -52307,7 +52389,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-156",
-    "index": 638,
+    "index": 639,
     "title": "抽象构成 156",
     "chapterId": "creative",
     "category": "创意",
@@ -52389,7 +52471,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-157",
-    "index": 639,
+    "index": 640,
     "title": "抽象构成 157",
     "chapterId": "creative",
     "category": "创意",
@@ -52471,7 +52553,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-158",
-    "index": 640,
+    "index": 641,
     "title": "抽象构成 158",
     "chapterId": "creative",
     "category": "创意",
@@ -52553,7 +52635,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-159",
-    "index": 641,
+    "index": 642,
     "title": "抽象构成 159",
     "chapterId": "creative",
     "category": "创意",
@@ -52635,7 +52717,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-160",
-    "index": 642,
+    "index": 643,
     "title": "抽象构成 160",
     "chapterId": "creative",
     "category": "创意",
@@ -52717,7 +52799,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-161",
-    "index": 643,
+    "index": 644,
     "title": "抽象构成 161",
     "chapterId": "creative",
     "category": "创意",
@@ -52799,7 +52881,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-162",
-    "index": 644,
+    "index": 645,
     "title": "抽象构成 162",
     "chapterId": "creative",
     "category": "创意",
@@ -52881,7 +52963,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-163",
-    "index": 645,
+    "index": 646,
     "title": "抽象构成 163",
     "chapterId": "creative",
     "category": "创意",
@@ -52963,7 +53045,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-164",
-    "index": 646,
+    "index": 647,
     "title": "抽象构成 164",
     "chapterId": "creative",
     "category": "创意",
@@ -53045,7 +53127,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-165",
-    "index": 647,
+    "index": 648,
     "title": "抽象构成 165",
     "chapterId": "creative",
     "category": "创意",
@@ -53127,7 +53209,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-166",
-    "index": 648,
+    "index": 649,
     "title": "抽象构成 166",
     "chapterId": "creative",
     "category": "创意",
@@ -53209,7 +53291,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-167",
-    "index": 649,
+    "index": 650,
     "title": "抽象构成 167",
     "chapterId": "creative",
     "category": "创意",
@@ -53291,7 +53373,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-168",
-    "index": 650,
+    "index": 651,
     "title": "抽象构成 168",
     "chapterId": "creative",
     "category": "创意",
@@ -53373,7 +53455,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-169",
-    "index": 651,
+    "index": 652,
     "title": "抽象构成 169",
     "chapterId": "creative",
     "category": "创意",
@@ -53455,7 +53537,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-170",
-    "index": 652,
+    "index": 653,
     "title": "抽象构成 170",
     "chapterId": "creative",
     "category": "创意",
@@ -53537,7 +53619,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-171",
-    "index": 653,
+    "index": 654,
     "title": "抽象构成 171",
     "chapterId": "creative",
     "category": "创意",
@@ -53619,7 +53701,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-172",
-    "index": 654,
+    "index": 655,
     "title": "抽象构成 172",
     "chapterId": "creative",
     "category": "创意",
@@ -53701,7 +53783,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-173",
-    "index": 655,
+    "index": 656,
     "title": "抽象构成 173",
     "chapterId": "creative",
     "category": "创意",
@@ -53783,7 +53865,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-174",
-    "index": 656,
+    "index": 657,
     "title": "抽象构成 174",
     "chapterId": "creative",
     "category": "创意",
@@ -53865,7 +53947,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-175",
-    "index": 657,
+    "index": 658,
     "title": "抽象构成 175",
     "chapterId": "creative",
     "category": "创意",
@@ -53947,7 +54029,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-176",
-    "index": 658,
+    "index": 659,
     "title": "抽象构成 176",
     "chapterId": "creative",
     "category": "创意",
@@ -54029,7 +54111,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-177",
-    "index": 659,
+    "index": 660,
     "title": "抽象构成 177",
     "chapterId": "creative",
     "category": "创意",
@@ -54111,7 +54193,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-178",
-    "index": 660,
+    "index": 661,
     "title": "抽象构成 178",
     "chapterId": "creative",
     "category": "创意",
@@ -54193,7 +54275,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-179",
-    "index": 661,
+    "index": 662,
     "title": "抽象构成 179",
     "chapterId": "creative",
     "category": "创意",
@@ -54275,7 +54357,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-180",
-    "index": 662,
+    "index": 663,
     "title": "抽象构成 180",
     "chapterId": "creative",
     "category": "创意",
@@ -54357,7 +54439,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-181",
-    "index": 663,
+    "index": 664,
     "title": "抽象构成 181",
     "chapterId": "creative",
     "category": "创意",
@@ -54439,7 +54521,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-182",
-    "index": 664,
+    "index": 665,
     "title": "抽象构成 182",
     "chapterId": "creative",
     "category": "创意",
@@ -54521,7 +54603,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-183",
-    "index": 665,
+    "index": 666,
     "title": "抽象构成 183",
     "chapterId": "creative",
     "category": "创意",
@@ -54603,7 +54685,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-184",
-    "index": 666,
+    "index": 667,
     "title": "抽象构成 184",
     "chapterId": "creative",
     "category": "创意",
@@ -54685,7 +54767,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-185",
-    "index": 667,
+    "index": 668,
     "title": "抽象构成 185",
     "chapterId": "creative",
     "category": "创意",
@@ -54767,7 +54849,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-186",
-    "index": 668,
+    "index": 669,
     "title": "抽象构成 186",
     "chapterId": "creative",
     "category": "创意",
@@ -54849,7 +54931,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-187",
-    "index": 669,
+    "index": 670,
     "title": "抽象构成 187",
     "chapterId": "creative",
     "category": "创意",
@@ -54931,7 +55013,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-188",
-    "index": 670,
+    "index": 671,
     "title": "抽象构成 188",
     "chapterId": "creative",
     "category": "创意",
@@ -55013,7 +55095,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-189",
-    "index": 671,
+    "index": 672,
     "title": "抽象构成 189",
     "chapterId": "creative",
     "category": "创意",
@@ -55095,7 +55177,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-190",
-    "index": 672,
+    "index": 673,
     "title": "抽象构成 190",
     "chapterId": "creative",
     "category": "创意",
@@ -55177,7 +55259,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-191",
-    "index": 673,
+    "index": 674,
     "title": "抽象构成 191",
     "chapterId": "creative",
     "category": "创意",
@@ -55259,7 +55341,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-192",
-    "index": 674,
+    "index": 675,
     "title": "抽象构成 192",
     "chapterId": "creative",
     "category": "创意",
@@ -55341,7 +55423,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-193",
-    "index": 675,
+    "index": 676,
     "title": "抽象构成 193",
     "chapterId": "creative",
     "category": "创意",
@@ -55423,7 +55505,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-194",
-    "index": 676,
+    "index": 677,
     "title": "抽象构成 194",
     "chapterId": "creative",
     "category": "创意",
@@ -55505,7 +55587,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-195",
-    "index": 677,
+    "index": 678,
     "title": "抽象构成 195",
     "chapterId": "creative",
     "category": "创意",
@@ -55587,7 +55669,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-196",
-    "index": 678,
+    "index": 679,
     "title": "抽象构成 196",
     "chapterId": "creative",
     "category": "创意",
@@ -55669,7 +55751,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-197",
-    "index": 679,
+    "index": 680,
     "title": "抽象构成 197",
     "chapterId": "creative",
     "category": "创意",
@@ -55751,7 +55833,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-198",
-    "index": 680,
+    "index": 681,
     "title": "抽象构成 198",
     "chapterId": "creative",
     "category": "创意",
@@ -55833,7 +55915,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-199",
-    "index": 681,
+    "index": 682,
     "title": "抽象构成 199",
     "chapterId": "creative",
     "category": "创意",
@@ -55915,7 +55997,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-200",
-    "index": 682,
+    "index": 683,
     "title": "抽象构成 200",
     "chapterId": "creative",
     "category": "创意",
@@ -55997,7 +56079,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-201",
-    "index": 683,
+    "index": 684,
     "title": "抽象构成 201",
     "chapterId": "creative",
     "category": "创意",
@@ -56079,7 +56161,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-202",
-    "index": 684,
+    "index": 685,
     "title": "抽象构成 202",
     "chapterId": "creative",
     "category": "创意",
@@ -56161,7 +56243,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-203",
-    "index": 685,
+    "index": 686,
     "title": "抽象构成 203",
     "chapterId": "creative",
     "category": "创意",
@@ -56243,7 +56325,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-204",
-    "index": 686,
+    "index": 687,
     "title": "抽象构成 204",
     "chapterId": "creative",
     "category": "创意",
@@ -56325,7 +56407,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-205",
-    "index": 687,
+    "index": 688,
     "title": "抽象构成 205",
     "chapterId": "creative",
     "category": "创意",
@@ -56407,7 +56489,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-206",
-    "index": 688,
+    "index": 689,
     "title": "抽象构成 206",
     "chapterId": "creative",
     "category": "创意",
@@ -56489,7 +56571,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-207",
-    "index": 689,
+    "index": 690,
     "title": "抽象构成 207",
     "chapterId": "creative",
     "category": "创意",
@@ -56571,7 +56653,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-208",
-    "index": 690,
+    "index": 691,
     "title": "抽象构成 208",
     "chapterId": "creative",
     "category": "创意",
@@ -56653,7 +56735,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-209",
-    "index": 691,
+    "index": 692,
     "title": "抽象构成 209",
     "chapterId": "creative",
     "category": "创意",
@@ -56735,7 +56817,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-210",
-    "index": 692,
+    "index": 693,
     "title": "抽象构成 210",
     "chapterId": "creative",
     "category": "创意",
@@ -56817,7 +56899,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-211",
-    "index": 693,
+    "index": 694,
     "title": "抽象构成 211",
     "chapterId": "creative",
     "category": "创意",
@@ -56899,7 +56981,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-212",
-    "index": 694,
+    "index": 695,
     "title": "抽象构成 212",
     "chapterId": "creative",
     "category": "创意",
@@ -56981,7 +57063,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-213",
-    "index": 695,
+    "index": 696,
     "title": "抽象构成 213",
     "chapterId": "creative",
     "category": "创意",
@@ -57063,7 +57145,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-214",
-    "index": 696,
+    "index": 697,
     "title": "抽象构成 214",
     "chapterId": "creative",
     "category": "创意",
@@ -57145,7 +57227,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-215",
-    "index": 697,
+    "index": 698,
     "title": "抽象构成 215",
     "chapterId": "creative",
     "category": "创意",
@@ -57227,7 +57309,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-216",
-    "index": 698,
+    "index": 699,
     "title": "抽象构成 216",
     "chapterId": "creative",
     "category": "创意",
@@ -57309,7 +57391,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-217",
-    "index": 699,
+    "index": 700,
     "title": "抽象构成 217",
     "chapterId": "creative",
     "category": "创意",
@@ -57391,7 +57473,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-218",
-    "index": 700,
+    "index": 701,
     "title": "抽象构成 218",
     "chapterId": "creative",
     "category": "创意",
@@ -57473,7 +57555,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-219",
-    "index": 701,
+    "index": 702,
     "title": "抽象构成 219",
     "chapterId": "creative",
     "category": "创意",
@@ -57555,7 +57637,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-220",
-    "index": 702,
+    "index": 703,
     "title": "抽象构成 220",
     "chapterId": "creative",
     "category": "创意",
@@ -57637,7 +57719,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-221",
-    "index": 703,
+    "index": 704,
     "title": "抽象构成 221",
     "chapterId": "creative",
     "category": "创意",
@@ -57719,7 +57801,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-222",
-    "index": 704,
+    "index": 705,
     "title": "抽象构成 222",
     "chapterId": "creative",
     "category": "创意",
@@ -57801,7 +57883,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-223",
-    "index": 705,
+    "index": 706,
     "title": "抽象构成 223",
     "chapterId": "creative",
     "category": "创意",
@@ -57883,7 +57965,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-224",
-    "index": 706,
+    "index": 707,
     "title": "抽象构成 224",
     "chapterId": "creative",
     "category": "创意",
@@ -57965,7 +58047,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-225",
-    "index": 707,
+    "index": 708,
     "title": "抽象构成 225",
     "chapterId": "creative",
     "category": "创意",
@@ -58047,7 +58129,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-226",
-    "index": 708,
+    "index": 709,
     "title": "抽象构成 226",
     "chapterId": "creative",
     "category": "创意",
@@ -58129,7 +58211,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-227",
-    "index": 709,
+    "index": 710,
     "title": "抽象构成 227",
     "chapterId": "creative",
     "category": "创意",
@@ -58211,7 +58293,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-228",
-    "index": 710,
+    "index": 711,
     "title": "抽象构成 228",
     "chapterId": "creative",
     "category": "创意",
@@ -58293,7 +58375,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-229",
-    "index": 711,
+    "index": 712,
     "title": "抽象构成 229",
     "chapterId": "creative",
     "category": "创意",
@@ -58375,7 +58457,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-230",
-    "index": 712,
+    "index": 713,
     "title": "抽象构成 230",
     "chapterId": "creative",
     "category": "创意",
@@ -58457,7 +58539,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-231",
-    "index": 713,
+    "index": 714,
     "title": "抽象构成 231",
     "chapterId": "creative",
     "category": "创意",
@@ -58539,7 +58621,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-232",
-    "index": 714,
+    "index": 715,
     "title": "抽象构成 232",
     "chapterId": "creative",
     "category": "创意",
@@ -58621,7 +58703,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-233",
-    "index": 715,
+    "index": 716,
     "title": "抽象构成 233",
     "chapterId": "creative",
     "category": "创意",
@@ -58703,7 +58785,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-234",
-    "index": 716,
+    "index": 717,
     "title": "抽象构成 234",
     "chapterId": "creative",
     "category": "创意",
@@ -58785,7 +58867,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-235",
-    "index": 717,
+    "index": 718,
     "title": "抽象构成 235",
     "chapterId": "creative",
     "category": "创意",
@@ -58867,7 +58949,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-236",
-    "index": 718,
+    "index": 719,
     "title": "抽象构成 236",
     "chapterId": "creative",
     "category": "创意",
@@ -58949,7 +59031,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-237",
-    "index": 719,
+    "index": 720,
     "title": "抽象构成 237",
     "chapterId": "creative",
     "category": "创意",
@@ -59031,7 +59113,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-238",
-    "index": 720,
+    "index": 721,
     "title": "抽象构成 238",
     "chapterId": "creative",
     "category": "创意",
@@ -59113,7 +59195,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-239",
-    "index": 721,
+    "index": 722,
     "title": "抽象构成 239",
     "chapterId": "creative",
     "category": "创意",
@@ -59195,7 +59277,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-240",
-    "index": 722,
+    "index": 723,
     "title": "抽象构成 240",
     "chapterId": "creative",
     "category": "创意",
@@ -59277,7 +59359,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-241",
-    "index": 723,
+    "index": 724,
     "title": "抽象构成 241",
     "chapterId": "creative",
     "category": "创意",
@@ -59359,7 +59441,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-242",
-    "index": 724,
+    "index": 725,
     "title": "抽象构成 242",
     "chapterId": "creative",
     "category": "创意",
@@ -59441,7 +59523,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-243",
-    "index": 725,
+    "index": 726,
     "title": "抽象构成 243",
     "chapterId": "creative",
     "category": "创意",
@@ -59523,7 +59605,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-244",
-    "index": 726,
+    "index": 727,
     "title": "抽象构成 244",
     "chapterId": "creative",
     "category": "创意",
@@ -59605,7 +59687,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-245",
-    "index": 727,
+    "index": 728,
     "title": "抽象构成 245",
     "chapterId": "creative",
     "category": "创意",
@@ -59687,7 +59769,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-246",
-    "index": 728,
+    "index": 729,
     "title": "抽象构成 246",
     "chapterId": "creative",
     "category": "创意",
@@ -59769,7 +59851,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-247",
-    "index": 729,
+    "index": 730,
     "title": "抽象构成 247",
     "chapterId": "creative",
     "category": "创意",
@@ -59851,7 +59933,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-248",
-    "index": 730,
+    "index": 731,
     "title": "抽象构成 248",
     "chapterId": "creative",
     "category": "创意",
@@ -59933,7 +60015,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-249",
-    "index": 731,
+    "index": 732,
     "title": "抽象构成 249",
     "chapterId": "creative",
     "category": "创意",

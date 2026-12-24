@@ -231,7 +231,7 @@ export function HomePage() {
             {
               no: '02',
               title: t('动手拼装'),
-              text: t('拖动、旋转 45°、翻转。拼块靠近格点时会自动吸附，轻微偏差也能自动纠正。'),
+              text: t('拖动、旋转 45°、翻转。拼块靠近相邻拼块、剪影边缘或正确位置时会自动吸附，轻微偏差也能自动纠正。'),
               icon: <MousePointer2 size={22} />,
               color: '#5DBB80',
               tint: '#E8F5EC',

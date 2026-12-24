@@ -37,12 +37,16 @@ import {
   multiPolygonToPath,
   normalizeAngleValue,
   pointsToSvg,
-  roundTo,
-  snapPoint,
   unionPieces,
   validatePiecesAgainstTarget,
   type MatchResult,
 } from '../../engine/geometry'
+import {
+  DEFAULT_GRID,
+  settlePiecePosition,
+  snapPiecePosition,
+  type SnapGuides,
+} from '../../engine/snapping'
 import { PIECE_DEFS } from '../../engine/pieces'
 import { CANVAS, type PieceId, type PiecePlacement, type PieceState, type TangramLevel, type WorkRecord } from '../../engine/types'
 import { makeInitialPieces } from '../../data/presets'
@@ -70,8 +74,7 @@ interface GameScreenProps {
   /** 覆盖返回按钮的跳转目标（例如从剪影广场进入挑战时返回 /explore） */
   backTo?: string
 }
-const GRID = 0.5
-const SNAP_THRESHOLD = 0.2
+const GRID = DEFAULT_GRID
 interface DragState {
   id: PieceId
   offsetX: number
@@ -83,6 +86,9 @@ interface DragState {
   pointerId: number
   lastX: number
   lastY: number
+  /** 指针换算出的原始（未吸附）落点，用于松手时重新判定吸附 */
+  lastRawX: number
+  lastRawY: number
 }
 export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backToOverride }: GameScreenProps) {
   const navigate = useNavigate()
@@ -173,10 +179,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backT
   const [showComplete, setShowComplete] = useState(false)
   const [resultStars, setResultStars] = useState<1 | 2 | 3>(3)
   const [match, setMatch] = useState<MatchResult | null>(null)
-  const [guides, setGuides] = useState<{
-    x?: number
-    y?: number
-  } | null>(null)
+  const [guides, setGuides] = useState<SnapGuides | null>(null)
   const [dragId, setDragId] = useState<PieceId | null>(null)
   const dragRef = useRef<DragState | null>(null)
   const svgRef = useRef<SVGSVGElement | null>(null)
@@ -231,6 +234,19 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backT
     setPieces(next)
     piecesRef.current = next
   }, [])
+  /** 对画布上的拼块做几何吸附：参考解槽位 > 拼块/轮廓对齐 > 0.5 网格兜底 */
+  const computeSnap = useCallback(
+    (piece: PieceState, rawX: number, rawY: number) => {
+      const others = piecesRef.current.filter((p) => p.id !== piece.id && p.y < CANVAS.trayTop)
+      return snapPiecePosition({
+        piece: { ...piece, x: rawX, y: rawY },
+        others,
+        silhouette: targetSilhouette,
+        solution: targetPieces,
+      })
+    },
+    [targetPieces, targetSilhouette],
+  )
 
   const accent = style.color
   const tint = style.tint
@@ -342,25 +358,20 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backT
       if (isCompact && lockedIdsRef.current.has(id) && (piecesRef.current.find((p) => p.id === id)?.y ?? CANVAS.height) < CANVAS.trayTop) return
       startTimer()
       const before = clonePieces(piecesRef.current)
-      const next = before.map((p) =>
-        p.id === id
-          ? {
-              ...p,
-              rotation: normalizeAngleValue(p.rotation + delta),
-              ...snapPoint(
-                {
-                  x: p.x,
-                  y: p.y,
-                },
-                GRID,
-              ),
-            }
-          : p,
-      )
+      const target = before.find((p) => p.id === id)
+      if (!target) return
+      const rotated = { ...target, rotation: normalizeAngleValue(target.rotation + delta) }
+      let position = { x: rotated.x, y: rotated.y }
+      // 旋转时保持中心不动；若旋转后正好靠近可吸附的位置（槽位/邻块），顺势吸附过去
+      if (rotated.y < CANVAS.trayTop) {
+        const snapped = computeSnap(rotated, rotated.x, rotated.y)
+        if (snapped.kind !== 'none' && snapped.kind !== 'grid') position = { x: snapped.x, y: snapped.y }
+      }
+      const next = before.map((p) => (p.id === id ? { ...p, ...position, rotation: rotated.rotation } : p))
       commit(next, before)
       playSound('rotate', settings.sound)
     },
-    [commit, isCompact, settings.sound, startTimer],
+    [commit, computeSnap, isCompact, settings.sound, startTimer],
   )
   const flipSelected = useCallback(() => {
     const id = selectedIdRef.current
@@ -368,17 +379,18 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backT
     if (isCompact && lockedIdsRef.current.has(id)) return
     startTimer()
     const before = clonePieces(piecesRef.current)
-    const next = before.map((p) =>
-      p.id === id
-        ? {
-            ...p,
-            flipped: !p.flipped,
-          }
-        : p,
-    )
+    const target = before.find((p) => p.id === id)
+    if (!target) return
+    const flipped = { ...target, flipped: !target.flipped }
+    let position = { x: flipped.x, y: flipped.y }
+    if (flipped.y < CANVAS.trayTop) {
+      const snapped = computeSnap(flipped, flipped.x, flipped.y)
+      if (snapped.kind !== 'none' && snapped.kind !== 'grid') position = { x: snapped.x, y: snapped.y }
+    }
+    const next = before.map((p) => (p.id === id ? { ...p, ...position, flipped: flipped.flipped } : p))
     commit(next, before)
     playSound('flip', settings.sound)
-  }, [commit, isCompact, settings.sound, startTimer])
+  }, [commit, computeSnap, isCompact, settings.sound, startTimer])
   const undo = useCallback(() => {
     if (completedRef.current || !past.length) return
     const prev = past[past.length - 1]
@@ -508,6 +520,8 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backT
       pointerId: e.pointerId,
       lastX: piece.x,
       lastY: piece.y,
+      lastRawX: piece.x,
+      lastRawY: piece.y,
     }
     setDragId(id)
     try {
@@ -522,16 +536,20 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backT
     const world = toWorld(e.clientX, e.clientY)
     const rawX = Math.min(CANVAS.width - 0.5, Math.max(0.5, world.x - drag.offsetX))
     const rawY = Math.min(CANVAS.height - 0.5, Math.max(0.5, world.y - drag.offsetY))
-    const nearestX = roundTo(rawX, GRID)
-    const nearestY = roundTo(rawY, GRID)
-    const nearX = Math.abs(nearestX - rawX) <= SNAP_THRESHOLD
-    const nearY = Math.abs(nearestY - rawY) <= SNAP_THRESHOLD
-    const x = nearX ? nearestX : rawX
-    const y = nearY ? nearestY : rawY
-    if (Math.abs(x - drag.lastX) < 0.0005 && Math.abs(y - drag.lastY) < 0.0005) return
+    const piece = piecesRef.current.find((p) => p.id === drag.id)
+    if (!piece) return
+    const snapped = computeSnap(piece, rawX, rawY)
+    const x = snapped.x
+    const y = snapped.y
+    drag.lastRawX = rawX
+    drag.lastRawY = rawY
+    if (Math.hypot(rawX - drag.startX, rawY - drag.startY) > 0.04) drag.moved = true
+    if (Math.abs(x - drag.lastX) < 0.0005 && Math.abs(y - drag.lastY) < 0.0005) {
+      setGuides(snapped.guides)
+      return
+    }
     drag.lastX = x
     drag.lastY = y
-    if (Math.hypot(x - drag.startX, y - drag.startY) > 0.04) drag.moved = true
     const next = piecesRef.current.map((p) =>
       p.id === drag.id
         ? {
@@ -543,14 +561,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backT
     )
     setPieces(next)
     piecesRef.current = next
-    setGuides(
-      nearX || nearY
-        ? {
-            x: nearX ? nearestX : undefined,
-            y: nearY ? nearestY : undefined,
-          }
-        : null,
-    )
+    setGuides(snapped.guides)
   }
   const handlePointerUp = (e: ReactPointerEvent<SVGSVGElement>) => {
     const drag = dragRef.current
@@ -565,13 +576,13 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backT
     }
     const current = piecesRef.current.find((p) => p.id === drag.id)
     if (!current) return
-    const finalPos = snapPoint(
-      {
-        x: current.x,
-        y: current.y,
-      },
-      GRID,
-    )
+    let finalPos = { x: current.x, y: current.y }
+    if (drag.moved) {
+      const rawPiece = { ...current, x: drag.lastRawX, y: drag.lastRawY }
+      const snapped = computeSnap(current, drag.lastRawX, drag.lastRawY)
+      const settled = settlePiecePosition(rawPiece, snapped, { grid: GRID, forceGrid: true })
+      finalPos = { x: settled.x, y: settled.y }
+    }
     const finalPieces = piecesRef.current.map((p) =>
       p.id === drag.id
         ? {
@@ -829,6 +840,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backT
             selectedId={selectedId}
             lockedIds={lockedIds}
             targetSilhouette={targetSilhouette}
+            solution={targetPieces}
             targetPath={targetPath}
             hintLevel={hintLevel}
             hintGhost={mobileHintGhost}
@@ -1070,7 +1082,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backT
           <div className="flex flex-wrap items-center justify-between gap-3 px-1 pb-3 pt-1 sm:px-2">
             <div className="flex items-center gap-2.5">
               <h2 className="text-[15px] font-bold text-ink">{t('拼装画布')}</h2>
-              <span className="hidden text-xs text-muted sm:inline">{t('拖动拼块 · 点击选中 · 自动吸附 0.5 格')}</span>
+              <span className="hidden text-xs text-muted sm:inline">{t('拖动拼块 · 点击选中 · 靠近拼块或轮廓自动吸附')}</span>
             </div>
             <div className="flex items-center gap-2.5">
               {hasOverlap && (
@@ -1216,11 +1228,11 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backT
               {/* snap guides */}
               {guides && (
                 <g pointerEvents="none">
-                  {guides.x !== undefined && (
+                  {guides.vertical !== undefined && (
                     <line
-                      x1={guides.x}
+                      x1={guides.vertical}
                       y1="0.2"
-                      x2={guides.x}
+                      x2={guides.vertical}
                       y2={CANVAS.height - 0.2}
                       stroke={accent}
                       strokeWidth="0.035"
@@ -1228,18 +1240,34 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backT
                       opacity="0.55"
                     />
                   )}
-                  {guides.y !== undefined && (
+                  {guides.horizontal !== undefined && (
                     <line
                       x1="0.2"
-                      y1={guides.y}
+                      y1={guides.horizontal}
                       x2={CANVAS.width - 0.2}
-                      y2={guides.y}
+                      y2={guides.horizontal}
                       stroke={accent}
                       strokeWidth="0.035"
                       strokeDasharray="0.14 0.16"
                       opacity="0.55"
                     />
                   )}
+                  {guides.segments?.map((seg, i) => (
+                    <line
+                      key={`snap-seg-${i}`}
+                      x1={seg.x1}
+                      y1={seg.y1}
+                      x2={seg.x2}
+                      y2={seg.y2}
+                      stroke={accent}
+                      strokeWidth="0.1"
+                      strokeLinecap="round"
+                      opacity="0.85"
+                    />
+                  ))}
+                  {guides.points?.map((pt, i) => (
+                    <circle key={`snap-pt-${i}`} cx={pt.x} cy={pt.y} r="0.17" fill={accent} opacity="0.9" />
+                  ))}
                 </g>
               )}
 

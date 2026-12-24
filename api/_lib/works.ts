@@ -1,7 +1,7 @@
 import crypto from 'node:crypto'
 
 /**
- * 剪影广场作品校验：服务端自行解析客户端 share.ts 生成的紧凑二进制编码（v2），
+ * 剪影广场作品校验：服务端自行解析客户端 share.ts 生成的紧凑二进制编码（v2 / v3），
  * 以 payload 为唯一事实来源（标题、作者、分类、描述、难度都从 payload 中读出），
  * 避免前端伪造展示信息。
  */
@@ -64,7 +64,11 @@ export function decodeWorkPayload(input: unknown): DecodedWorkPayload | null {
   }
 
   try {
-    if (u8() !== 2) return null
+    const version = u8()
+    if (version !== 2 && version !== 3) return null
+    // v2 坐标精度 0.5 格；v3 提升到 1/256 格，支持含 45° 旋转拼块的混排图形
+    const positionScale = version >= 3 ? 256 : 2
+    const positionOffset = version >= 3 ? 32768 : 2048
     const flags = u8()
     const categoryIndex = u8()
     const difficulty = u8()
@@ -85,8 +89,8 @@ export function decodeWorkPayload(input: unknown): DecodedWorkPayload | null {
         u8()
         u8()
       }
-      const x = (u16() - 2048) / 2
-      const y = (u16() - 2048) / 2
+      const x = (u16() - positionOffset) / positionScale
+      const y = (u16() - positionOffset) / positionScale
       if (!Number.isFinite(x) || !Number.isFinite(y) || Math.abs(x) > 512 || Math.abs(y) > 512) return null
     }
     if (pos !== bytes.length) return null

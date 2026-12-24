@@ -1,12 +1,12 @@
 import type { PieceId, PiecePlacement, WorkRecord } from '../engine/types'
 import { PIECE_COLORS, PIECE_ORDER } from '../engine/pieces'
-import { centerLayout, cleanFloat } from '../engine/geometry'
+import { centerPieces, cleanFloat } from '../engine/geometry'
 import { CANVAS } from '../engine/types'
 
 /** 把分享出去的七块板居中到画布目标区中心，避免作者创作时把剪影贴边导致挑战体验不便 */
 export function centerSharedPieces(pieces: PiecePlacement[]): PiecePlacement[] {
   if (!pieces.length) return pieces
-  return centerLayout(pieces, CANVAS.targetCenterX, CANVAS.targetCenterY, 0.5).map((p) => ({
+  return centerPieces(pieces, CANVAS.targetCenterX, CANVAS.targetCenterY).map((p) => ({
     ...p,
     x: cleanFloat(p.x),
     y: cleanFloat(p.y),
@@ -71,10 +71,19 @@ function toHexColor(r: number, g: number, b: number): string {
 }
 
 /**
- * 紧凑二进制编码（v2）：把作品压成约 130~260 字节再 base64url。
+ * 紧凑二进制编码（v3）：把作品压成约 130~260 字节再 base64url。
  * 旧版 JSON 链接（v1）体积约 900+ 字符，二维码会密到难以识别；v2 让链接缩短到约 1/4，
- * 扫码直达更稳，复制出来的链接也更清爽。v1 链接仍然可以正常解码。
+ * 扫码直达更稳，复制出来的链接也更清爽。v1 / v2 链接仍然可以正常解码。
+ *
+ * v3 把坐标精度从 0.5 格提升到 1/256 格：像经典「数字 2」这类需要把拼块旋转 45° 的混排图形，
+ * 拼块中心不在 0.5 格点上，v2 的 0.5 格量化会把图形拆散。
  */
+const COMPACT_VERSION = 3
+/** v3 坐标定点精度：1/256 世界单位 */
+const POS_SCALE = 256
+/** 坐标偏移：可表示 [-128, 127.99) 世界单位，覆盖整块画布 */
+const POS_OFFSET = 32768
+
 function encodeCompactWork(work: Pick<WorkRecord, 'title' | 'author' | 'category' | 'description' | 'difficulty' | 'pieces'>): string {
   const out: number[] = []
   const push = (value: number) => out.push(value & 0xff)
@@ -91,7 +100,7 @@ function encodeCompactWork(work: Pick<WorkRecord, 'title' | 'author' | 'category
   const category = work.category || '创意图形'
   const categoryIndex = SHARED_CATEGORIES.indexOf(category)
 
-  push(2) // 版本号
+  push(COMPACT_VERSION) // 版本号
   push(description ? 1 : 0) // flags：bit0 表示带描述
   push(categoryIndex >= 0 ? categoryIndex : 255)
   push(Math.max(0, Math.min(5, work.difficulty ?? 3)))
@@ -117,12 +126,12 @@ function encodeCompactWork(work: Pick<WorkRecord, 'title' | 'author' | 'category
       push(g)
       push(b)
     }
-    const x2 = Math.round(piece.x * 2) + 2048
-    const y2 = Math.round(piece.y * 2) + 2048
-    push(x2 & 0xff)
-    push((x2 >> 8) & 0xff)
-    push(y2 & 0xff)
-    push((y2 >> 8) & 0xff)
+    const xEnc = Math.round(piece.x * POS_SCALE) + POS_OFFSET
+    const yEnc = Math.round(piece.y * POS_SCALE) + POS_OFFSET
+    push(xEnc & 0xff)
+    push((xEnc >> 8) & 0xff)
+    push(yEnc & 0xff)
+    push((yEnc >> 8) & 0xff)
   }
 
   return bytesToBase64Url(Uint8Array.from(out))
@@ -148,7 +157,9 @@ function decodeCompactWork(bytes: Uint8Array): Omit<WorkRecord, 'id' | 'createdA
   }
 
   const version = u8()
-  if (version !== 2) return null
+  if (version !== 2 && version !== 3) return null
+  const positionScale = version >= 3 ? POS_SCALE : 2
+  const positionOffset = version >= 3 ? POS_OFFSET : 2048
   const flags = u8()
   const categoryIndex = u8()
   const difficulty = u8()
@@ -176,8 +187,8 @@ function decodeCompactWork(bytes: Uint8Array): Omit<WorkRecord, 'id' | 'createdA
     } else {
       color = SHARED_COLORS[colorIndex] ?? PIECE_COLORS[id]
     }
-    const x = (u16() - 2048) / 2
-    const y = (u16() - 2048) / 2
+    const x = (u16() - positionOffset) / positionScale
+    const y = (u16() - positionOffset) / positionScale
     pieces.push({ id, type: pieceType(id), x, y, rotation, flipped, color })
   }
 
@@ -198,7 +209,7 @@ export function encodeWork(work: Pick<WorkRecord, 'title' | 'author' | 'category
 export function decodeWork(encoded: string): WorkRecord | null {
   try {
     const bytes = base64UrlToBytes(encoded)
-    if (bytes[0] === 2) {
+    if (bytes[0] === 2 || bytes[0] === 3) {
       const compact = decodeCompactWork(bytes)
       if (!compact) return null
       return {

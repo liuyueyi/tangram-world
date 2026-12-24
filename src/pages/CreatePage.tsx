@@ -28,17 +28,21 @@ import { getLevelById } from '../data/localized'
 import { WORK_CATEGORIES, makeWorkshopInitialPieces, makeWorkshopPiecesFromLayout } from '../data/presets'
 import { categoryLabel, displayNickname } from '../i18n/content'
 import {
-  centerLayout,
+  centerPieces,
   clonePieces,
   getOverlapInfo,
   getPiecePolygon,
   multiPolygonToPath,
   normalizeAngleValue,
   pointsToSvg,
-  roundTo,
-  snapPoint,
   unionPieces,
 } from '../engine/geometry'
+import {
+  isAxisAlignedRotation,
+  settlePiecePosition,
+  snapPiecePosition,
+  type SnapGuides,
+} from '../engine/snapping'
 import { PIECE_DEFS, PIECE_ID_TO_TYPE, PIECE_ORDER } from '../engine/pieces'
 import { CANVAS, type PieceId, type PiecePlacement, type PieceState, type WorkRecord } from '../engine/types'
 import { useAppStore } from '../store/useAppStore'
@@ -48,7 +52,6 @@ import { SharePosterModal } from '../components/SharePosterModal'
 import { CommunityPublishModal } from '../components/CommunityPublishModal'
 import { Breadcrumbs } from '../components/Breadcrumbs'
 const GRID = 0.5
-const SNAP_THRESHOLD = 0.2
 const DRAFT_KEY = 'tangram-world-draft-v1'
 const COLOR_OPTIONS = ['#5B8DEF', '#5DBB80', '#EF8A4E', '#F4CF4B', '#B18CE8', '#EF8FB4', '#7EA9F6', '#20242E']
 const COLOR_PRESETS: {
@@ -125,6 +128,10 @@ interface DragState {
   pointerId: number
   lastX: number
   lastY: number
+  /** 指针换算出的原始（未吸附）落点，用于松手时重新判定吸附 */
+  lastRawX: number
+  lastRawY: number
+  moved: boolean
 }
 interface PanState {
   startWorldX: number
@@ -173,7 +180,7 @@ function loadInitial(workParam: string | null, fromParam: string | null): Initia
     if (work) {
       return {
         pieces: withZ(
-          centerLayout(work.pieces, 12, 8, 0.5).map((p) => ({
+          centerPieces(work.pieces, 12, 8).map((p) => ({
             ...p,
             color: p.color,
           })),
@@ -217,7 +224,7 @@ function loadInitial(workParam: string | null, fromParam: string | null): Initia
       }
       if (Array.isArray(draft.pieces) && draft.pieces.length === 7) {
         return {
-          pieces: withZ(centerLayout(draft.pieces as PiecePlacement[], 12, 8, 0.5)),
+          pieces: withZ(centerPieces(draft.pieces as PiecePlacement[], 12, 8)),
           title: draft.title || t('未命名作品'),
           category: draft.category || '创意图形',
           description: draft.description || '',
@@ -264,10 +271,7 @@ export function CreatePage() {
     x: 0,
     y: 0,
   })
-  const [guides, setGuides] = useState<{
-    x?: number
-    y?: number
-  } | null>(null)
+  const [guides, setGuides] = useState<SnapGuides | null>(null)
   const [dragId, setDragId] = useState<PieceId | null>(null)
   const dragRef = useRef<DragState | null>(null)
   const panRef = useRef<PanState | null>(null)
@@ -385,42 +389,38 @@ export function CreatePage() {
     setPieces(next)
     piecesRef.current = next
   }, [future, past])
+  /** 创作画布没有目标剪影与参考解，只在拼块之间做几何吸附（并保留 0.5 网格兜底） */
+  const computeSnap = useCallback((piece: PieceState, rawX: number, rawY: number) => {
+    const others = piecesRef.current.filter((p) => p.id !== piece.id)
+    return snapPiecePosition({ piece: { ...piece, x: rawX, y: rawY }, others })
+  }, [])
   const applyRotation = useCallback(
     (id: PieceId, delta: number) => {
       const before = clonePieces(piecesRef.current)
-      const next = before.map((p) =>
-        p.id === id
-          ? {
-              ...p,
-              rotation: normalizeAngleValue(p.rotation + delta),
-              ...snapPoint(
-                {
-                  x: p.x,
-                  y: p.y,
-                },
-                GRID,
-              ),
-            }
-          : p,
-      )
+      const target = before.find((p) => p.id === id)
+      if (!target) return
+      const rotated = { ...target, rotation: normalizeAngleValue(target.rotation + delta) }
+      let position = { x: rotated.x, y: rotated.y }
+      const snapped = computeSnap(rotated, rotated.x, rotated.y)
+      if (snapped.kind !== 'none' && snapped.kind !== 'grid') position = { x: snapped.x, y: snapped.y }
+      const next = before.map((p) => (p.id === id ? { ...p, ...position, rotation: rotated.rotation } : p))
       commit(next, before)
     },
-    [commit],
+    [commit, computeSnap],
   )
   const applyFlip = useCallback(
     (id: PieceId) => {
       const before = clonePieces(piecesRef.current)
-      const next = before.map((p) =>
-        p.id === id
-          ? {
-              ...p,
-              flipped: !p.flipped,
-            }
-          : p,
-      )
+      const target = before.find((p) => p.id === id)
+      if (!target) return
+      const flipped = { ...target, flipped: !target.flipped }
+      let position = { x: flipped.x, y: flipped.y }
+      const snapped = computeSnap(flipped, flipped.x, flipped.y)
+      if (snapped.kind !== 'none' && snapped.kind !== 'grid') position = { x: snapped.x, y: snapped.y }
+      const next = before.map((p) => (p.id === id ? { ...p, ...position, flipped: flipped.flipped } : p))
       commit(next, before)
     },
-    [commit],
+    [commit, computeSnap],
   )
   const applyColor = useCallback(
     (id: PieceId, color: string) => {
@@ -452,9 +452,12 @@ export function CreatePage() {
   const setPiecePosition = useCallback(
     (id: PieceId, axis: 'x' | 'y', raw: number) => {
       if (!Number.isFinite(raw)) return
-      const value = clamp(roundTo(raw, GRID), 0.5, axis === 'x' ? CANVAS.width - 0.5 : CANVAS.height - 0.5)
       const current = piecesRef.current.find((p) => p.id === id)
-      if (!current || current[axis] === value) return
+      if (!current) return
+      // 经典 90° 朝向吸附到 0.5 网格；45° 旋转的混排拼块允许 0.01 精度
+      const rounded = isAxisAlignedRotation(current.rotation) ? Math.round(raw / GRID) * GRID : Math.round(raw * 100) / 100
+      const value = clamp(rounded, 0.5, axis === 'x' ? CANVAS.width - 0.5 : CANVAS.height - 0.5)
+      if (Math.abs(current[axis] - value) < 1e-6) return
       const before = clonePieces(piecesRef.current)
       const next = before.map((p) =>
         p.id === id
@@ -595,6 +598,9 @@ export function CreatePage() {
       pointerId: e.pointerId,
       lastX: piece.x,
       lastY: piece.y,
+      lastRawX: piece.x,
+      lastRawY: piece.y,
+      moved: false,
     }
     setDragId(id)
     try {
@@ -642,13 +648,18 @@ export function CreatePage() {
     const world = toWorld(e.clientX, e.clientY)
     const rawX = clamp(world.x - drag.offsetX, 0.5, CANVAS.width - 0.5)
     const rawY = clamp(world.y - drag.offsetY, 0.5, CANVAS.height - 0.5)
-    const nearestX = roundTo(rawX, GRID)
-    const nearestY = roundTo(rawY, GRID)
-    const nearX = Math.abs(nearestX - rawX) <= SNAP_THRESHOLD
-    const nearY = Math.abs(nearestY - rawY) <= SNAP_THRESHOLD
-    const x = nearX ? nearestX : rawX
-    const y = nearY ? nearestY : rawY
-    if (Math.abs(x - drag.lastX) < 0.0005 && Math.abs(y - drag.lastY) < 0.0005) return
+    const piece = piecesRef.current.find((p) => p.id === drag.id)
+    if (!piece) return
+    const snapped = computeSnap(piece, rawX, rawY)
+    const x = snapped.x
+    const y = snapped.y
+    drag.lastRawX = rawX
+    drag.lastRawY = rawY
+    if (Math.hypot(rawX - drag.startX, rawY - drag.startY) > 0.04) drag.moved = true
+    if (Math.abs(x - drag.lastX) < 0.0005 && Math.abs(y - drag.lastY) < 0.0005) {
+      setGuides(snapped.guides)
+      return
+    }
     drag.lastX = x
     drag.lastY = y
     const next = piecesRef.current.map((p) =>
@@ -662,14 +673,7 @@ export function CreatePage() {
     )
     setPieces(next)
     piecesRef.current = next
-    setGuides(
-      nearX || nearY
-        ? {
-            x: nearX ? nearestX : undefined,
-            y: nearY ? nearestY : undefined,
-          }
-        : null,
-    )
+    setGuides(snapped.guides)
   }
   const handlePointerUp = (e: ReactPointerEvent<SVGSVGElement>) => {
     if (panRef.current) {
@@ -693,13 +697,13 @@ export function CreatePage() {
     }
     const current = piecesRef.current.find((p) => p.id === drag.id)
     if (!current) return
-    const finalPos = snapPoint(
-      {
-        x: current.x,
-        y: current.y,
-      },
-      GRID,
-    )
+    let finalPos = { x: current.x, y: current.y }
+    if (drag.moved) {
+      const rawPiece = { ...current, x: drag.lastRawX, y: drag.lastRawY }
+      const snapped = computeSnap(current, drag.lastRawX, drag.lastRawY)
+      const settled = settlePiecePosition(rawPiece, snapped, { grid: GRID, forceGrid: true })
+      finalPos = { x: settled.x, y: settled.y }
+    }
     const finalPieces = piecesRef.current.map((p) =>
       p.id === drag.id
         ? {
@@ -789,7 +793,7 @@ export function CreatePage() {
     previewMode === 'silhouette'
       ? t('剪影预览 · 点击任意处返回编辑')
       : tool === 'select'
-        ? t('选择工具 · 拖动拼块，靠近格点自动吸附')
+        ? t('选择工具 · 拖动拼块，靠近拼块自动吸附')
         : tool === 'rotate'
           ? t('旋转工具 · 点击拼块顺时针旋转 45°')
           : t('翻转工具 · 点击拼块水平翻转')
@@ -983,11 +987,11 @@ export function CreatePage() {
                 {/* guides */}
                 {guides && previewMode === 'edit' && (
                   <g pointerEvents="none">
-                    {guides.x !== undefined && (
+                    {guides.vertical !== undefined && (
                       <line
-                        x1={guides.x}
+                        x1={guides.vertical}
                         y1="0.2"
-                        x2={guides.x}
+                        x2={guides.vertical}
                         y2={CANVAS.height - 0.2}
                         stroke="#B18CE8"
                         strokeWidth="0.035"
@@ -995,18 +999,34 @@ export function CreatePage() {
                         opacity="0.65"
                       />
                     )}
-                    {guides.y !== undefined && (
+                    {guides.horizontal !== undefined && (
                       <line
                         x1="0.2"
-                        y1={guides.y}
+                        y1={guides.horizontal}
                         x2={CANVAS.width - 0.2}
-                        y2={guides.y}
+                        y2={guides.horizontal}
                         stroke="#B18CE8"
                         strokeWidth="0.035"
                         strokeDasharray="0.14 0.16"
                         opacity="0.65"
                       />
                     )}
+                    {guides.segments?.map((seg, i) => (
+                      <line
+                        key={`ws-snap-seg-${i}`}
+                        x1={seg.x1}
+                        y1={seg.y1}
+                        x2={seg.x2}
+                        y2={seg.y2}
+                        stroke="#B18CE8"
+                        strokeWidth="0.1"
+                        strokeLinecap="round"
+                        opacity="0.85"
+                      />
+                    ))}
+                    {guides.points?.map((pt, i) => (
+                      <circle key={`ws-snap-pt-${i}`} cx={pt.x} cy={pt.y} r="0.17" fill="#B18CE8" opacity="0.9" />
+                    ))}
                   </g>
                 )}
 

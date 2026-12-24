@@ -194,6 +194,32 @@ export function centerLayout(
   return pieces.map((p) => ({ ...p, x: cleanFloat(p.x + dx), y: cleanFloat(p.y + dy) }))
 }
 
+/** 是否全部拼块都落在经典 0.5 网格体系（90° 倍数朝向 + 0.5 格点）。 */
+export function isLatticeLayout(pieces: PiecePlacement[]): boolean {
+  return pieces.every((p) => {
+    const rot = ((p.rotation % 360) + 360) % 360
+    const rotOk = Math.abs(rot / 90 - Math.round(rot / 90)) < 1e-6
+    const gridOk =
+      Math.abs(p.x * 2 - Math.round(p.x * 2)) < 1e-6 &&
+      Math.abs(p.y * 2 - Math.round(p.y * 2)) < 1e-6
+    return rotOk && gridOk
+  })
+}
+
+/**
+ * 居中布局：
+ * - 经典 0.5 网格体系保持格点对齐（平移量为 0.5 的倍数）；
+ * - 含 45° 旋转的混排布局（如经典数字造型）按精确包围盒居中，保留拼块间的相对几何关系。
+ */
+export function centerPieces(pieces: PiecePlacement[], cx: number, cy: number): PiecePlacement[] {
+  if (!pieces.length) return pieces
+  if (isLatticeLayout(pieces)) return centerLayout(pieces, cx, cy, 0.5)
+  const b = boundsOfPieces(pieces)
+  const dx = cx - b.cx
+  const dy = cy - b.cy
+  return pieces.map((p) => ({ ...p, x: cleanFloat(p.x + dx), y: cleanFloat(p.y + dy) }))
+}
+
 /** Fit a layout inside a box, used for thumbnails and exports. Not lattice-preserving. */
 export function fitLayout(
   pieces: PiecePlacement[],

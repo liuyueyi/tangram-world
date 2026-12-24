@@ -726,7 +726,7 @@ export function LearnPage() {
               {
                 icon: Grid3x3,
                 title: t('吸附'),
-                text: t('松手时自动对齐到网格，轻微偏差会被自动纠正。'),
+                text: t('靠近相邻拼块、剪影边缘或正确位置时会自动吸附对齐，轻微偏差会被自动纠正。'),
                 color: '#5DBB80',
               },
             ].map((op) => (

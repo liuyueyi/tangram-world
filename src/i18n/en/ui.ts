@@ -323,7 +323,10 @@ export const EN_UI: Record<string, string> = {
   '拖动': 'Drag',
   '拖动、旋转 45°、翻转。拼块靠近格点时会自动吸附，轻微偏差也能自动纠正。':
     'Drag, rotate in 45° steps and flip. Pieces snap to grid points and small offsets correct themselves.',
+  '拖动、旋转 45°、翻转。拼块靠近相邻拼块、剪影边缘或正确位置时会自动吸附，轻微偏差也能自动纠正。':
+    'Drag, rotate in 45° steps and flip. Pieces snap near other pieces, outline edges or their matching spot, correcting small offsets automatically.',
   '拖动拼块 · 点击选中 · 自动吸附 0.5 格': 'Drag pieces · click to select · snap to 0.5 grid',
+  '拖动拼块 · 点击选中 · 靠近拼块或轮廓自动吸附': 'Drag pieces · click to select · snaps near pieces or the outline',
   '拖动空白处平移画布': 'Drag empty space to pan',
   '拼出': 'build',
   '拼出轮廓': 'Match the outline',
@@ -411,6 +414,8 @@ export const EN_UI: Record<string, string> = {
   '来自': 'From',
   '来自分享链接': 'From a share link',
   '松手时自动对齐到网格，轻微偏差会被自动纠正。': 'Releases snap to the grid and small offsets are corrected automatically.',
+  '靠近相邻拼块、剪影边缘或正确位置时会自动吸附对齐，轻微偏差会被自动纠正。':
+    'Pieces snap to neighbouring pieces, outline edges or their matching spot, correcting small offsets automatically.',
   '枚。': 'badges.',
   '查看全部作品': 'View all works',
   '查看关卡地图': 'View level map',
@@ -570,6 +575,7 @@ export const EN_UI: Record<string, string> = {
   '选择一块拼块': 'Select a piece',
   '选择一块板': 'Pick a piece',
   '选择工具 · 拖动拼块，靠近格点自动吸附': 'Select tool · drag pieces, snap near grid points',
+  '选择工具 · 拖动拼块，靠近拼块自动吸附': 'Select tool · drag pieces, snap near other pieces',
   '选择章节': 'Choose a chapter',
   '选择颜色 {p0}': 'Choose colour {p0}',
   '通过挑战链接分享': 'Share via challenge link',

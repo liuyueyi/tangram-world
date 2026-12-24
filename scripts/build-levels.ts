@@ -14,7 +14,7 @@ import path from 'node:path'
 import { PIECE_COLORS, PIECE_ID_TO_TYPE, STANDARD_PIECES } from '../src/engine/pieces'
 import {
   boundsOfPieces,
-  centerLayout,
+  centerPieces,
   cleanFloat,
   getOverlapInfo,
   getPiecePolygon,
@@ -36,6 +36,7 @@ import { PEOPLE_FIGURES } from './people-figures'
 import { TRANSPORT_FIGURES } from './transport-figures'
 import { BUILDING_FIGURES } from './building-figures'
 import { GEOMETRY_FIGURES } from './geometry-figures'
+import { ROTATED_FIGURES } from './rotated-figures'
 const ALL_GENUINE_FIGURES = [
   ...GENUINE_FIGURES,
   ...GEOMETRY_FIGURES,
@@ -66,17 +67,22 @@ const chapters = [
 ]
 
 function normalizePieces(raw: PiecePlacement[]): PiecePlacement[] {
+  // 全部为 90° 倍数朝向时沿用 0.5 格取整；含 45° 旋转的混排图形保留精确坐标
+  const lattice = raw.every((p) => {
+    const rot = ((p.rotation % 360) + 360) % 360
+    return Math.abs(rot / 90 - Math.round(rot / 90)) < 1e-6
+  })
   const cleaned = raw.map((p) => ({
     ...p,
     id: p.id,
     type: PIECE_ID_TO_TYPE[p.id],
-    x: roundTo(p.x, 0.5),
-    y: roundTo(p.y, 0.5),
+    x: lattice ? roundTo(p.x, 0.5) : cleanFloat(p.x),
+    y: lattice ? roundTo(p.y, 0.5) : cleanFloat(p.y),
     rotation: ((p.rotation % 360) + 360) % 360,
     color: PIECE_COLORS[p.id],
     scale: undefined,
   }))
-  return centerLayout(cleaned, CANVAS.targetCenterX, CANVAS.targetCenterY, 0.5).map((p) => ({
+  return centerPieces(cleaned, CANVAS.targetCenterX, CANVAS.targetCenterY).map((p) => ({
     ...p,
     x: cleanFloat(p.x),
     y: cleanFloat(p.y),
@@ -187,8 +193,29 @@ for (const fig of ALL_GENUINE_FIGURES) {
 }
 
 const genuineCount = built.length
+// 含 45° 旋转的混排图形（经典数字造型等）：直接给出放置，不走 0.5 网格求解器
+for (const fig of ROTATED_FIGURES) {
+  const solution = normalizePieces(fig.placements)
+  const label = `${fig.chapter}/${fig.title}`
+  const solutionErrors = validateSolution(solution, label)
+  if (solutionErrors.length) {
+    errors.push(...solutionErrors)
+    continue
+  }
+  const key = silhouetteKey(solution)
+  if (seenKeys.has(key)) continue
+  seenKeys.set(key, label)
+  built.push({
+    chapterId: fig.chapter,
+    title: fig.title,
+    description: fig.description,
+    difficulty: fig.difficulty,
+    solution,
+  })
+}
+const genuineCountWithRotated = built.length
 // 真实图形较多时仍保留一批抽象构成，保证「创意挑战」章节有内容。
-const abstractNeeded = Math.max(249, TOTAL_LEVELS - genuineCount)
+const abstractNeeded = Math.max(249, TOTAL_LEVELS - genuineCountWithRotated)
 
 // ---------------------------------------------------------------------------
 // 2. 抽象构成池（明确标注为抽象图形，不冒充具体事物）
@@ -297,7 +324,7 @@ fs.writeFileSync(
   JSON.stringify(
     {
       chapters,
-      genuine: { total: genuineCount, byChapter: chapters.map((c) => ({ id: c.id, count: built.filter((l) => l.chapterId === c.id).length })) },
+      genuine: { total: genuineCountWithRotated, byChapter: chapters.map((c) => ({ id: c.id, count: built.filter((l) => l.chapterId === c.id).length })) },
       levels: levels.map((l) => ({ id: l.id, title: l.title, chapterId: l.chapterId, bounds: boundsOfPieces(l.solution), area: multiPolygonArea(getTargetSilhouette(l.solution)) })),
     },
     null,
@@ -306,4 +333,4 @@ fs.writeFileSync(
 )
 console.log(`OK: ${levels.length} levels, ${chapters.length} chapters`)
 console.log('chapter counts:', chapterCounters)
-console.log(`genuine figures: ${genuineCount}, abstract: ${abstractCount}`)
+console.log(`genuine figures: ${genuineCountWithRotated}, abstract: ${abstractCount}`)

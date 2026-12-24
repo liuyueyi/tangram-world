@@ -8,13 +8,11 @@ import {
   boundsOfPoints,
   getPiecePolygon,
   pointsToSvg,
-  roundTo,
 } from '../../engine/geometry'
-import { CANVAS, type MultiPolygon, type PieceId, type PieceState, type Point } from '../../engine/types'
+import { snapPiecePosition, type SnapGuides } from '../../engine/snapping'
+import { CANVAS, type MultiPolygon, type PieceId, type PiecePlacement, type PieceState, type Point } from '../../engine/types'
 import { cn } from '../../utils/format'
 
-const GRID = 0.5
-const SNAP_THRESHOLD = 0.2
 /** 手指移动超过该距离（CSS px）才判定为拖动，避免轻点被误判为拖拽 */
 const DRAG_START_PX = 7
 /** 已锁定拼块的长按解锁时长 */
@@ -42,6 +40,8 @@ export interface MobileBoardProps {
   selectedId: PieceId | null
   lockedIds: Set<PieceId>
   targetSilhouette: MultiPolygon
+  /** 参考解：用于把拼块磁吸到正确槽位 */
+  solution: PiecePlacement[]
   targetPath: string
   hintLevel: number
   hintGhost: { id: string; points: string; color: string }[]
@@ -83,6 +83,7 @@ export function MobileBoard({
   selectedId,
   lockedIds,
   targetSilhouette,
+  solution,
   targetPath,
   hintLevel,
   hintGhost,
@@ -110,8 +111,8 @@ export function MobileBoard({
   const piecesRef = useRef(pieces)
   piecesRef.current = pieces
   const [dragVisual, setDragVisual] = useState<{ id: PieceId; clientX: number; clientY: number; size: number } | null>(null)
-  const [preview, setPreview] = useState<{ id: PieceId; x: number; y: number; snapped: boolean } | null>(null)
-  const [guides, setGuides] = useState<{ x?: number; y?: number } | null>(null)
+  const [preview, setPreview] = useState<{ id: PieceId; x: number; y: number } | null>(null)
+  const [guides, setGuides] = useState<SnapGuides | null>(null)
 
   // 聚焦画布：按目标剪影包围盒动态确定正方形 viewBox，让剪影尽可能占满画布
   const boardView = useMemo(() => {
@@ -152,22 +153,20 @@ export function MobileBoard({
     }
   }, [])
 
-  const computeSnap = useCallback((rawX: number, rawY: number) => {
-    const clampedX = Math.min(CANVAS.width - 0.5, Math.max(0.5, rawX))
-    const clampedY = Math.min(CANVAS.trayTop - 0.5, Math.max(0.5, rawY))
-    const nx = roundTo(clampedX, GRID)
-    const ny = roundTo(clampedY, GRID)
-    const nearX = Math.abs(nx - clampedX) <= SNAP_THRESHOLD
-    const nearY = Math.abs(ny - clampedY) <= SNAP_THRESHOLD
-    return {
-      x: nearX ? nx : clampedX,
-      y: nearY ? ny : clampedY,
-      nearX,
-      nearY,
-      guideX: nearX ? nx : undefined,
-      guideY: nearY ? ny : undefined,
-    }
-  }, [])
+  const computeSnap = useCallback(
+    (piece: PieceState, rawX: number, rawY: number) => {
+      const clampedX = Math.min(CANVAS.width - 0.5, Math.max(0.5, rawX))
+      const clampedY = Math.min(CANVAS.trayTop - 0.5, Math.max(0.5, rawY))
+      const others = piecesRef.current.filter((p) => p.id !== piece.id && p.y < CANVAS.trayTop)
+      return snapPiecePosition({
+        piece: { ...piece, x: clampedX, y: clampedY },
+        others,
+        silhouette: targetSilhouette,
+        solution,
+      })
+    },
+    [solution, targetSilhouette],
+  )
 
   const beginDrag = useCallback(
     (
@@ -257,11 +256,13 @@ export function MobileBoard({
       const world = canvasToWorld(e.clientX, e.clientY)
       const rawX = world.x - drag.offsetX
       const rawY = world.y - drag.offsetY
-      const snapped = computeSnap(rawX, rawY)
       const inCanvas = isInsideCanvas(e.clientX, e.clientY)
+      const piece = piecesRef.current.find((p) => p.id === drag.id)
+      if (!piece) return
+      const snapped = computeSnap(piece, rawX, rawY)
       drag.preview = inCanvas ? { x: snapped.x, y: snapped.y } : null
-      setPreview(inCanvas ? { id: drag.id, x: snapped.x, y: snapped.y, snapped: snapped.nearX || snapped.nearY } : null)
-      setGuides(inCanvas && (snapped.nearX || snapped.nearY) ? { x: snapped.guideX, y: snapped.guideY } : null)
+      setPreview(inCanvas ? { id: drag.id, x: snapped.x, y: snapped.y } : null)
+      setGuides(inCanvas ? snapped.guides : null)
       if (drag.source === 'canvas') {
         const next = piecesRef.current.map((p) =>
           p.id === drag.id ? { ...p, x: snapped.x, y: snapped.y } : p,
@@ -292,7 +293,9 @@ export function MobileBoard({
         return
       }
       const world = canvasToWorld(e.clientX, e.clientY)
-      const snapped = computeSnap(world.x - drag.offsetX, world.y - drag.offsetY)
+      const piece = drag.before.find((p) => p.id === drag.id)
+      if (!piece) return
+      const snapped = computeSnap(piece, world.x - drag.offsetX, world.y - drag.offsetY)
       const orig = drag.before.find((p) => p.id === drag.id)
       const changed = !orig || orig.x !== snapped.x || orig.y !== snapped.y
       const next = drag.before.map((p) =>
@@ -326,13 +329,13 @@ export function MobileBoard({
     const targetId = selectedId
     const selectedPieceNow = targetId ? piecesRef.current.find((p) => p.id === targetId) : undefined
     const isLockedOnBoard = !!selectedPieceNow && targetId !== null && selectedPieceNow.y < CANVAS.trayTop && lockedIds.has(targetId)
-    if (!targetId || isLockedOnBoard) {
+    if (!targetId || !selectedPieceNow || isLockedOnBoard) {
       onSelect(null)
       return
     }
     const world = canvasToWorld(e.clientX, e.clientY)
-    const snapped = computeSnap(world.x, world.y)
     const before = cloneSource(piecesRef.current)
+    const snapped = computeSnap(selectedPieceNow, world.x, world.y)
     const next = before.map((p) => (p.id === targetId ? { ...p, x: snapped.x, y: snapped.y } : p))
     onCommit(next, before)
     onSnapSound()
@@ -414,12 +417,28 @@ export function MobileBoard({
           {/* 吸附参考线 */}
           {guides && (
             <g pointerEvents="none">
-              {guides.x !== undefined && (
-                <line x1={guides.x} y1="-20" x2={guides.x} y2="36" stroke={accent} strokeWidth="0.035" strokeDasharray="0.14 0.16" opacity="0.55" />
+              {guides.vertical !== undefined && (
+                <line x1={guides.vertical} y1="-20" x2={guides.vertical} y2="36" stroke={accent} strokeWidth="0.035" strokeDasharray="0.14 0.16" opacity="0.55" />
               )}
-              {guides.y !== undefined && (
-                <line x1="-20" y1={guides.y} x2="44" y2={guides.y} stroke={accent} strokeWidth="0.035" strokeDasharray="0.14 0.16" opacity="0.55" />
+              {guides.horizontal !== undefined && (
+                <line x1="-20" y1={guides.horizontal} x2="44" y2={guides.horizontal} stroke={accent} strokeWidth="0.035" strokeDasharray="0.14 0.16" opacity="0.55" />
               )}
+              {guides.segments?.map((seg, i) => (
+                <line
+                  key={`m-snap-seg-${i}`}
+                  x1={seg.x1}
+                  y1={seg.y1}
+                  x2={seg.x2}
+                  y2={seg.y2}
+                  stroke={accent}
+                  strokeWidth="0.1"
+                  strokeLinecap="round"
+                  opacity="0.85"
+                />
+              ))}
+              {guides.points?.map((pt, i) => (
+                <circle key={`m-snap-pt-${i}`} cx={pt.x} cy={pt.y} r="0.17" fill={accent} opacity="0.9" />
+              ))}
             </g>
           )}
 
