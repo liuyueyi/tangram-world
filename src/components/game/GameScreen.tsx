@@ -12,6 +12,7 @@ import {
   FlipHorizontal2,
   Footprints,
   Grid3X3,
+  Image as ImageIcon,
   Lightbulb,
   Pencil,
   Play,
@@ -44,9 +45,11 @@ import { CANVAS, type PieceId, type PiecePlacement, type PieceState, type Tangra
 import { makeInitialPieces } from '../../data/presets'
 import { useAppStore } from '../../store/useAppStore'
 import { cn, dateKey, difficultyLabel, formatDateCN, formatTime, starsForHints } from '../../utils/format'
-import { buildChallengeUrl, copyText } from '../../utils/share'
+import { buildChallengeUrl, centerSharedPieces, copyText } from '../../utils/share'
 import { playSound } from '../../utils/sound'
 import { Modal } from '../Modal'
+import { SharePosterModal } from '../SharePosterModal'
+import type { PosterWork } from '../../utils/sharePoster'
 import { Silhouette } from '../Silhouette'
 import { Breadcrumbs, type Crumb } from '../Breadcrumbs'
 import { Stars, DifficultyDots } from '../Stars'
@@ -81,7 +84,11 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
   const incrementWorkPlay = useAppStore((s) => s.incrementWorkPlay)
   const dailyRecords = useAppStore((s) => s.dailyRecords)
   const isChallenge = mode === 'challenge'
-  const targetPieces = useMemo<PiecePlacement[]>(() => (isChallenge ? (work?.pieces ?? []) : (level?.solution ?? [])), [isChallenge, work, level])
+  // 挑战作品统一居中到画布目标区，避免创作者贴边摆放导致体验不便
+  const targetPieces = useMemo<PiecePlacement[]>(
+    () => (isChallenge ? centerSharedPieces(work?.pieces ?? []) : (level?.solution ?? [])),
+    [isChallenge, work, level],
+  )
   const solution = targetPieces
   const targetSilhouette = useMemo(() => getTargetSilhouette(targetPieces), [targetPieces])
   const targetPath = useMemo(() => multiPolygonToPath(targetSilhouette), [targetSilhouette])
@@ -116,6 +123,19 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
         })
   const backTo = isChallenge ? '/gallery' : mode === 'daily' ? '/' : `/play/${level?.chapterId ?? 'geometry'}`
   const nextLevel = mode === 'campaign' && level ? LEVELS.find((l) => l.index === level.index + 1) : undefined
+  // 每个关卡（含每日挑战）都能包装成可分享作品，复用挑战分享图弹窗；挑战模式直接用原作品
+  const shareWork = useMemo<PosterWork | null>(() => {
+    if (isChallenge) return work ?? null
+    if (!level) return null
+    return {
+      title: level.title,
+      author: level.author || t('七巧世界'),
+      category: level.category,
+      description: level.description || undefined,
+      difficulty: level.difficulty,
+      pieces: centerSharedPieces(level.solution),
+    }
+  }, [isChallenge, work, level])
 
   // ---------------------------------------------------------------------------
   // State
@@ -154,6 +174,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
   const svgRef = useRef<SVGSVGElement | null>(null)
   const [showGrid, setShowGrid] = useState(settings.showGrid)
   const [copied, setCopied] = useState(false)
+  const [posterOpen, setPosterOpen] = useState(false)
   const accent = style.color
   const tint = style.tint
 
@@ -654,6 +675,11 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
             <Lightbulb size={14} className="text-muted" />
             {hintsUsed} {t('次提示')}{' '}
           </span>
+          {shareWork && (
+            <button type="button" className="btn btn-outline btn-sm" onClick={() => setPosterOpen(true)}>
+              <Share2 size={14} /> {isChallenge ? t('分享挑战') : t('分享这一关')}
+            </button>
+          )}
         </div>
       </div>
 
@@ -1138,6 +1164,19 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
             </button>
           )}
 
+          {shareWork && (
+            <button
+              type="button"
+              className="btn btn-outline w-full"
+              onClick={() => {
+                setShowComplete(false)
+                setPosterOpen(true)
+              }}
+            >
+              <ImageIcon size={16} /> {isChallenge ? t('生成挑战分享图') : t('分享这一关')}
+            </button>
+          )}
+
           <div className="mt-1 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-[13px] font-semibold text-ink-soft">
             <button type="button" className="inline-flex items-center gap-1.5 hover:text-ink" onClick={restart}>
               <Play size={13} /> {t('再玩一次')}{' '}
@@ -1160,6 +1199,13 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs }: GameScreenP
           </div>
         </div>
       </Modal>
+
+      <SharePosterModal
+        open={posterOpen}
+        onClose={() => setPosterOpen(false)}
+        work={shareWork}
+        score={completed ? { elapsed, moves, stars: resultStars } : null}
+      />
     </div>
   )
 }

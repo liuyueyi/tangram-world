@@ -10,6 +10,13 @@ export const CATEGORY_STYLES: Record<string, CategoryStyle> = {
   建筑天地: { color: '#E0B42F', tint: '#FCF6DF' },
   自然万象: { color: '#5B8DEF', tint: '#EAF0FD' },
   创意图形: { color: '#B18CE8', tint: '#F2ECFC' },
+  // 关卡短分类（与章节配色一致），用于关卡分享海报与挑战页
+  几何: { color: '#5B8DEF', tint: '#EAF0FD' },
+  动物: { color: '#5DBB80', tint: '#E8F5EC' },
+  人物: { color: '#EF8FB4', tint: '#FDEDF3' },
+  交通: { color: '#EF8A4E', tint: '#FDF0E8' },
+  建筑: { color: '#E0B42F', tint: '#FCF6DF' },
+  创意: { color: '#B18CE8', tint: '#F2ECFC' },
 }
 
 export function categoryStyle(category: string): CategoryStyle {

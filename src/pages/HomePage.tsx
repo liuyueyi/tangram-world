@@ -539,7 +539,7 @@ export function HomePage() {
                   },
                   {
                     icon: <Share2 size={15} />,
-                    label: t('发布挑战链接'),
+                    label: t('发布挑战与分享图'),
                   },
                 ].map((item) => (
                   <span

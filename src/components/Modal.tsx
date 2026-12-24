@@ -51,7 +51,11 @@ export function Modal({ open, onClose, children, className, hideClose = false, l
             role="dialog"
             aria-modal="true"
             aria-labelledby={labelledBy}
-            className={cn('relative z-10 max-h-[92vh] w-full max-w-lg overflow-y-auto rounded-[32px] bg-white p-6 shadow-lift sm:p-8', className)}
+            className={cn(
+              'relative z-10 max-h-[92vh] w-full overflow-y-auto rounded-[32px] bg-white p-6 shadow-lift sm:p-8',
+              !className?.includes('max-w-') && 'max-w-lg',
+              className,
+            )}
             initial={{
               opacity: 0,
               y: 24,

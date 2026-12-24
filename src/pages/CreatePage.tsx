@@ -1,13 +1,11 @@
 import { t } from '../i18n'
 import { useCallback, useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react'
-import { Link, useNavigate, useSearchParams } from '../i18n/router'
+import { Link, useSearchParams } from '../i18n/router'
 import { AnimatePresence, motion } from 'framer-motion'
 import {
   Check,
   ChevronLeft,
-  Copy,
   Download,
-  ExternalLink,
   FlipHorizontal2,
   Grid3X3,
   Hand,
@@ -27,7 +25,6 @@ import {
 } from 'lucide-react'
 import { getLevelById } from '../data/localized'
 import { WORK_CATEGORIES, makeWorkshopInitialPieces, makeWorkshopPiecesFromLayout } from '../data/presets'
-import { categoryStyle } from '../data/styles'
 import { categoryLabel, displayNickname } from '../i18n/content'
 import {
   centerLayout,
@@ -45,11 +42,9 @@ import { PIECE_DEFS, PIECE_ID_TO_TYPE, PIECE_ORDER } from '../engine/pieces'
 import { CANVAS, type PieceId, type PiecePlacement, type PieceState, type WorkRecord } from '../engine/types'
 import { useAppStore } from '../store/useAppStore'
 import { cn, clamp } from '../utils/format'
-import { buildChallengeUrl, copyText, encodeWork } from '../utils/share'
 import { exportPiecesAsPng } from '../utils/exportImage'
-import { Modal } from '../components/Modal'
+import { SharePosterModal } from '../components/SharePosterModal'
 import { Breadcrumbs } from '../components/Breadcrumbs'
-import { Silhouette } from '../components/Silhouette'
 const GRID = 0.5
 const SNAP_THRESHOLD = 0.2
 const DRAFT_KEY = 'tangram-world-draft-v1'
@@ -247,7 +242,6 @@ export function CreatePage() {
   const [params] = useSearchParams()
   const workParam = params.get('work')
   const fromParam = params.get('from')
-  const navigate = useNavigate()
   const works = useAppStore((s) => s.works)
   const saveWork = useAppStore((s) => s.saveWork)
   const settings = useAppStore((s) => s.settings)
@@ -280,9 +274,8 @@ export function CreatePage() {
   const [category, setCategory] = useState(initial.category)
   const [description, setDescription] = useState(initial.description)
   const [editingWorkId, setEditingWorkId] = useState<string | null>(initial.editingWorkId)
-  const [shareOpen, setShareOpen] = useState(false)
   const [shareWork, setShareWork] = useState<WorkRecord | null>(null)
-  const [shareCopied, setShareCopied] = useState(false)
+  const [posterOpen, setPosterOpen] = useState(false)
   const [toast, setToast] = useState<{
     text: string
     tone?: 'ok' | 'warn'
@@ -731,7 +724,7 @@ export function CreatePage() {
       const target = e.target as HTMLElement | null
       const tag = target?.tagName
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || target?.isContentEditable) return
-      if (shareOpen) return
+      if (posterOpen) return
       const key = e.key.toLowerCase()
       if ((e.ctrlKey || e.metaKey) && key === 'z') {
         e.preventDefault()
@@ -841,18 +834,9 @@ export function CreatePage() {
   }
   const handlePublish = () => {
     const work = handleSave(true)
+    // 发布挑战直接进入分享图弹窗（内含挑战链接、复制与打开挑战页预览）
     setShareWork(work)
-    setShareCopied(false)
-    setShareOpen(true)
-  }
-  const shareUrl = shareWork ? buildChallengeUrl(shareWork) : ''
-  const shareEncoded = shareWork ? encodeWork(shareWork) : ''
-  const handleCopyShare = async () => {
-    if (!shareUrl) return
-    const ok = await copyText(shareUrl)
-    setShareCopied(ok)
-    if (!ok) showToast(t('复制失败，请手动选择链接复制'), 'warn')
-    window.setTimeout(() => setShareCopied(false), 2200)
+    setPosterOpen(true)
   }
 
   // ---------------------------------------------------------------------------
@@ -1364,70 +1348,8 @@ export function CreatePage() {
         </aside>
       </div>
 
-      {/* Share modal */}
-      <Modal open={shareOpen} onClose={() => setShareOpen(false)} className="max-w-lg">
-        {shareWork && (
-          <div>
-            <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.16em] text-muted">
-              <span className="h-2 w-2 rounded-full bg-brand-purple" /> {t('发布为挑战')}{' '}
-            </div>
-            <h2 className="mt-2 pr-8 text-[26px] font-extrabold tracking-[-0.03em] text-ink">{t('让朋友来拼你的剪影')}</h2>
-            <p className="mt-2 text-[13.5px] leading-relaxed text-ink-soft">
-              {t('链接里的作品只展示黑色剪影。朋友用七块板还原后，才会看到你为它涂上的颜色。')}{' '}
-            </p>
-
-            <div className="mt-5 flex items-center gap-4 rounded-[24px] border border-line bg-paper p-4">
-              <div className="flex h-28 w-28 shrink-0 items-center justify-center rounded-[20px] bg-white p-3 shadow-soft">
-                <Silhouette pieces={shareWork.pieces} mode="silhouette" padding={4} />
-              </div>
-              <div className="min-w-0">
-                <div
-                  className="text-[11px] font-bold uppercase tracking-[0.12em]"
-                  style={{
-                    color: categoryStyle(shareWork.category).color,
-                  }}
-                >
-                  {categoryLabel(shareWork.category)}
-                </div>
-                <h3 className="mt-1 truncate text-[19px] font-extrabold text-ink">{shareWork.title}</h3>
-                <p className="mt-1 line-clamp-2 text-[12.5px] leading-relaxed text-muted">{shareWork.description || t('一个等待被还原的七巧剪影。')}</p>
-                <div className="mt-2 text-[11px] font-semibold text-muted">
-                  {t('创作者 ·')} {shareWork.author}
-                </div>
-              </div>
-            </div>
-
-            <div className="mt-5">
-              <label className="mb-1.5 block text-[12px] font-bold text-ink-soft" htmlFor="share-link">
-                {t('挑战链接')}{' '}
-              </label>
-              <div className="flex items-center gap-2">
-                <input
-                  id="share-link"
-                  readOnly
-                  value={shareUrl}
-                  onFocus={(e) => e.currentTarget.select()}
-                  className="field min-w-0 flex-1 truncate text-[12px] text-ink-soft"
-                />
-                <button type="button" onClick={handleCopyShare} className="btn btn-primary btn-sm shrink-0">
-                  {shareCopied ? <Check size={14} /> : <Copy size={14} />}
-                  {shareCopied ? t('已复制') : t('复制')}
-                </button>
-              </div>
-              <p className="mt-2 text-[11px] leading-relaxed text-muted">{t('链接包含了完整的作品几何数据，不需要登录即可打开。链接较长属于正常现象。')} </p>
-            </div>
-
-            <div className="mt-6 flex flex-wrap gap-2.5">
-              <button type="button" className="btn btn-primary flex-1" onClick={() => navigate(`/challenge?work=${shareEncoded}`)}>
-                <ExternalLink size={15} /> {t('打开挑战页预览')}{' '}
-              </button>
-              <button type="button" className="btn btn-outline" onClick={() => setShareOpen(false)}>
-                {t('继续编辑')}{' '}
-              </button>
-            </div>
-          </div>
-        )}
-      </Modal>
+      {/* Share poster modal：发布挑战直接弹出，集成挑战链接、复制与打开挑战页预览 */}
+      <SharePosterModal open={posterOpen} onClose={() => setPosterOpen(false)} work={shareWork} />
 
       {/* Toast */}
       <AnimatePresence>

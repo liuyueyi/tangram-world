@@ -1,7 +1,7 @@
 import { t } from '../i18n'
 import { useMemo, useState } from 'react'
 import { Link, useNavigate, useParams } from '../i18n/router'
-import { ArrowLeft, ArrowRight, Check, Copy, Eye, Heart, Palette, Pencil, Play, Share2, Sparkles, Trash2 } from 'lucide-react'
+import { ArrowLeft, ArrowRight, Check, Copy, Eye, Heart, Image as ImageIcon, Palette, Pencil, Play, Share2, Sparkles, Trash2 } from 'lucide-react'
 import { OFFICIAL_WORKS } from '../data/presets'
 import { categoryStyle } from '../data/styles'
 import { authorLabel, categoryLabel } from '../i18n/content'
@@ -13,6 +13,7 @@ import { Breadcrumbs } from '../components/Breadcrumbs'
 import { Silhouette } from '../components/Silhouette'
 import { DifficultyDots } from '../components/Stars'
 import { Modal } from '../components/Modal'
+import { SharePosterModal } from '../components/SharePosterModal'
 import { RingMotif } from '../components/RingMotif'
 export function WorkDetailPage() {
   const { workId } = useParams()
@@ -28,6 +29,7 @@ export function WorkDetailPage() {
   const [mode, setMode] = useState<'silhouette' | 'color'>('silhouette')
   const [copied, setCopied] = useState(false)
   const [deleteOpen, setDeleteOpen] = useState(false)
+  const [posterOpen, setPosterOpen] = useState(false)
   const related = useMemo(() => {
     if (!work) return []
     const all = [...OFFICIAL_WORKS, ...works]
@@ -248,6 +250,9 @@ export function WorkDetailPage() {
               {copied ? <Check size={17} /> : <Copy size={17} />}
               {copied ? t('挑战链接已复制') : t('分享挑战')}
             </button>
+            <button type="button" onClick={() => setPosterOpen(true)} className="btn btn-outline btn-lg">
+              <ImageIcon size={17} /> {t('生成分享图')}
+            </button>
           </div>
 
           {isUser && (
@@ -345,6 +350,8 @@ export function WorkDetailPage() {
           </div>
         </section>
       )}
+
+      <SharePosterModal open={posterOpen} onClose={() => setPosterOpen(false)} work={work} />
 
       <Modal open={deleteOpen} onClose={() => setDeleteOpen(false)} className="max-w-sm text-center">
         <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-brand-orange/12 text-brand-orange">

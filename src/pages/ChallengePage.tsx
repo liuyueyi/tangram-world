@@ -4,7 +4,7 @@ import { Link, useSearchParams } from '../i18n/router'
 import { ArrowLeft, Images } from 'lucide-react'
 import { GameScreen } from '../components/game/GameScreen'
 import { useAppStore } from '../store/useAppStore'
-import { decodeWork, encodeWork } from '../utils/share'
+import { centerSharedPieces, decodeWork, encodeWork } from '../utils/share'
 export function ChallengePage() {
   const [params] = useSearchParams()
   const encoded = params.get('work') ?? ''
@@ -15,7 +15,8 @@ export function ChallengePage() {
   const work = useMemo(() => {
     if (!decoded) return null
     const local = works.find((w) => w.source === 'user' && encodeWork(w) === encoded)
-    return local ?? decoded
+    // 本地作品保留作者身份与挑战次数，但坐标统一居中到画布目标区
+    return local ? { ...local, pieces: centerSharedPieces(local.pieces) } : decoded
   }, [decoded, encoded, works])
   if (!work) {
     return (
