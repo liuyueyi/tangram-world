@@ -77,6 +77,15 @@ function getOAuthConfig(provider: 'google' | 'github') {
   }
 }
 
+/** 不受剪影广场「每日发布数量」限制的账号（邮箱，忽略大小写） */
+const UNLIMITED_PUBLISH_EMAILS = new Set(['yihuihuiyi@gmail.com', 'bangzewu@126.com'])
+
+/** 是否为不受每日发布数量限制的账号（仅登录用户按邮箱匹配，游客不适用） */
+export function isUnlimitedPublishUser(user: { email: string | null } | null): boolean {
+  const email = user?.email?.trim().toLowerCase()
+  return !!email && UNLIMITED_PUBLISH_EMAILS.has(email)
+}
+
 export function getProviders() {
   const google = getOAuthConfig('google')
   const github = getOAuthConfig('github')
@@ -679,13 +688,15 @@ export async function handleApi(req: ApiRequest): Promise<ApiResponse> {
         userId = null
       }
 
-      // 限流：同一身份 24 小时内最多发布 20 个剪影
-      const recent = await queryRows<{ count: number }>(
-        "SELECT COUNT(*)::int AS count FROM shared_works WHERE player_key = $1 AND created_at > now() - interval '24 hours'",
-        [playerKey],
-      )
-      if (Number(recent[0]?.count ?? 0) >= 20) {
-        return json(429, { error: '今天发布的作品有点多，明天再来吧', code: 'RATE_LIMITED' })
+      // 限流：同一身份 24 小时内最多发布 20 个剪影；白名单账号不做数量限制
+      if (!isUnlimitedPublishUser(user)) {
+        const recent = await queryRows<{ count: number }>(
+          "SELECT COUNT(*)::int AS count FROM shared_works WHERE player_key = $1 AND created_at > now() - interval '24 hours'",
+          [playerKey],
+        )
+        if (Number(recent[0]?.count ?? 0) >= 20) {
+          return json(429, { error: '今天发布的作品有点多，明天再来吧', code: 'RATE_LIMITED' })
+        }
       }
 
       const hash = payloadHash(payload)

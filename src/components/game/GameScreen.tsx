@@ -32,6 +32,7 @@ import { CHAPTER_STYLES, categoryStyle } from '../../data/styles'
 import { authorLabel, categoryLabel } from '../../i18n/content'
 import {
   clonePieces,
+  flipPieceHorizontally,
   getPiecePolygon,
   getTargetSilhouette,
   multiPolygonToPath,
@@ -56,6 +57,7 @@ import { buildChallengeUrl, centerSharedPieces, copyText } from '../../utils/sha
 import { playSound } from '../../utils/sound'
 import { Modal } from '../Modal'
 import { MobileBoard } from './MobileBoard'
+import { RotationRing } from './RotationRing'
 import { LeaderboardModal } from '../leaderboard/LeaderboardModal'
 import { ScoreSubmitCard } from '../leaderboard/ScoreSubmitCard'
 import { SharePosterModal } from '../SharePosterModal'
@@ -381,16 +383,62 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backT
     const before = clonePieces(piecesRef.current)
     const target = before.find((p) => p.id === id)
     if (!target) return
-    const flipped = { ...target, flipped: !target.flipped }
+    const flipped = flipPieceHorizontally(target)
     let position = { x: flipped.x, y: flipped.y }
     if (flipped.y < CANVAS.trayTop) {
       const snapped = computeSnap(flipped, flipped.x, flipped.y)
       if (snapped.kind !== 'none' && snapped.kind !== 'grid') position = { x: snapped.x, y: snapped.y }
     }
-    const next = before.map((p) => (p.id === id ? { ...p, ...position, flipped: flipped.flipped } : p))
+    const next = before.map((p) => (p.id === id ? { ...p, ...position, rotation: flipped.rotation, flipped: flipped.flipped } : p))
     commit(next, before)
     playSound('flip', settings.sound)
   }, [commit, computeSnap, isCompact, settings.sound, startTimer])
+  // 旋转圆环：拖动过程中实时预览（不入历史），松手时统一吸附位置并提交
+  const ringBeforeRef = useRef<PieceState[] | null>(null)
+  const handleRingRotateStart = useCallback(() => {
+    startTimer()
+    ringBeforeRef.current = clonePieces(piecesRef.current)
+  }, [startTimer])
+  const handleRingRotatePreview = useCallback((rotation: number) => {
+    const id = selectedIdRef.current
+    if (!id) return
+    const next = piecesRef.current.map((p) => (p.id === id ? { ...p, rotation } : p))
+    setPieces(next)
+    piecesRef.current = next
+  }, [])
+  const handleRingRotateCancel = useCallback(() => {
+    const before = ringBeforeRef.current
+    ringBeforeRef.current = null
+    if (!before) return
+    setPieces(before)
+    piecesRef.current = before
+  }, [])
+  const handleRingRotateCommit = useCallback(
+    (rotation: number) => {
+      const before = ringBeforeRef.current
+      ringBeforeRef.current = null
+      const id = selectedIdRef.current
+      if (!before || !id) return
+      const target = before.find((p) => p.id === id)
+      if (!target) return
+      const rotated = { ...target, rotation }
+      let position = { x: rotated.x, y: rotated.y }
+      // 与工具栏旋转保持一致：若旋转后正好靠近可吸附的位置（槽位/邻块），顺势吸附过去
+      if (rotated.y < CANVAS.trayTop) {
+        const snapped = computeSnap(rotated, rotated.x, rotated.y)
+        if (snapped.kind !== 'none' && snapped.kind !== 'grid') position = { x: snapped.x, y: snapped.y }
+      }
+      const next = before.map((p) => (p.id === id ? { ...p, ...position, rotation } : p))
+      const changed = rotation !== target.rotation || position.x !== target.x || position.y !== target.y
+      if (!changed) return
+      setPieces(next)
+      piecesRef.current = next
+      commit(next, before)
+      playSound('rotate', settings.sound)
+    },
+    [commit, computeSnap, settings.sound],
+  )
+  const handleRingStepSound = useCallback(() => playSound('rotate', settings.sound), [settings.sound])
   const undo = useCallback(() => {
     if (completedRef.current || !past.length) return
     const prev = past[past.length - 1]
@@ -860,6 +908,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backT
             onStartTimer={startTimer}
             onSelectSound={() => playSound('select', settings.sound)}
             onSnapSound={() => playSound('snap', settings.sound)}
+            onRotateSound={() => playSound('rotate', settings.sound)}
           />
 
           {/* 移动端快捷工具栏 */}
@@ -1298,6 +1347,22 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backT
                   </g>
                 )
               })}
+
+              {/* 选中拼块的旋转圆环：拖动旋转 / 点击箭头 ±45° / 点击顶部按钮翻转 */}
+              {selectedPiece && !completed && !dragId && (
+                <RotationRing
+                  piece={selectedPiece}
+                  accent={accent}
+                  viewBounds={{ minX: 0, minY: 0, maxX: CANVAS.width, maxY: CANVAS.height }}
+                  onRotateStep={rotateSelected}
+                  onRotateStart={handleRingRotateStart}
+                  onRotatePreview={handleRingRotatePreview}
+                  onRotateCommit={handleRingRotateCommit}
+                  onRotateCancel={handleRingRotateCancel}
+                  onFlip={flipSelected}
+                  onStepSound={handleRingStepSound}
+                />
+              )}
             </svg>
 
             {/* canvas floating labels */}

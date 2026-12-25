@@ -30,6 +30,7 @@ import { categoryLabel, displayNickname } from '../i18n/content'
 import {
   centerPieces,
   clonePieces,
+  flipPieceHorizontally,
   getOverlapInfo,
   getPiecePolygon,
   multiPolygonToPath,
@@ -51,6 +52,7 @@ import { exportPiecesAsPng } from '../utils/exportImage'
 import { SharePosterModal } from '../components/SharePosterModal'
 import { CommunityPublishModal } from '../components/CommunityPublishModal'
 import { Breadcrumbs } from '../components/Breadcrumbs'
+import { RotationRing } from '../components/game/RotationRing'
 const GRID = 0.5
 const DRAFT_KEY = 'tangram-world-draft-v1'
 const COLOR_OPTIONS = ['#5B8DEF', '#5DBB80', '#EF8A4E', '#F4CF4B', '#B18CE8', '#EF8FB4', '#7EA9F6', '#20242E']
@@ -413,11 +415,52 @@ export function CreatePage() {
       const before = clonePieces(piecesRef.current)
       const target = before.find((p) => p.id === id)
       if (!target) return
-      const flipped = { ...target, flipped: !target.flipped }
+      const flipped = flipPieceHorizontally(target)
       let position = { x: flipped.x, y: flipped.y }
       const snapped = computeSnap(flipped, flipped.x, flipped.y)
       if (snapped.kind !== 'none' && snapped.kind !== 'grid') position = { x: snapped.x, y: snapped.y }
-      const next = before.map((p) => (p.id === id ? { ...p, ...position, flipped: flipped.flipped } : p))
+      const next = before.map((p) => (p.id === id ? { ...p, ...position, rotation: flipped.rotation, flipped: flipped.flipped } : p))
+      commit(next, before)
+    },
+    [commit, computeSnap],
+  )
+  // 旋转圆环：拖动过程中实时预览（不入历史），松手时统一吸附位置并提交
+  const ringBeforeRef = useRef<PieceState[] | null>(null)
+  const handleRingRotateStart = useCallback(() => {
+    ringBeforeRef.current = clonePieces(piecesRef.current)
+    setGuides(null)
+  }, [])
+  const handleRingRotatePreview = useCallback((rotation: number) => {
+    const id = selectedIdRef.current
+    if (!id) return
+    const next = piecesRef.current.map((p) => (p.id === id ? { ...p, rotation } : p))
+    setPieces(next)
+    piecesRef.current = next
+  }, [])
+  const handleRingRotateCancel = useCallback(() => {
+    const before = ringBeforeRef.current
+    ringBeforeRef.current = null
+    if (!before) return
+    setPieces(before)
+    piecesRef.current = before
+  }, [])
+  const handleRingRotateCommit = useCallback(
+    (rotation: number) => {
+      const before = ringBeforeRef.current
+      ringBeforeRef.current = null
+      const id = selectedIdRef.current
+      if (!before || !id) return
+      const target = before.find((p) => p.id === id)
+      if (!target) return
+      const rotated = { ...target, rotation }
+      let position = { x: rotated.x, y: rotated.y }
+      const snapped = computeSnap(rotated, rotated.x, rotated.y)
+      if (snapped.kind !== 'none' && snapped.kind !== 'grid') position = { x: snapped.x, y: snapped.y }
+      const next = before.map((p) => (p.id === id ? { ...p, ...position, rotation } : p))
+      const changed = rotation !== target.rotation || position.x !== target.x || position.y !== target.y
+      if (!changed) return
+      setPieces(next)
+      piecesRef.current = next
       commit(next, before)
     },
     [commit, computeSnap],
@@ -1058,6 +1101,21 @@ export function CreatePage() {
                       </g>
                     )
                   })
+                )}
+
+                {/* 选中拼块的旋转圆环：拖动旋转 / 点击箭头 ±45° / 点击顶部按钮翻转 */}
+                {previewMode === 'edit' && tool === 'select' && selectedPiece && dragId !== selectedPiece.id && (
+                  <RotationRing
+                    piece={selectedPiece}
+                    accent="#B18CE8"
+                    viewBounds={{ minX: viewX, minY: viewY, maxX: viewX + viewW, maxY: viewY + viewH }}
+                    onRotateStep={(delta) => applyRotation(selectedPiece.id, delta)}
+                    onRotateStart={handleRingRotateStart}
+                    onRotatePreview={handleRingRotatePreview}
+                    onRotateCommit={handleRingRotateCommit}
+                    onRotateCancel={handleRingRotateCancel}
+                    onFlip={() => applyFlip(selectedPiece.id)}
+                  />
                 )}
               </svg>
 

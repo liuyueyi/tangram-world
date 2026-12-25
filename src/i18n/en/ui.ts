@@ -328,6 +328,7 @@ export const EN_UI: Record<string, string> = {
   '拖动拼块 · 点击选中 · 自动吸附 0.5 格': 'Drag pieces · click to select · snap to 0.5 grid',
   '拖动拼块 · 点击选中 · 靠近拼块或轮廓自动吸附': 'Drag pieces · click to select · snaps near pieces or the outline',
   '拖动空白处平移画布': 'Drag empty space to pan',
+  '拖动圆环旋转，每次 45°': 'Drag the ring to rotate in 45° steps',
   '拼出': 'build',
   '拼出轮廓': 'Match the outline',
   '拼块': 'Pieces',
@@ -565,6 +566,7 @@ export const EN_UI: Record<string, string> = {
   '进入创作工坊': 'Enter the studio',
   '进行中': 'In progress',
   '适应画布': 'Fit to canvas',
+  '逆时针旋转 45°': 'Rotate counter-clockwise 45°',
   '逆时针旋转 45° (Shift+R)': 'Rotate counter-clockwise 45° (Shift+R)',
   '选一块板，亲手试试旋转与翻转。点击「右转 45°」，看它转过一个角度后的样子；点击「翻转」，看它变成自己的镜像。很多卡住的关卡，差的只是最后这一次翻转。':
     'Pick a piece and try rotating and flipping it. Click “Rotate right 45°” to see it turn; click “Flip” to see its mirror image. Many stuck levels only need that one final flip.',
@@ -613,6 +615,7 @@ export const EN_UI: Record<string, string> = {
   '面积': 'Area',
   '面积都是 2': 'All have area 2',
   '音效': 'Sound',
+  '顺时针旋转 45°': 'Rotate clockwise 45°',
   '顺时针旋转 45° (R)': 'Rotate clockwise 45° (R)',
   '颗星': 'stars',
   '颗星，以及': 'stars, and',

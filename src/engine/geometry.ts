@@ -359,3 +359,17 @@ export function clonePieces<T extends PiecePlacement>(pieces: T[]): T[] {
 export function normalizeAngleValue(angle: number): number {
   return normalizeAngle(angle)
 }
+
+/**
+ * 计算拼块「水平翻转」（沿屏幕竖直轴左右镜像）后的状态。
+ * 世界坐标下拼块姿态为 R(θ)·F^f，左右镜像后为 F·R(θ)·F^f = R(-θ)·F^(f+1)，
+ * 即旋转角取反并切换翻转标记。对等腰直角三角形、正方形这类轴对称拼块，
+ * 镜像结果等价于某个旋转（例如 45° 的三角形翻转后相当于 315°）。
+ */
+export function flipPieceHorizontally<T extends PiecePlacement>(piece: T): T {
+  return {
+    ...piece,
+    rotation: normalizeAngleValue(-piece.rotation),
+    flipped: !piece.flipped,
+  }
+}

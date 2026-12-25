@@ -12,6 +12,7 @@ import {
 import { snapPiecePosition, type SnapGuides } from '../../engine/snapping'
 import { CANVAS, type MultiPolygon, type PieceId, type PiecePlacement, type PieceState, type Point } from '../../engine/types'
 import { cn } from '../../utils/format'
+import { RotationRing } from './RotationRing'
 
 /** 手指移动超过该距离（CSS px）才判定为拖动，避免轻点被误判为拖拽 */
 const DRAG_START_PX = 7
@@ -63,6 +64,7 @@ export interface MobileBoardProps {
   onStartTimer: () => void
   onSelectSound: () => void
   onSnapSound: () => void
+  onRotateSound: () => void
 }
 
 /** 统一图元视口尺寸，让七块板在托盘与浮层中保持真实的大小比例 */
@@ -103,6 +105,7 @@ export function MobileBoard({
   onStartTimer,
   onSelectSound,
   onSnapSound,
+  onRotateSound,
 }: MobileBoardProps) {
   const canvasRef = useRef<SVGSVGElement | null>(null)
   const boardWrapRef = useRef<HTMLDivElement | null>(null)
@@ -166,6 +169,51 @@ export function MobileBoard({
       })
     },
     [solution, targetSilhouette],
+  )
+
+  // 旋转圆环：拖动过程中实时预览（不入历史），松手时统一吸附位置并提交
+  const ringBeforeRef = useRef<PieceState[] | null>(null)
+  const handleRingRotateStart = useCallback(() => {
+    onStartTimer()
+    ringBeforeRef.current = cloneSource(piecesRef.current)
+    setGuides(null)
+  }, [onStartTimer])
+  const handleRingRotatePreview = useCallback(
+    (rotation: number) => {
+      if (!selectedId) return
+      const next = piecesRef.current.map((p) => (p.id === selectedId ? { ...p, rotation } : p))
+      piecesRef.current = next
+      onLivePieces(next)
+    },
+    [onLivePieces, selectedId],
+  )
+  const handleRingRotateCancel = useCallback(() => {
+    const before = ringBeforeRef.current
+    ringBeforeRef.current = null
+    if (!before) return
+    piecesRef.current = before
+    onLivePieces(before)
+  }, [onLivePieces])
+  const handleRingRotateCommit = useCallback(
+    (rotation: number) => {
+      const before = ringBeforeRef.current
+      ringBeforeRef.current = null
+      if (!before || !selectedId) return
+      const target = before.find((p) => p.id === selectedId)
+      if (!target) return
+      const rotated = { ...target, rotation }
+      let position = { x: rotated.x, y: rotated.y }
+      if (rotated.y < CANVAS.trayTop) {
+        const snapped = computeSnap(rotated, rotated.x, rotated.y)
+        if (snapped.kind !== 'none' && snapped.kind !== 'grid') position = { x: snapped.x, y: snapped.y }
+      }
+      const next = before.map((p) => (p.id === selectedId ? { ...p, ...position, rotation } : p))
+      const changed = rotation !== target.rotation || position.x !== target.x || position.y !== target.y
+      if (!changed) return
+      piecesRef.current = next
+      onCommit(next, before)
+    },
+    [computeSnap, onCommit, selectedId],
   )
 
   const beginDrag = useCallback(
@@ -493,6 +541,27 @@ export function MobileBoard({
               </g>
             )
           })}
+
+          {/* 选中拼块的旋转圆环：拖动旋转 / 点击箭头 ±45° / 点击顶部按钮翻转 */}
+          {selectedPiece && selectedPiece.y < CANVAS.trayTop && !selectedLocked && !completed && dragId !== selectedPiece.id && (
+            <RotationRing
+              piece={selectedPiece}
+              accent={accent}
+              viewBounds={{
+                minX: boardView.x,
+                minY: boardView.y,
+                maxX: boardView.x + boardView.side,
+                maxY: boardView.y + boardView.side,
+              }}
+              onRotateStep={onRotate}
+              onRotateStart={handleRingRotateStart}
+              onRotatePreview={handleRingRotatePreview}
+              onRotateCommit={handleRingRotateCommit}
+              onRotateCancel={handleRingRotateCancel}
+              onFlip={onFlip}
+              onStepSound={onRotateSound}
+            />
+          )}
         </svg>
         <div className="pointer-events-none absolute left-3 top-3">
           <span className="chip bg-white/88 text-[11px] text-ink-soft backdrop-blur">
