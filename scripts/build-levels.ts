@@ -37,6 +37,7 @@ import { TRANSPORT_FIGURES } from './transport-figures'
 import { BUILDING_FIGURES } from './building-figures'
 import { GEOMETRY_FIGURES } from './geometry-figures'
 import { ROTATED_FIGURES } from './rotated-figures'
+import { loadCreativePool, selectDiverseCreative } from './creative-selection'
 const ALL_GENUINE_FIGURES = [
   ...GENUINE_FIGURES,
   ...GEOMETRY_FIGURES,
@@ -52,7 +53,6 @@ const ALL_GENUINE_FIGURES = [
 ]
 
 const root = path.resolve('.')
-const readJson = (rel: string) => JSON.parse(fs.readFileSync(path.join(root, rel), 'utf-8'))
 
 /** 总关卡数：人工图形 + 抽象构成。 */
 const TOTAL_LEVELS = 450
@@ -219,56 +219,103 @@ const abstractNeeded = Math.max(249, TOTAL_LEVELS - genuineCountWithRotated)
 
 // ---------------------------------------------------------------------------
 // 2. 抽象构成池（明确标注为抽象图形，不冒充具体事物）
+//    不再按 layouts.json 的顺序截取（紧凑优先枚举导致前 249 关几乎全是近重复的团块），
+//    改为对合并候选池做剪影相似度最远点采样，保证整章两两差异最大化。
 // ---------------------------------------------------------------------------
+function silhouetteTraits(pieces: PiecePlacement[]) {
+  const multi = getTargetSilhouette(pieces)
+  let vertices = 0
+  let holes = 0
+  let perimeter = 0
+  for (const poly of multi) {
+    poly.forEach((ring, idx) => {
+      if (idx > 0) holes++
+      vertices += ring.length
+      for (let i = 0; i < ring.length; i++) {
+        const a = ring[i]
+        const b = ring[(i + 1) % ring.length]
+        perimeter += Math.hypot(a[0] - b[0], a[1] - b[1])
+      }
+    })
+  }
+  const b = boundsOfPieces(pieces)
+  return {
+    vertices,
+    holes,
+    perimeter,
+    aspect: Math.max(b.width / b.height, b.height / b.width),
+    disconnected: multi.length > 1,
+  }
+}
+
 const ABSTRACT_DESCRIPTIONS = [
   '这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。',
   '抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。',
   '没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。',
   '七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。',
 ]
+const ABSTRACT_DESCRIPTIONS_HOLE = [
+  '这个抽象轮廓中间留着一个空洞——空洞的边缘往往就是某块板的直边，先想清楚哪块板围出了它。',
+  '注意剪影里的镂空：七块板围成一圈，先搭出空洞的边框，再补外围的缺口。',
+]
+const ABSTRACT_DESCRIPTIONS_LONG = [
+  '轮廓被拉得很长：先沿最长的直边拼出主干，再把凸出的尖角一块块补上。',
+  '细长的抽象构成，重心偏向一端。从最长的那条边开始，把七块板依次排开。',
+]
+const ABSTRACT_DESCRIPTIONS_SPIKY = [
+  '这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。',
+  '锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。',
+]
+const ABSTRACT_DESCRIPTIONS_COMPACT = [
+  '比较紧凑的抽象轮廓，先把两块大三角形的位置定下来，其余五块就只剩填空。',
+  '紧凑的抽象构成：外轮廓转折不多，先看整体像哪种基本形，再考虑内部怎么切分。',
+]
+
+function abstractDescription(index: number, traits: ReturnType<typeof silhouetteTraits>): string {
+  let list: string[]
+  if (traits.holes > 0) list = ABSTRACT_DESCRIPTIONS_HOLE
+  else if (traits.aspect >= 1.9) list = ABSTRACT_DESCRIPTIONS_LONG
+  else if (traits.vertices >= 16) list = ABSTRACT_DESCRIPTIONS_SPIKY
+  else list = ABSTRACT_DESCRIPTIONS_COMPACT
+  if (index % 5 === 4) return ABSTRACT_DESCRIPTIONS[(index * 7) % ABSTRACT_DESCRIPTIONS.length]
+  return list[index % list.length]
+}
 
 function abstractTitle(n: number): string {
   return `抽象构成 ${String(n).padStart(2, '0')}`
 }
 
-const poolFiles: string[] = ['scripts/layouts.json']
-for (const file of fs.readdirSync(path.join(root, 'scripts/seed-out'))) {
-  if (file.endsWith('.json')) poolFiles.push(`scripts/seed-out/${file}`)
+const pool = loadCreativePool(root)
+errors.push(...pool.errors)
+const selection = selectDiverseCreative(pool.candidates, abstractNeeded)
+if (selection.selected.length < abstractNeeded) {
+  errors.push(`抽象构成池不足：需要 ${abstractNeeded}，只找到 ${selection.selected.length}`)
 }
 
-let abstractCount = 0
-for (const rel of poolFiles) {
-  if (abstractCount >= abstractNeeded) break
-  const raw = readJson(rel)
-  const list: PiecePlacement[][] =
-    Array.isArray(raw) && raw[0] && (raw[0] as { pieces?: PiecePlacement[] }).pieces
-      ? (raw as { pieces: PiecePlacement[] }[]).map((x) => x.pieces)
-      : (raw as PiecePlacement[][])
-  for (const candidate of list) {
-    if (abstractCount >= abstractNeeded) break
-    if (!Array.isArray(candidate) || candidate.length !== 7) continue
-    const solution = normalizePieces(candidate)
-    const title = abstractTitle(abstractCount + 1)
-    const label = `creative/${title}`
-    if (validateSolution(solution, label).length) continue
-    const key = silhouetteKey(solution)
-    if (seenKeys.has(key)) continue
-    seenKeys.set(key, label)
-    abstractCount++
-    const difficulty: 1 | 2 | 3 | 4 | 5 = abstractCount <= 120 ? 3 : abstractCount <= 280 ? 4 : 5
-    built.push({
-      chapterId: 'creative',
-      title,
-      description: ABSTRACT_DESCRIPTIONS[(abstractCount * 7) % ABSTRACT_DESCRIPTIONS.length],
-      difficulty,
-      solution,
-    })
-  }
-}
+// 按轮廓复杂度从易到难排序（周长越长、洞越多、尖角越多越难），让章节有渐进感
+const abstractEntries = selection.selected
+  .map((cand) => {
+    const traits = silhouetteTraits(cand.pieces)
+    return { cand, traits, complexity: traits.perimeter + traits.holes * 1.5 + traits.vertices * 0.12 }
+  })
+  .sort((a, b) => a.complexity - b.complexity || a.cand.source.localeCompare(b.cand.source))
 
-if (abstractCount < abstractNeeded) {
-  errors.push(`抽象构成池不足：需要 ${abstractNeeded}，只找到 ${abstractCount}`)
-}
+abstractEntries.forEach(({ cand, traits }, i) => {
+  const n = i + 1
+  const title = abstractTitle(n)
+  const difficulty: 1 | 2 | 3 | 4 | 5 = n <= 120 ? 3 : 4
+  built.push({
+    chapterId: 'creative',
+    title,
+    description: abstractDescription(i, traits),
+    difficulty,
+    solution: cand.pieces,
+  })
+})
+const abstractCount = abstractEntries.length
+console.log(
+  `creative diversity: pool=${selection.report.poolSize}, maxPairSim=${selection.report.maxPairSim.toFixed(3)}, avgNearestSim=${selection.report.avgNearestSim.toFixed(3)}, pairs>=0.75: ${selection.report.pairsAbove['>=0.75'] ?? 0}`,
+)
 
 // ---------------------------------------------------------------------------
 // 3. 按章节顺序输出

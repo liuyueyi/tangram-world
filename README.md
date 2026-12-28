@@ -202,6 +202,8 @@ tangram-world/
 │   ├── prerender.tsx        # 构建期预渲染 + sitemap / robots / llms / 404 生成
 │   ├── gen-seo-assets.tsx   # 生成图标与 OG 封面
 │   ├── build-levels.ts      # 由图形定义生成 src/data/levels.generated.ts
+│   ├── creative-selection.ts # 创意挑战抽象构成的候选池 + 多样性选关（FPS）
+│   ├── silhouette-similarity.ts # 剪影相似度（8 朝向栅格 IoU）
 │   └── *-figures.ts         # 各章节图形数据源
 ├── .github/workflows/       # deploy-pages.yml
 ├── vercel.json              # Vercel 构建与响应头配置
@@ -214,7 +216,7 @@ tangram-world/
 731 关不是随机摆出来的，每一关都经过几何求解与校验：
 
 - **真实图形**（482 关）：人工设计或从经典七巧板剪影中匹配而来，按主题归入几何、动物、人物、交通、建筑章节，逐关目检；
-- **抽象构成**（249 关）：七块板自由拼合出的抽象轮廓，统一归入「创意挑战」；
+- **抽象构成**（249 关）：七块板自由拼合出的抽象轮廓，统一归入「创意挑战」；由 `scripts/creative-selection.ts` 从合并候选池（`layouts.json` + `diverse-pool.json` + `seed-out/*.json`）里按剪影相似度做最远点采样选出，任意两关剪影相似度（8 朝向最大 IoU）≤ 0.78，避免「完成一关后其余几乎相同」的近重复；
 - 每个布局都由标准七块板在 0.5 格网格上精确拼成，`validatePiecesAgainstTarget` 校验覆盖率、重叠与溢出，**保证每一关都有解**；
 - 修改图形后运行 `npx tsx scripts/build-levels.ts` 重新生成关卡数据，再执行 `npm run build` 即可更新全部预渲染页面。
 

@@ -39684,70 +39684,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "比较紧凑的抽象轮廓，先把两块大三角形的位置定下来，其余五块就只剩填空。",
     "regionHint": "先看「抽象构成 01」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
         "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 8,
+        "y": 8.5,
         "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
+        "x": 12.5,
         "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -39766,33 +39766,33 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "description": "紧凑的抽象构成：外轮廓转折不多，先看整体像哪种基本形，再考虑内部怎么切分。",
     "regionHint": "先看「抽象构成 02」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
+        "x": 11.5,
         "y": 5.5,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
         "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
+        "y": 4.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
@@ -39801,17 +39801,17 @@ export const LEVELS: TangramLevel[] = [
         "type": "square",
         "x": 10.5,
         "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
+        "x": 13,
         "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
@@ -39819,17 +39819,17 @@ export const LEVELS: TangramLevel[] = [
         "type": "small_triangle",
         "x": 13.5,
         "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14.5,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -39848,70 +39848,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 03」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 03」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
+        "x": 12.5,
+        "y": 6.5,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
+        "x": 13,
+        "y": 9,
+        "rotation": 0,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 11.5,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 12.5,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -39930,70 +39930,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 04」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "紧凑的抽象构成：外轮廓转折不多，先看整体像哪种基本形，再考虑内部怎么切分。",
+    "regionHint": "先看「抽象构成 04」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
+        "x": 10,
+        "y": 7,
         "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -40012,50 +40012,50 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 05」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "regionHint": "先看「抽象构成 05」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11,
-        "y": 3.5,
+        "x": 11.5,
+        "y": 4,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12.5,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11.5,
-        "y": 8,
+        "x": 13,
+        "y": 3.5,
         "rotation": 180,
         "flipped": true,
         "color": "#7EA9F6"
@@ -40063,19 +40063,19 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 9.5,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -40094,43 +40094,52 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 06」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 06」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9,
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
         "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11,
-        "y": 3.5,
         "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
+        "flipped": false,
+        "color": "#F4CF4B"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 12,
-        "y": 6.5,
-        "rotation": 270,
+        "y": 4.5,
+        "rotation": 90,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
         "id": "Q1",
         "type": "square",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
@@ -40138,26 +40147,17 @@ export const LEVELS: TangramLevel[] = [
         "type": "parallelogram",
         "x": 11.5,
         "y": 8,
-        "rotation": 180,
+        "rotation": 0,
         "flipped": true,
         "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
         "x": 14,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -40176,70 +40176,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 07」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 07」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
       {
         "id": "P1",
         "type": "parallelogram",
         "x": 12,
         "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 6,
         "rotation": 180,
         "flipped": true,
-        "color": "#7EA9F6"
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6,
+        "x": 9.5,
+        "y": 5,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -40258,70 +40258,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 08」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": false,
+        "x": 10,
+        "y": 6,
+        "rotation": 270,
+        "flipped": true,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": false,
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
+        "x": 13,
         "y": 7,
-        "rotation": 0,
-        "flipped": false,
+        "rotation": 270,
+        "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 0,
-        "flipped": false,
+        "x": 11,
+        "y": 8,
+        "rotation": 270,
+        "flipped": true,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 0,
-        "flipped": false,
+        "x": 11,
+        "y": 4,
+        "rotation": 180,
+        "flipped": true,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": false,
+        "x": 13,
+        "y": 4,
+        "rotation": 180,
+        "flipped": true,
         "color": "#EF8FB4"
       }
     ],
@@ -40340,70 +40340,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 09」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
+        "x": 10.5,
         "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 11.5,
-        "y": 8,
-        "rotation": 0,
-        "flipped": true,
+        "x": 10,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -40422,70 +40422,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 10」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "regionHint": "先看「抽象构成 10」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
         "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
+        "x": 14.5,
         "y": 6.5,
-        "rotation": 270,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
-        "id": "Q1",
-        "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
+        "x": 11,
+        "y": 6,
+        "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 9.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -40504,51 +40504,51 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 11」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 11」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 10.5,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
+        "x": 13.5,
+        "y": 7,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
-        "id": "Q1",
-        "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
+        "x": 10,
+        "y": 6.5,
+        "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
       },
@@ -40556,18 +40556,18 @@ export const LEVELS: TangramLevel[] = [
         "id": "S1",
         "type": "small_triangle",
         "x": 13.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 9.5,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -40586,51 +40586,51 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 12」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 12」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 10.5,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
-        "id": "Q1",
-        "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
+        "x": 10,
+        "y": 7,
+        "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
       },
@@ -40638,18 +40638,18 @@ export const LEVELS: TangramLevel[] = [
         "id": "S1",
         "type": "small_triangle",
         "x": 13.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12.5,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -40668,25 +40668,34 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 13」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 13」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 9.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
@@ -40694,44 +40703,35 @@ export const LEVELS: TangramLevel[] = [
         "type": "medium_triangle",
         "x": 12.5,
         "y": 6.5,
-        "rotation": 270,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
-        "id": "Q1",
-        "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
+        "x": 9,
+        "y": 6,
+        "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 14.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -40750,23 +40750,32 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 14」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 14」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
+        "x": 10.5,
+        "y": 4.5,
         "rotation": 270,
         "flipped": false,
         "color": "#B18CE8"
@@ -40774,35 +40783,26 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
         "x": 13.5,
-        "y": 5,
+        "y": 5.5,
         "rotation": 0,
-        "flipped": false,
-        "color": "#EF8A4E"
+        "flipped": true,
+        "color": "#5DBB80"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
+        "x": 10,
+        "y": 5,
         "rotation": 90,
-        "flipped": false,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 8,
+        "x": 13.5,
+        "y": 6.5,
         "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
@@ -40810,9 +40810,9 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 4,
-        "rotation": 180,
+        "x": 13.5,
+        "y": 8.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -40832,70 +40832,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 15」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "regionHint": "先看「抽象构成 15」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11.5,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 13.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11.5,
-        "y": 8,
-        "rotation": 180,
+        "x": 10,
+        "y": 4.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12.5,
+        "y": 4,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 11.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -40914,70 +40914,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 16」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 16」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12.5,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
         "x": 12.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 7,
+        "x": 9.5,
+        "y": 4.5,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 4,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -40996,14 +40996,32 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 17」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 17」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
         "x": 11.5,
-        "y": 4,
+        "y": 3,
         "rotation": 0,
         "flipped": false,
         "color": "#5B8DEF"
@@ -41011,53 +41029,35 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
+        "x": 11.5,
+        "y": 7,
+        "rotation": 90,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
+        "x": 12.5,
         "y": 5,
         "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 0,
+        "x": 8.5,
+        "y": 5,
+        "rotation": 270,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 4,
+        "x": 14.5,
+        "y": 5,
         "rotation": 180,
         "flipped": false,
         "color": "#EF8FB4"
@@ -41078,70 +41078,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 18」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 18」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
         "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 7.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -41160,23 +41160,32 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 19」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11,
-        "y": 4,
-        "rotation": 0,
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9,
-        "y": 6,
+        "x": 10.5,
+        "y": 6.5,
         "rotation": 270,
         "flipped": false,
         "color": "#B18CE8"
@@ -41184,35 +41193,26 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12,
-        "y": 7,
+        "x": 13.5,
+        "y": 7.5,
         "rotation": 0,
-        "flipped": false,
+        "flipped": true,
         "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13,
-        "y": 5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 13.5,
-        "y": 6.5,
+        "x": 10,
+        "y": 7,
         "rotation": 90,
-        "flipped": false,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12,
-        "y": 8,
+        "x": 11.5,
+        "y": 4,
         "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
@@ -41220,7 +41220,7 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
+        "x": 13.5,
         "y": 4,
         "rotation": 180,
         "flipped": false,
@@ -41242,70 +41242,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
     "regionHint": "先看「抽象构成 20」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
         "x": 12.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
+        "x": 13.5,
         "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6,
+        "x": 12.5,
+        "y": 6.5,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 9,
+        "x": 14.5,
+        "y": 4.5,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -41324,40 +41324,13 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 21」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 21」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
+        "x": 12,
         "y": 5,
         "rotation": 0,
         "flipped": false,
@@ -41366,26 +41339,53 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
+        "x": 10.5,
+        "y": 5.5,
         "rotation": 90,
-        "flipped": false,
+        "flipped": true,
         "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
+        "x": 13,
         "y": 8,
-        "rotation": 0,
+        "rotation": 90,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 4,
+        "x": 10,
+        "y": 5,
         "rotation": 90,
         "flipped": false,
         "color": "#EF8FB4"
@@ -41406,70 +41406,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 22」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 22」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
+        "x": 11.5,
         "y": 5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
         "x": 11.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 7.5,
+        "y": 9,
         "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
+        "x": 9.5,
         "y": 8,
-        "rotation": 0,
-        "flipped": true,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -41488,70 +41488,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 23」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 23」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
         "x": 12,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 9,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
         "x": 11.5,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
         "x": 15,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": true,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -41570,70 +41570,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 24」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10,
+        "x": 10.5,
         "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 12,
+        "x": 12.5,
         "y": 4,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 13,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 11,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12.5,
+        "x": 11,
         "y": 8.5,
-        "rotation": 180,
+        "rotation": 0,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 14,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13.5,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 9,
-        "y": 4,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -41652,61 +41652,61 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 25」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "regionHint": "先看「抽象构成 25」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
         "x": 12,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 7,
+        "x": 8.5,
+        "y": 8,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
@@ -41714,8 +41714,8 @@ export const LEVELS: TangramLevel[] = [
         "type": "small_triangle",
         "x": 14.5,
         "y": 4,
-        "rotation": 90,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -41734,70 +41734,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 26」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 26」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6.5,
+        "x": 10,
+        "y": 8,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 5.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 9,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -41816,70 +41816,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 27」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 10,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 12,
-        "y": 4,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 13,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 11,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 14,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 9.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
+        "x": 10.5,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -41898,70 +41898,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 28」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 28」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8,
-        "rotation": 90,
-        "flipped": true,
+        "x": 9,
+        "y": 8.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -41980,70 +41980,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 29」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 29」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9,
+        "x": 11.5,
         "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11,
+        "x": 13.5,
         "y": 3.5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11.5,
+        "x": 12,
         "y": 8,
-        "rotation": 180,
+        "rotation": 0,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14.5,
+        "y": 3.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 7.5,
+        "x": 9.5,
+        "y": 8.5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -42062,70 +42062,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 30」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "regionHint": "先看「抽象构成 30」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
         "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
+        "y": 3.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
+        "x": 10.5,
         "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 3.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
+        "x": 14.5,
         "y": 8.5,
         "rotation": 90,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -42144,70 +42144,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 31」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 31」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9,
-        "y": 6,
+        "x": 11.5,
+        "y": 5,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11,
-        "y": 4,
-        "rotation": 0,
-        "flipped": true,
+        "x": 11.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12,
-        "y": 7,
-        "rotation": 270,
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 4,
+        "x": 10.5,
+        "y": 9,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -42226,14 +42226,14 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 32」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 32」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10,
-        "y": 5.5,
+        "x": 11.5,
+        "y": 6,
         "rotation": 270,
         "flipped": false,
         "color": "#5B8DEF"
@@ -42241,35 +42241,35 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 12,
-        "y": 7.5,
-        "rotation": 180,
+        "x": 11.5,
+        "y": 6,
+        "rotation": 90,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 13,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": false,
+        "x": 12.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 11,
-        "y": 3.5,
-        "rotation": 270,
+        "x": 10.5,
+        "y": 8,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12.5,
-        "y": 3,
+        "x": 13,
+        "y": 8.5,
         "rotation": 0,
         "flipped": false,
         "color": "#7EA9F6"
@@ -42277,17 +42277,17 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 14,
-        "y": 4.5,
-        "rotation": 270,
+        "x": 13.5,
+        "y": 7,
+        "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10,
-        "y": 8.5,
+        "x": 14.5,
+        "y": 4,
         "rotation": 90,
         "flipped": false,
         "color": "#EF8FB4"
@@ -42308,70 +42308,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 33」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 33」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
+        "x": 12.5,
         "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 90,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
+        "x": 13.5,
         "y": 4.5,
-        "rotation": 180,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
         "x": 14,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 3.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 9.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -42390,70 +42390,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 34」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 34」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 12,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 10,
+        "x": 10.5,
         "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 90,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 13,
+        "x": 11.5,
         "y": 4.5,
-        "rotation": 180,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 9.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14.5,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 12,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 3.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10,
+        "x": 14.5,
         "y": 8.5,
-        "rotation": 90,
-        "flipped": true,
+        "rotation": 180,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -42472,25 +42472,25 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 35」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "regionHint": "先看「抽象构成 35」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 4.5,
+        "x": 11.5,
+        "y": 6.5,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
         "x": 11.5,
-        "y": 2.5,
-        "rotation": 0,
-        "flipped": true,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
@@ -42498,7 +42498,7 @@ export const LEVELS: TangramLevel[] = [
         "type": "medium_triangle",
         "x": 12.5,
         "y": 5.5,
-        "rotation": 270,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
@@ -42506,36 +42506,36 @@ export const LEVELS: TangramLevel[] = [
         "id": "Q1",
         "type": "square",
         "x": 10.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 7,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
         "x": 13.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 8.5,
+        "x": 11.5,
+        "y": 3.5,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -42554,71 +42554,71 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 36」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
         "x": 11.5,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
+        "x": 10.5,
         "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 9,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
       }
     ],
     "rules": {
@@ -42636,71 +42636,71 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 37」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 37」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 9.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
       }
     ],
     "rules": {
@@ -42718,71 +42718,71 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 38」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 9,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 9,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
       }
     ],
     "rules": {
@@ -42800,15 +42800,51 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 39」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 39」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 9.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 8.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 8.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
         "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
+        "y": 5,
+        "rotation": 180,
         "flipped": false,
         "color": "#5B8DEF"
       },
@@ -42816,55 +42852,19 @@ export const LEVELS: TangramLevel[] = [
         "id": "L2",
         "type": "large_triangle",
         "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
+        "y": 3,
+        "rotation": 0,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 10.5,
-        "y": 3.5,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#EF8A4E"
-      },
-      {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 3,
+        "x": 15,
+        "y": 3.5,
         "rotation": 0,
         "flipped": false,
         "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#EF8FB4"
       }
     ],
     "rules": {
@@ -42882,71 +42882,71 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 40」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "regionHint": "先看「抽象构成 40」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
+        "x": 11,
         "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
+        "x": 10,
         "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 4,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
       }
     ],
     "rules": {
@@ -42964,71 +42964,71 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 41」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 2.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
         "x": 10.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 7,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 9.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 8.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 11.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 9.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
       }
     ],
     "rules": {
@@ -43046,71 +43046,71 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 42」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 42」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
         "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 9.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
+        "x": 11.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 9.5,
+        "y": 7,
         "rotation": 0,
         "flipped": true,
-        "color": "#EF8FB4"
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 15,
+        "y": 3.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
       }
     ],
     "rules": {
@@ -43128,59 +43128,23 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 43」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 43」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11,
-        "y": 4,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9,
-        "y": 6,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13,
-        "y": 5,
+        "x": 11,
+        "y": 6.5,
         "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12,
-        "y": 8,
+        "x": 10,
+        "y": 5.5,
         "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
@@ -43188,11 +43152,47 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 4,
-        "rotation": 270,
+        "x": 12,
+        "y": 5.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 3.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 1.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 9,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
       }
     ],
     "rules": {
@@ -43210,71 +43210,71 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 44」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 44」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
         "x": 10.5,
-        "y": 3.5,
-        "rotation": 270,
+        "y": 9.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 3,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 270,
+        "x": 9.5,
+        "y": 8.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 9.5,
+        "x": 11.5,
         "y": 8.5,
-        "rotation": 270,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 9.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 15,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
       }
     ],
     "rules": {
@@ -43292,70 +43292,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 45」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "regionHint": "先看「抽象构成 45」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 2.5,
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 5.5,
         "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
+        "flipped": false,
+        "color": "#7EA9F6"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 12.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
         "x": 10.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 7,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 4,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 9.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -43374,70 +43374,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 46」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 46」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 6.5,
+        "x": 8.5,
+        "y": 7,
         "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11.5,
-        "y": 8,
-        "rotation": 180,
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14.5,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -43456,70 +43456,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 47」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 47」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11,
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
         "y": 3.5,
         "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
+        "flipped": false,
+        "color": "#F4CF4B"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 12,
-        "y": 6.5,
-        "rotation": 270,
+        "y": 4.5,
+        "rotation": 90,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
         "id": "Q1",
         "type": "square",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11.5,
-        "y": 8,
-        "rotation": 180,
+        "x": 12.5,
+        "y": 3,
+        "rotation": 0,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 5.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 13,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -43538,70 +43538,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 48」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 48」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
+        "x": 10.5,
+        "y": 5.5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
+        "x": 15.5,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -43620,70 +43620,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 49」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 2.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 12,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 7,
-        "rotation": 180,
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14,
+        "y": 4,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 11,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -43702,43 +43702,52 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
     "regionHint": "先看「抽象构成 50」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 8.5,
+        "x": 15.5,
         "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 10.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
         "x": 11.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 9.5,
+        "x": 14.5,
         "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
@@ -43746,26 +43755,17 @@ export const LEVELS: TangramLevel[] = [
         "type": "parallelogram",
         "x": 11,
         "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 8.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -43784,70 +43784,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 51」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 51」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
+        "x": 13,
+        "y": 5,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 3.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 9.5,
-        "y": 8.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 15,
+        "y": 4,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -43866,69 +43866,69 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 52」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 11,
+        "y": 8,
+        "rotation": 180,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
+        "x": 9,
+        "y": 6,
+        "rotation": 270,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 3.5,
-        "rotation": 270,
+        "x": 14,
+        "y": 4,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 3,
+        "x": 12.5,
+        "y": 6.5,
         "rotation": 0,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#F4CF4B"
-      },
-      {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 90,
+        "x": 14,
+        "y": 8,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -43948,70 +43948,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 53」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 53」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 8.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 10.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 11.5,
-        "y": 6.5,
+        "x": 9,
+        "y": 7,
         "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 9.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
         "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#F4CF4B"
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -44030,70 +44030,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 54」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 54」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13.5,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
         "id": "L2",
         "type": "large_triangle",
         "x": 11.5,
-        "y": 3.5,
+        "y": 5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
+        "x": 14.5,
+        "y": 8,
+        "rotation": 90,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
-        "id": "Q1",
-        "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 10.5,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 9.5,
+        "y": 4,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -44112,70 +44112,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
     "regionHint": "先看「抽象构成 55」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13.5,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
         "id": "L2",
         "type": "large_triangle",
         "x": 11.5,
-        "y": 3.5,
+        "y": 4,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
+        "x": 14.5,
+        "y": 7,
+        "rotation": 90,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
-        "id": "Q1",
-        "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 10.5,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 9.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -44194,70 +44194,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 56」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 56」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
+        "x": 11,
+        "y": 5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
+        "x": 14,
+        "y": 8,
+        "rotation": 90,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
-        "id": "Q1",
-        "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 10,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 9,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -44276,70 +44276,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 57」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 15,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
+        "x": 14,
         "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 10,
+        "y": 7.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -44358,70 +44358,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 58」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 58」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 14,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
+        "x": 13,
         "y": 8,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 9,
+        "y": 8,
+        "rotation": 270,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 7.5,
+        "x": 15,
+        "y": 4,
         "rotation": 90,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -44440,70 +44440,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 59」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 59」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
+        "x": 8.5,
         "y": 6.5,
         "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
         "x": 12,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13.5,
-        "y": 6.5,
+        "y": 7,
         "rotation": 0,
-        "flipped": true,
-        "color": "#F4CF4B"
+        "flipped": false,
+        "color": "#7EA9F6"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 14.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -44522,51 +44522,51 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 60」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "regionHint": "先看「抽象构成 60」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 12,
-        "y": 4,
-        "rotation": 0,
-        "flipped": true,
+        "x": 10,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 13,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 11,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 180,
+        "x": 9.5,
+        "y": 4,
+        "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
       },
@@ -44574,18 +44574,18 @@ export const LEVELS: TangramLevel[] = [
         "id": "S1",
         "type": "small_triangle",
         "x": 14,
-        "y": 7,
-        "rotation": 0,
-        "flipped": true,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
+        "x": 14,
+        "y": 8.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -44604,70 +44604,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 61」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 13,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
         "x": 10,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11.5,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 6.5,
+        "x": 10,
+        "y": 3,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 7.5,
+        "x": 10,
+        "y": 9,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -44686,41 +44686,41 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 62」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 62」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
         "x": 11.5,
-        "y": 4,
-        "rotation": 0,
+        "y": 5.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 5,
+        "x": 10.5,
+        "y": 7.5,
         "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
@@ -44728,27 +44728,27 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 90,
+        "x": 13,
+        "y": 4,
+        "rotation": 0,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 270,
+        "x": 10.5,
+        "y": 3.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 4,
-        "rotation": 180,
+        "x": 9.5,
+        "y": 6.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -44768,70 +44768,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 63」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
         "x": 12.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "x": 9.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6,
+        "x": 9.5,
+        "y": 3.5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8,
-        "rotation": 0,
-        "flipped": true,
+        "x": 15.5,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -44850,70 +44850,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 64」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11.5,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 12,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10,
+        "y": 4,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -44932,70 +44932,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 65」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "regionHint": "先看「抽象构成 65」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
         "x": 11,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
         "x": 11.5,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 14,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
         "x": 14,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -45014,70 +45014,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 66」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 66」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
+        "x": 13,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6,
+        "x": 10,
+        "y": 4,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 11.5,
-        "y": 8,
-        "rotation": 0,
-        "flipped": true,
+        "x": 14,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -45096,70 +45096,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 67」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 67」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
+        "x": 13,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6,
+        "x": 10,
+        "y": 4,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 9,
+        "x": 12,
+        "y": 4,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -45178,70 +45178,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 68」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11.5,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 11,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
         "x": 14,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
+        "y": 8.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -45260,60 +45260,60 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 69」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 69」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11,
-        "y": 4,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9,
-        "y": 6,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13,
+        "x": 11,
         "y": 5,
         "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 13.5,
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
         "y": 6.5,
         "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12,
-        "y": 8,
-        "rotation": 270,
+        "x": 10,
+        "y": 3.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
       },
@@ -45321,7 +45321,7 @@ export const LEVELS: TangramLevel[] = [
         "id": "S2",
         "type": "small_triangle",
         "x": 14,
-        "y": 4,
+        "y": 5.5,
         "rotation": 270,
         "flipped": false,
         "color": "#EF8FB4"
@@ -45342,13 +45342,13 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
     "regionHint": "先看「抽象构成 70」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9,
+        "x": 8.5,
         "y": 5.5,
         "rotation": 270,
         "flipped": true,
@@ -45357,7 +45357,7 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11,
+        "x": 10.5,
         "y": 3.5,
         "rotation": 0,
         "flipped": true,
@@ -45366,7 +45366,7 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12,
+        "x": 11.5,
         "y": 6.5,
         "rotation": 270,
         "flipped": true,
@@ -45375,7 +45375,7 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "Q1",
         "type": "square",
-        "x": 10,
+        "x": 9.5,
         "y": 7.5,
         "rotation": 270,
         "flipped": true,
@@ -45384,7 +45384,7 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11.5,
+        "x": 11,
         "y": 8,
         "rotation": 180,
         "flipped": true,
@@ -45393,8 +45393,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 6.5,
+        "x": 13.5,
+        "y": 7.5,
         "rotation": 0,
         "flipped": true,
         "color": "#F4CF4B"
@@ -45402,9 +45402,9 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 7.5,
-        "rotation": 270,
+        "x": 14.5,
+        "y": 8.5,
+        "rotation": 180,
         "flipped": true,
         "color": "#EF8FB4"
       }
@@ -45424,70 +45424,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 71」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 71」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": false,
+        "x": 9.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": true,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": false,
+        "x": 11.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": true,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 12.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 0,
-        "flipped": false,
+        "x": 10.5,
+        "y": 7.5,
+        "rotation": 270,
+        "flipped": true,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
+        "x": 12,
+        "y": 8,
+        "rotation": 180,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 8,
+        "x": 13.5,
+        "y": 4.5,
         "rotation": 270,
-        "flipped": false,
+        "flipped": true,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 4,
-        "rotation": 90,
-        "flipped": false,
+        "x": 13.5,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": true,
         "color": "#EF8FB4"
       }
     ],
@@ -45506,17 +45506,26 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 72」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9,
+        "x": 13,
         "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
         "id": "L2",
@@ -45524,52 +45533,43 @@ export const LEVELS: TangramLevel[] = [
         "x": 11,
         "y": 3.5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12,
-        "y": 6.5,
-        "rotation": 270,
+        "x": 14,
+        "y": 4.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
-        "id": "Q1",
-        "type": "square",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11.5,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 14,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -45588,68 +45588,68 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 73」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 73」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
+        "x": 12,
+        "y": 5.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
+        "x": 10,
+        "y": 3.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
+        "x": 13,
+        "y": 4.5,
         "rotation": 0,
-        "flipped": false,
+        "flipped": true,
         "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 90,
+        "x": 9.5,
+        "y": 6,
+        "rotation": 0,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 270,
+        "x": 13,
+        "y": 7.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 3,
+        "x": 15,
+        "y": 7.5,
         "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
@@ -45670,70 +45670,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "description": "细长的抽象构成，重心偏向一端。从最长的那条边开始，把七块板依次排开。",
     "regionHint": "先看「抽象构成 74」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 14,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3,
+        "x": 12,
+        "y": 4,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6,
-        "rotation": 270,
+        "x": 15,
+        "y": 5,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
-        "id": "Q1",
-        "type": "square",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 0,
-        "flipped": true,
+        "x": 15,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 9,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -45752,70 +45752,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 75」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "regionHint": "先看「抽象构成 75」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12.5,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
+        "x": 10.5,
+        "y": 5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
+        "x": 13.5,
+        "y": 6,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
-        "id": "Q1",
-        "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
         "x": 13.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14.5,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -45834,70 +45834,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 76」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 76」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3,
+        "x": 11,
+        "y": 7,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13.5,
-        "y": 6,
+        "x": 11.5,
+        "y": 4.5,
         "rotation": 0,
-        "flipped": true,
-        "color": "#F4CF4B"
+        "flipped": false,
+        "color": "#7EA9F6"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 9.5,
-        "y": 8,
+        "x": 9,
+        "y": 4,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -45916,70 +45916,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 77」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 77」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
         "x": 11,
-        "y": 3.5,
+        "y": 5.5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
         "x": 11.5,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13,
-        "y": 6.5,
+        "y": 3,
         "rotation": 0,
-        "flipped": true,
-        "color": "#F4CF4B"
+        "flipped": false,
+        "color": "#7EA9F6"
       },
       {
         "id": "S2",
         "type": "small_triangle",
         "x": 15,
-        "y": 6.5,
+        "y": 8.5,
         "rotation": 90,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -45998,15 +45998,33 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 78」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 78」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 13.5,
+        "y": 8.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#5B8DEF"
       },
@@ -46014,26 +46032,17 @@ export const LEVELS: TangramLevel[] = [
         "id": "L2",
         "type": "large_triangle",
         "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
+        "y": 6.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 3.5,
-        "rotation": 270,
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
@@ -46041,26 +46050,17 @@ export const LEVELS: TangramLevel[] = [
         "id": "P1",
         "type": "parallelogram",
         "x": 12,
-        "y": 3,
+        "y": 4,
         "rotation": 0,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": false,
-        "color": "#F4CF4B"
-      },
-      {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 90,
+        "x": 9.5,
+        "y": 5.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -46080,70 +46080,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 79」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 8.5,
+        "x": 11,
         "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 10.5,
+        "x": 13,
         "y": 3.5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 11.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 9.5,
+        "x": 14,
         "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 11,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
+        "x": 13,
         "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
+        "rotation": 270,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 14,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -46162,70 +46162,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 80」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "regionHint": "先看「抽象构成 80」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 15,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 2.5,
+        "x": 13,
+        "y": 4.5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 7,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 5.5,
+        "x": 10,
+        "y": 8.5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 8.5,
+        "x": 11,
+        "y": 3.5,
         "rotation": 90,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -46244,70 +46244,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 81」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个抽象轮廓中间留着一个空洞——空洞的边缘往往就是某块板的直边，先想清楚哪块板围出了它。",
+    "regionHint": "先看「抽象构成 81」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 16,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 15,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 3.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 9,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -46326,68 +46326,68 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 82」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "注意剪影里的镂空：七块板围成一圈，先搭出空洞的边框，再补外围的缺口。",
+    "regionHint": "先看「抽象构成 82」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
+        "x": 15,
+        "y": 5,
+        "rotation": 90,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
+        "x": 13,
+        "y": 3,
+        "rotation": 0,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 5,
+        "x": 14,
+        "y": 7,
         "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 270,
+        "x": 10,
+        "y": 7,
+        "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 4,
+        "x": 14,
+        "y": 9,
         "rotation": 180,
         "flipped": false,
         "color": "#EF8FB4"
@@ -46408,70 +46408,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 83」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 83」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 6.5,
+        "x": 9,
+        "y": 6,
         "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11.5,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 12,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 5.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 12,
+        "y": 4,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -46490,70 +46490,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 84」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 84」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 8.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 10.5,
-        "y": 3.5,
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 8.5,
         "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
+        "flipped": false,
+        "color": "#7EA9F6"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 11.5,
-        "y": 6.5,
-        "rotation": 270,
+        "y": 7,
+        "rotation": 90,
         "flipped": true,
         "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
         "x": 9.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 11,
         "y": 8,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 10.5,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 15.5,
+        "y": 4,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -46572,70 +46572,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 85」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "regionHint": "先看「抽象构成 85」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 7,
+        "x": 10,
+        "y": 3,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 4,
+        "x": 10,
+        "y": 9,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -46654,70 +46654,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 86」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 86」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6.5,
+        "x": 11.5,
+        "y": 3,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
+        "x": 9.5,
+        "y": 5,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -46736,71 +46736,71 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 87」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 87」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6.5,
+        "x": 12,
+        "y": 4.5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
+        "x": 14,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
         "y": 5.5,
         "rotation": 90,
         "flipped": true,
-        "color": "#EF8FB4"
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
       }
     ],
     "rules": {
@@ -46818,71 +46818,71 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 88」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 88」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11,
-        "y": 4,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 11.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 7,
+        "x": 11,
+        "y": 5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 4,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
       }
     ],
     "rules": {
@@ -46900,71 +46900,71 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 89」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 89」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 7,
+        "x": 12,
+        "y": 5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 3,
+        "x": 14,
+        "y": 5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
       }
     ],
     "rules": {
@@ -46982,71 +46982,71 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 90」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "regionHint": "先看「抽象构成 90」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 10,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 12,
-        "y": 4,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 13,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 11,
+        "x": 13,
         "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 14,
+        "x": 12,
         "y": 7,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 9,
-        "y": 4,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
       }
     ],
     "rules": {
@@ -47064,69 +47064,69 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 91」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 91」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 13,
+        "y": 7,
+        "rotation": 180,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
+        "x": 9,
+        "y": 7,
+        "rotation": 270,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 3.5,
-        "rotation": 270,
+        "x": 11,
+        "y": 8,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 3,
-        "rotation": 0,
-        "flipped": false,
+        "x": 9.5,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 180,
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 270,
+        "x": 10,
+        "y": 3,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -47146,71 +47146,71 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 92」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 2.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 7,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 5.5,
+        "x": 11.5,
+        "y": 6.5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
+        "x": 13.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
         "x": 10.5,
         "y": 8.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8FB4"
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
       }
     ],
     "rules": {
@@ -47228,70 +47228,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 93」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 15,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 2.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
+        "x": 10,
         "y": 5.5,
         "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
+        "x": 12,
         "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 7,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 5.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 11,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 9,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -47310,14 +47310,14 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 94」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 94」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
+        "x": 9,
+        "y": 6,
         "rotation": 270,
         "flipped": true,
         "color": "#5B8DEF"
@@ -47325,8 +47325,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
+        "x": 11,
+        "y": 4,
         "rotation": 0,
         "flipped": true,
         "color": "#B18CE8"
@@ -47334,8 +47334,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
+        "x": 12,
+        "y": 7,
         "rotation": 270,
         "flipped": true,
         "color": "#5DBB80"
@@ -47343,8 +47343,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7.5,
+        "x": 10,
+        "y": 8,
         "rotation": 270,
         "flipped": true,
         "color": "#EF8A4E"
@@ -47352,27 +47352,27 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13.5,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 0,
+        "x": 14,
+        "y": 4,
+        "rotation": 90,
         "flipped": true,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 11.5,
-        "y": 6.5,
-        "rotation": 90,
+        "x": 14,
+        "y": 6,
+        "rotation": 270,
         "flipped": true,
         "color": "#EF8FB4"
       }
@@ -47392,70 +47392,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
     "regionHint": "先看「抽象构成 95」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3,
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 7.5,
         "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
+        "flipped": false,
+        "color": "#7EA9F6"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 12.5,
         "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
-        "id": "Q1",
-        "type": "square",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
       },
       {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 15.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6,
+        "x": 11.5,
+        "y": 8,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8,
-        "rotation": 90,
-        "flipped": true,
+        "x": 9.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -47474,70 +47474,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 96」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
+        "x": 13,
         "y": 5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
+        "x": 13,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
+        "x": 12,
         "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
+        "x": 14.5,
         "y": 7.5,
-        "rotation": 180,
+        "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 0,
-        "flipped": true,
+        "x": 15,
+        "y": 4,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10.5,
+        "x": 10,
         "y": 9,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -47556,70 +47556,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 97」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
+        "x": 11,
+        "y": 4.5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8.5,
+        "x": 13.5,
+        "y": 4,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": true,
+        "x": 13,
+        "y": 7.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 4,
-        "rotation": 180,
-        "flipped": true,
+        "x": 9,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -47638,70 +47638,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 98」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 2.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 7,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 5.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 14,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 8.5,
+        "x": 15,
+        "y": 8,
         "rotation": 90,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -47720,68 +47720,68 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 99」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 99」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 3.5,
-        "rotation": 270,
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 3,
+        "x": 12.5,
+        "y": 7.5,
         "rotation": 0,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 180,
+        "x": 14,
+        "y": 7,
+        "rotation": 270,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 9.5,
-        "y": 8.5,
+        "x": 9,
+        "y": 4,
         "rotation": 270,
         "flipped": false,
         "color": "#EF8FB4"
@@ -47802,70 +47802,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 100」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "regionHint": "先看「抽象构成 100」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8.5,
-        "rotation": 180,
+        "x": 9.5,
+        "y": 5.5,
+        "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": true,
+        "x": 12,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
+        "x": 14,
         "y": 4,
-        "rotation": 90,
-        "flipped": true,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -47884,70 +47884,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 101」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 101」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
         "y": 5,
         "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 15,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 3.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 10,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -47966,70 +47966,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 102」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
+        "x": 10,
+        "y": 6,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 5,
-        "rotation": 90,
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 3.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 9.5,
-        "y": 8.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -48048,67 +48048,67 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 103」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 12,
-        "y": 7.5,
-        "rotation": 180,
+        "x": 9.5,
+        "y": 5.5,
+        "rotation": 270,
         "flipped": true,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 10,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 11.5,
+        "y": 3.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 13,
-        "y": 4.5,
-        "rotation": 180,
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 270,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 180,
+        "x": 10.5,
+        "y": 7.5,
+        "rotation": 270,
         "flipped": true,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14.5,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 14,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
+        "x": 12.5,
         "y": 3.5,
-        "rotation": 270,
+        "rotation": 180,
         "flipped": true,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10,
+        "x": 13.5,
         "y": 8.5,
         "rotation": 90,
         "flipped": true,
@@ -48130,69 +48130,69 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 104」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 104」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 12.5,
+        "y": 6,
+        "rotation": 90,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 12,
-        "y": 7.5,
-        "rotation": 180,
+        "x": 10.5,
+        "y": 4,
+        "rotation": 0,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 13,
-        "y": 4.5,
-        "rotation": 270,
+        "x": 9.5,
+        "y": 7,
+        "rotation": 90,
         "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 11,
-        "y": 3.5,
-        "rotation": 270,
+        "x": 11.5,
+        "y": 8,
+        "rotation": 90,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": false,
+        "x": 12,
+        "y": 3.5,
+        "rotation": 180,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 14,
-        "y": 4.5,
-        "rotation": 180,
+        "x": 13.5,
+        "y": 8,
+        "rotation": 90,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10,
-        "y": 8.5,
-        "rotation": 90,
+        "x": 14.5,
+        "y": 7,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -48212,70 +48212,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
     "regionHint": "先看「抽象构成 105」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11,
-        "y": 4,
-        "rotation": 0,
-        "flipped": false,
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": true,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9,
-        "y": 6,
+        "x": 9.5,
+        "y": 5.5,
         "rotation": 270,
-        "flipped": false,
+        "flipped": true,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 180,
+        "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13,
-        "y": 5,
-        "rotation": 0,
-        "flipped": false,
+        "x": 13.5,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": true,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 13.5,
-        "y": 6.5,
+        "x": 9,
+        "y": 8,
         "rotation": 90,
-        "flipped": false,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12,
-        "y": 8,
+        "x": 8.5,
+        "y": 3.5,
         "rotation": 270,
-        "flipped": false,
+        "flipped": true,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 4,
+        "x": 14.5,
+        "y": 7.5,
         "rotation": 180,
-        "flipped": false,
+        "flipped": true,
         "color": "#EF8FB4"
       }
     ],
@@ -48294,70 +48294,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 106」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
         "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
         "x": 9.5,
-        "y": 5.5,
+        "y": 5,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
         "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 5,
-        "rotation": 90,
+        "x": 12,
+        "y": 7.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 12.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -48376,71 +48376,71 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 107」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
         "x": 14,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 3.5,
+        "x": 15,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 15,
+        "y": 8,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 16,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 9.5,
+        "y": 8.5,
         "rotation": 0,
         "flipped": true,
-        "color": "#EF8FB4"
+        "color": "#7EA9F6"
       }
     ],
     "rules": {
@@ -48458,51 +48458,51 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 108」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
+        "x": 8.5,
         "y": 5.5,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 5,
-        "rotation": 90,
+        "x": 11,
+        "y": 8,
+        "rotation": 0,
         "flipped": true,
         "color": "#7EA9F6"
       },
@@ -48510,18 +48510,18 @@ export const LEVELS: TangramLevel[] = [
         "id": "S1",
         "type": "small_triangle",
         "x": 13.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 11.5,
-        "y": 8.5,
+        "x": 14.5,
+        "y": 6.5,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -48540,69 +48540,69 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 109」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
+        "x": 9,
+        "y": 4.5,
+        "rotation": 270,
         "flipped": true,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 11,
+        "y": 2.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
+        "x": 12,
+        "y": 5.5,
+        "rotation": 270,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
+        "x": 10,
         "y": 6.5,
-        "rotation": 180,
+        "rotation": 270,
         "flipped": true,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 5,
-        "rotation": 90,
+        "x": 11.5,
+        "y": 7,
+        "rotation": 180,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 180,
+        "x": 13,
+        "y": 7.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 7.5,
-        "rotation": 90,
+        "x": 14,
+        "y": 8.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#EF8FB4"
       }
@@ -48622,14 +48622,14 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
     "regionHint": "先看「抽象构成 110」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
+        "x": 11,
+        "y": 7,
         "rotation": 180,
         "flipped": true,
         "color": "#5B8DEF"
@@ -48637,8 +48637,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
+        "x": 9,
+        "y": 5,
         "rotation": 270,
         "flipped": true,
         "color": "#B18CE8"
@@ -48646,8 +48646,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
+        "x": 12,
+        "y": 4,
         "rotation": 180,
         "flipped": true,
         "color": "#5DBB80"
@@ -48655,8 +48655,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6.5,
+        "x": 13,
+        "y": 6,
         "rotation": 180,
         "flipped": true,
         "color": "#EF8A4E"
@@ -48664,8 +48664,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 5,
+        "x": 13.5,
+        "y": 4.5,
         "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
@@ -48673,17 +48673,17 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 180,
+        "x": 13,
+        "y": 8,
+        "rotation": 90,
         "flipped": true,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 11.5,
-        "y": 4.5,
+        "x": 15,
+        "y": 6,
         "rotation": 90,
         "flipped": true,
         "color": "#EF8FB4"
@@ -48704,69 +48704,69 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "description": "轮廓被拉得很长：先沿最长的直边拼出主干，再把凸出的尖角一块块补上。",
     "regionHint": "先看「抽象构成 111」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
+        "x": 10,
+        "y": 4,
+        "rotation": 270,
         "flipped": true,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 12,
+        "y": 2,
+        "rotation": 0,
         "flipped": true,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
+        "x": 13,
+        "y": 5,
+        "rotation": 270,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
+        "x": 11,
+        "y": 6,
+        "rotation": 270,
         "flipped": true,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 5,
-        "rotation": 90,
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 180,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 180,
+        "x": 13,
+        "y": 8,
+        "rotation": 90,
         "flipped": true,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 3.5,
-        "rotation": 0,
+        "x": 14,
+        "y": 9,
+        "rotation": 90,
         "flipped": true,
         "color": "#EF8FB4"
       }
@@ -48786,70 +48786,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 112」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 112」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
+        "x": 9,
+        "y": 6,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 5,
+        "x": 13.5,
+        "y": 6.5,
         "rotation": 90,
-        "flipped": true,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
+        "x": 13,
+        "y": 9,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 14,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -48868,70 +48868,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 113」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 113」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": false,
+        "x": 9.5,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": true,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": false,
+        "x": 11.5,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": true,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 12.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 0,
-        "flipped": false,
+        "x": 10.5,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": true,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
+        "x": 12,
+        "y": 7,
+        "rotation": 180,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": false,
+        "x": 14.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
         "x": 10.5,
-        "y": 8,
+        "y": 8.5,
         "rotation": 270,
-        "flipped": false,
+        "flipped": true,
         "color": "#EF8FB4"
       }
     ],
@@ -48950,1156 +48950,8 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 114」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 11,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 14.5,
-        "y": 8,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 13.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-115",
-    "index": 598,
-    "title": "抽象构成 115",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 115」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 8.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 11.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 13,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 14.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-116",
-    "index": 599,
-    "title": "抽象构成 116",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 116」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 11,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 14.5,
-        "y": 8,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 12.5,
-        "y": 4,
-        "rotation": 180,
-        "flipped": false,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-117",
-    "index": 600,
-    "title": "抽象构成 117",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 3,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 117」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 10,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 12,
-        "y": 4,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 13,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 11,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 9,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 14,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-118",
-    "index": 601,
-    "title": "抽象构成 118",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 3,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 118」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 12.5,
-        "y": 5.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-119",
-    "index": 602,
-    "title": "抽象构成 119",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 3,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 119」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11,
-        "y": 4,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9,
-        "y": 6,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13,
-        "y": 5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13,
-        "y": 3,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 14,
-        "y": 8,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-120",
-    "index": 603,
-    "title": "抽象构成 120",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 3,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 120」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 7,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13.5,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 13.5,
-        "y": 8,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-121",
-    "index": 604,
-    "title": "抽象构成 121",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 121」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 10,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 12,
-        "y": 4,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 13,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 11,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 9,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 15,
-        "y": 4,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-122",
-    "index": 605,
-    "title": "抽象构成 122",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 122」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 14,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-123",
-    "index": 606,
-    "title": "抽象构成 123",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 123」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-124",
-    "index": 607,
-    "title": "抽象构成 124",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 124」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 14,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-125",
-    "index": 608,
-    "title": "抽象构成 125",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 125」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 13.5,
-        "y": 9,
-        "rotation": 180,
-        "flipped": false,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-126",
-    "index": 609,
-    "title": "抽象构成 126",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 126」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 14,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-127",
-    "index": 610,
-    "title": "抽象构成 127",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 127」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 10.5,
-        "y": 8,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-128",
-    "index": 611,
-    "title": "抽象构成 128",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 128」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 114」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
@@ -50151,7 +49003,7 @@ export const LEVELS: TangramLevel[] = [
         "type": "small_triangle",
         "x": 13,
         "y": 7.5,
-        "rotation": 180,
+        "rotation": 270,
         "flipped": true,
         "color": "#F4CF4B"
       },
@@ -50162,6 +49014,1154 @@ export const LEVELS: TangramLevel[] = [
         "y": 8.5,
         "rotation": 270,
         "flipped": true,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-115",
+    "index": 598,
+    "title": "抽象构成 115",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 3,
+    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "regionHint": "先看「抽象构成 115」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 8.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-116",
+    "index": 599,
+    "title": "抽象构成 116",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 3,
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 116」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 8.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-117",
+    "index": 600,
+    "title": "抽象构成 117",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 3,
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 117」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 8.5,
+        "y": 6,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 9.5,
+        "y": 8,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 15.5,
+        "y": 4,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-118",
+    "index": 601,
+    "title": "抽象构成 118",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 3,
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 118」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 8.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 15.5,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-119",
+    "index": 602,
+    "title": "抽象构成 119",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 3,
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 119」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9,
+        "y": 8.5,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-120",
+    "index": 603,
+    "title": "抽象构成 120",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 3,
+    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "regionHint": "先看「抽象构成 120」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 14,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 9,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-121",
+    "index": 604,
+    "title": "抽象构成 121",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 121」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 9,
+        "y": 6,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 7,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10,
+        "y": 8,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 8,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 4,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-122",
+    "index": 605,
+    "title": "抽象构成 122",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 122」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 9.5,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 3.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-123",
+    "index": 606,
+    "title": "抽象构成 123",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "轮廓被拉得很长：先沿最长的直边拼出主干，再把凸出的尖角一块块补上。",
+    "regionHint": "先看「抽象构成 123」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 1.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 6,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 9.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-124",
+    "index": 607,
+    "title": "抽象构成 124",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "细长的抽象构成，重心偏向一端。从最长的那条边开始，把七块板依次排开。",
+    "regionHint": "先看「抽象构成 124」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 9.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 2.5,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-125",
+    "index": 608,
+    "title": "抽象构成 125",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "regionHint": "先看「抽象构成 125」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 9.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 10,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 2.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-126",
+    "index": 609,
+    "title": "抽象构成 126",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 126」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-127",
+    "index": 610,
+    "title": "抽象构成 127",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 127」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9.5,
+        "y": 5,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 6,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9.5,
+        "y": 8,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-128",
+    "index": 611,
+    "title": "抽象构成 128",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 128」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -50180,70 +50180,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 129」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 129」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
+        "x": 13,
         "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": true,
+        "x": 9,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 8.5,
+        "x": 10,
         "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 4,
-        "rotation": 180,
-        "flipped": true,
+        "x": 15,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -50262,23 +50262,32 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
     "regionHint": "先看「抽象构成 130」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
+        "x": 13,
+        "y": 6.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
+        "x": 9,
+        "y": 6.5,
         "rotation": 270,
         "flipped": false,
         "color": "#B18CE8"
@@ -50286,8 +50295,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
+        "x": 12,
+        "y": 5.5,
         "rotation": 0,
         "flipped": false,
         "color": "#5DBB80"
@@ -50295,36 +50304,27 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 5,
+        "x": 10,
+        "y": 4.5,
         "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 3,
-        "rotation": 0,
+        "x": 10,
+        "y": 8.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 8,
-        "rotation": 0,
+        "x": 13,
+        "y": 3.5,
+        "rotation": 270,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -50344,70 +50344,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 131」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 131」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
+        "x": 12,
+        "y": 6,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
+        "x": 8,
+        "y": 6,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 9,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 9,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 15,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -50426,59 +50426,59 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 132」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 90,
+        "x": 13,
+        "y": 7,
+        "rotation": 180,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
+        "x": 9,
+        "y": 7,
+        "rotation": 270,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 90,
+        "x": 12,
+        "y": 6,
+        "rotation": 0,
         "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 90,
+        "x": 10,
+        "y": 5,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 11,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 8,
+        "x": 10,
+        "y": 9,
         "rotation": 90,
         "flipped": false,
         "color": "#F4CF4B"
@@ -50486,8 +50486,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 4,
+        "x": 10,
+        "y": 3,
         "rotation": 90,
         "flipped": false,
         "color": "#EF8FB4"
@@ -50508,70 +50508,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 133」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 133」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11,
-        "y": 7.5,
+        "x": 14,
+        "y": 6,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
+        "x": 10,
+        "y": 6,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 9,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -50590,23 +50590,32 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 134」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 134」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
+        "x": 13,
+        "y": 5,
+        "rotation": 180,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
+        "x": 9,
+        "y": 5,
         "rotation": 270,
         "flipped": false,
         "color": "#B18CE8"
@@ -50614,8 +50623,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
+        "x": 12,
+        "y": 4,
         "rotation": 0,
         "flipped": false,
         "color": "#5DBB80"
@@ -50623,36 +50632,27 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 4.5,
+        "x": 10,
+        "y": 3,
         "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 6,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 2.5,
-        "rotation": 0,
+        "x": 10,
+        "y": 7,
+        "rotation": 90,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 270,
+        "x": 12.5,
+        "y": 9,
+        "rotation": 90,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -50672,59 +50672,59 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 135」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "regionHint": "先看「抽象构成 135」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
+        "x": 13.5,
+        "y": 6.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 11.5,
+        "y": 8.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#EF8A4E"
-      },
-      {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6,
-        "rotation": 90,
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 2.5,
+        "x": 9.5,
+        "y": 3.5,
         "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
@@ -50732,9 +50732,9 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 9.5,
-        "y": 8.5,
-        "rotation": 270,
+        "x": 14.5,
+        "y": 4.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -50754,14 +50754,32 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 136」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 13.5,
-        "y": 6.5,
+        "x": 14.5,
+        "y": 7,
         "rotation": 90,
         "flipped": false,
         "color": "#5B8DEF"
@@ -50769,54 +50787,36 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4.5,
-        "rotation": 0,
+        "x": 12.5,
+        "y": 9,
+        "rotation": 180,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#EF8A4E"
-      },
-      {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11,
-        "y": 9,
-        "rotation": 180,
+        "x": 13,
+        "y": 4.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 8.5,
-        "rotation": 90,
+        "x": 10.5,
+        "y": 4,
+        "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 9.5,
-        "y": 3.5,
-        "rotation": 270,
+        "x": 13.5,
+        "y": 3,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -50836,70 +50836,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 137」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 137」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
         "x": 12.5,
-        "y": 3.5,
+        "y": 8,
         "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 4,
-        "rotation": 90,
-        "flipped": true,
+        "x": 13,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 9.5,
+        "y": 8,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -50918,70 +50918,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 138」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 138」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
         "x": 12.5,
-        "y": 4,
+        "y": 7.5,
         "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 13,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10.5,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 9,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10.5,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -51000,14 +51000,32 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 139」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 139」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 13,
-        "y": 6,
+        "x": 13.5,
+        "y": 6.5,
         "rotation": 90,
         "flipped": false,
         "color": "#5B8DEF"
@@ -51015,44 +51033,26 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11,
-        "y": 4,
-        "rotation": 0,
+        "x": 11.5,
+        "y": 8.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 10,
-        "y": 7,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 12,
-        "y": 8,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#EF8A4E"
-      },
-      {
         "id": "P1",
         "type": "parallelogram",
-        "x": 10.5,
-        "y": 8.5,
-        "rotation": 180,
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 14,
-        "y": 8,
+        "x": 14.5,
+        "y": 4.5,
         "rotation": 90,
         "flipped": false,
         "color": "#F4CF4B"
@@ -51060,9 +51060,9 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 4,
-        "rotation": 180,
+        "x": 14.5,
+        "y": 6.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -51082,70 +51082,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 140」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "regionHint": "先看「抽象构成 140」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 12,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14.5,
+        "y": 4,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 15,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 13.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -51164,51 +51164,51 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 141」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 141」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 9.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 9.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 10.5,
+        "y": 8.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#EF8A4E"
-      },
-      {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6,
-        "rotation": 90,
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
         "flipped": false,
         "color": "#7EA9F6"
       },
@@ -51216,17 +51216,17 @@ export const LEVELS: TangramLevel[] = [
         "id": "S1",
         "type": "small_triangle",
         "x": 13.5,
-        "y": 2.5,
-        "rotation": 0,
+        "y": 4.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 90,
+        "x": 14.5,
+        "y": 5.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -51246,70 +51246,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 142」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 142」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11,
-        "y": 7,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9,
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
         "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 12,
-        "y": 4,
-        "rotation": 180,
-        "flipped": true,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
-        "id": "Q1",
-        "type": "square",
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 15,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
         "x": 13,
-        "y": 6,
+        "y": 8.5,
         "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "P1",
         "type": "parallelogram",
         "x": 13.5,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 15,
-        "y": 8,
-        "rotation": 90,
-        "flipped": true,
+        "x": 10,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -51328,59 +51328,59 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 143」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11,
-        "y": 4,
-        "rotation": 0,
+        "x": 15,
+        "y": 7.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9,
-        "y": 6,
-        "rotation": 270,
+        "x": 13,
+        "y": 9.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13,
-        "y": 5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
         "x": 13.5,
-        "y": 6.5,
-        "rotation": 90,
+        "y": 5,
+        "rotation": 0,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 3,
+        "x": 11,
+        "y": 4.5,
         "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
@@ -51388,9 +51388,9 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 8,
-        "rotation": 0,
+        "x": 10,
+        "y": 3.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -51410,70 +51410,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 144」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 144」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 12.5,
-        "y": 3.5,
-        "rotation": 180,
-        "flipped": true,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
-        "id": "Q1",
-        "type": "square",
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 15.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
         "x": 13.5,
-        "y": 5.5,
+        "y": 8.5,
         "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "P1",
         "type": "parallelogram",
         "x": 14,
         "y": 4,
-        "rotation": 90,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 9.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -51492,69 +51492,69 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 145」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "regionHint": "先看「抽象构成 145」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 90,
+        "x": 12,
+        "y": 7,
+        "rotation": 270,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
+        "x": 10,
+        "y": 5,
+        "rotation": 180,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 90,
+        "x": 10,
+        "y": 6,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11,
+        "x": 9.5,
         "y": 8.5,
-        "rotation": 180,
-        "flipped": false,
+        "rotation": 0,
+        "flipped": true,
         "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 14.5,
-        "y": 8,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 4,
-        "rotation": 180,
+        "x": 15,
+        "y": 7,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -51574,69 +51574,69 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 146」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 4.5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 90,
+        "x": 11,
+        "y": 6.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11,
-        "y": 9,
-        "rotation": 180,
+        "x": 11.5,
+        "y": 5,
+        "rotation": 0,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 8.5,
-        "rotation": 90,
+        "x": 10,
+        "y": 3.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
+        "x": 12,
         "y": 3.5,
-        "rotation": 90,
+        "rotation": 180,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -51656,71 +51656,71 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 147」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 147」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 10,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 12,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 13,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 11,
-        "y": 3.5,
-        "rotation": 270,
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 9,
-        "y": 3.5,
-        "rotation": 270,
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 8.5,
-        "rotation": 270,
+        "x": 14.5,
+        "y": 6.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 9,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
       }
     ],
     "rules": {
@@ -51738,70 +51738,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 148」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11,
-        "y": 7.5,
+        "x": 12.5,
+        "y": 5.5,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9,
+        "x": 8.5,
         "y": 5.5,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13,
+        "x": 10.5,
         "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 12,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 15,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 14.5,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -51820,50 +51820,50 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 149」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7,
+        "x": 13,
+        "y": 5,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
+        "x": 9,
         "y": 5,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
+        "x": 11,
         "y": 6,
-        "rotation": 180,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 4.5,
+        "x": 12.5,
+        "y": 7.5,
         "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
@@ -51871,19 +51871,19 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 9.5,
+        "x": 15,
         "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -51902,50 +51902,50 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
     "regionHint": "先看「抽象构成 150」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7,
+        "x": 12.5,
+        "y": 5,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
+        "x": 8.5,
         "y": 5,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
+        "x": 10.5,
         "y": 6,
-        "rotation": 180,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 4.5,
+        "x": 12,
+        "y": 7.5,
         "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
@@ -51954,18 +51954,18 @@ export const LEVELS: TangramLevel[] = [
         "id": "S1",
         "type": "small_triangle",
         "x": 13.5,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 11.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -51984,70 +51984,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 151」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 151」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 7,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 8.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 11.5,
+        "x": 13,
         "y": 4,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 12.5,
-        "y": 6,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 13,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 8,
-        "rotation": 0,
-        "flipped": true,
+        "x": 10,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -52066,50 +52066,50 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 152」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 152」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11,
-        "y": 7,
+        "x": 13.5,
+        "y": 7.5,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9,
-        "y": 5,
+        "x": 9.5,
+        "y": 7.5,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 4,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13,
-        "y": 6,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 13.5,
-        "y": 4.5,
+        "x": 10,
+        "y": 5,
         "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
@@ -52117,19 +52117,19 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 9,
-        "rotation": 180,
-        "flipped": true,
+        "x": 8.5,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -52148,41 +52148,41 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 153」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 153」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
+        "x": 13,
+        "y": 6.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
+        "x": 9,
+        "y": 6.5,
         "rotation": 270,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 5,
+        "x": 11,
+        "y": 7.5,
         "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
@@ -52190,17 +52190,17 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
+        "x": 9.5,
+        "y": 4,
         "rotation": 90,
-        "flipped": false,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 3,
+        "x": 11,
+        "y": 3.5,
         "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
@@ -52208,9 +52208,9 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 8,
-        "rotation": 90,
+        "x": 10,
+        "y": 8.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -52230,70 +52230,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 154」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 154」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 12,
-        "y": 4.5,
-        "rotation": 180,
+        "y": 7,
+        "rotation": 90,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
-        "id": "Q1",
-        "type": "square",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 15,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
       },
       {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
         "x": 14,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -52312,41 +52312,41 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
     "regionHint": "先看「抽象构成 155」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
+        "x": 12,
+        "y": 5.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
+        "x": 12,
+        "y": 9.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 5,
+        "x": 11,
+        "y": 7.5,
         "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
@@ -52354,27 +52354,27 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
+        "x": 9.5,
+        "y": 6,
         "rotation": 90,
-        "flipped": false,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 3,
-        "rotation": 0,
+        "x": 14,
+        "y": 4.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 11.5,
-        "y": 9,
-        "rotation": 180,
+        "x": 15,
+        "y": 3.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -52394,50 +52394,50 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 156」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7,
+        "x": 12.5,
+        "y": 4.5,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
         "x": 12.5,
-        "y": 4,
+        "y": 8.5,
         "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 4.5,
+        "x": 10,
+        "y": 5,
         "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
@@ -52446,18 +52446,18 @@ export const LEVELS: TangramLevel[] = [
         "id": "S1",
         "type": "small_triangle",
         "x": 13.5,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 11.5,
-        "y": 8,
-        "rotation": 0,
-        "flipped": true,
+        "x": 9.5,
+        "y": 8.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -52476,14 +52476,41 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 157」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 13.5,
-        "y": 6.5,
+        "x": 11,
+        "y": 5.5,
         "rotation": 90,
         "flipped": false,
         "color": "#5B8DEF"
@@ -52491,54 +52518,27 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4.5,
-        "rotation": 0,
+        "x": 11,
+        "y": 9.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 11,
-        "y": 9,
-        "rotation": 180,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 8.5,
-        "rotation": 90,
+        "x": 14,
+        "y": 7.5,
+        "rotation": 270,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 3.5,
-        "rotation": 270,
+        "x": 11,
+        "y": 2.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -52558,41 +52558,41 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 158」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 158」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
+        "x": 12,
+        "y": 5,
+        "rotation": 180,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 10,
+        "y": 7,
+        "rotation": 0,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 4.5,
+        "x": 12,
+        "y": 8,
         "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
@@ -52600,17 +52600,17 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6,
-        "rotation": 90,
+        "x": 9.5,
+        "y": 5.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 2.5,
+        "x": 13,
+        "y": 3,
         "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
@@ -52618,9 +52618,9 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 11.5,
-        "y": 8.5,
-        "rotation": 90,
+        "x": 15,
+        "y": 5,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -52640,70 +52640,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 159」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 8.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 11.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
         "x": 12.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 13,
+        "x": 12,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
         "y": 5,
         "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
         "x": 14.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -52722,70 +52722,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 160」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "regionHint": "先看「抽象构成 160」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 3.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 4,
+        "x": 9,
+        "y": 5.5,
         "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 9.5,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
         "x": 14.5,
-        "y": 8.5,
-        "rotation": 90,
-        "flipped": true,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -52804,70 +52804,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 161」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10.5,
-        "y": 7.5,
+        "x": 13.5,
+        "y": 5,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 8.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
         "x": 11.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 13,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 11,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 9.5,
+        "y": 4,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -52886,70 +52886,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 162」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 162」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 8.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 11.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 13,
-        "y": 5,
+        "x": 10.5,
+        "y": 5.5,
         "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 15,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -52968,41 +52968,14 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 163」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 163」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 4.5,
+        "x": 12.5,
+        "y": 5,
         "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
@@ -53010,27 +52983,54 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6,
+        "x": 11,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 15.5,
+        "y": 7,
         "rotation": 90,
         "flipped": false,
-        "color": "#7EA9F6"
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 2.5,
-        "rotation": 0,
+        "x": 14.5,
+        "y": 5,
+        "rotation": 90,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 11.5,
-        "y": 8.5,
-        "rotation": 270,
+        "x": 9.5,
+        "y": 4,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -53050,1536 +53050,60 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 164」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 164」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 8.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
+        "id": "Q1",
+        "type": "square",
         "x": 11.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 13,
         "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 14.5,
-        "y": 4.5,
         "rotation": 0,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-165",
-    "index": 648,
-    "title": "抽象构成 165",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 165」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
         "x": 10,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 14,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-166",
-    "index": 649,
-    "title": "抽象构成 166",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 166」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
         "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 5,
         "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 11.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-167",
-    "index": 650,
-    "title": "抽象构成 167",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 167」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 12.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-168",
-    "index": 651,
-    "title": "抽象构成 168",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 168」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 12.5,
-        "y": 5.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-169",
-    "index": 652,
-    "title": "抽象构成 169",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 169」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
         "x": 11.5,
         "y": 4,
         "rotation": 0,
         "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
         "color": "#5DBB80"
       },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 10.5,
-        "y": 4,
-        "rotation": 180,
-        "flipped": false,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 10.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-170",
-    "index": 653,
-    "title": "抽象构成 170",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 170」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 10.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-171",
-    "index": 654,
-    "title": "抽象构成 171",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 171」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 7,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
         "x": 10.5,
         "y": 7,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 11.5,
-        "y": 8,
         "rotation": 270,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-172",
-    "index": 655,
-    "title": "抽象构成 172",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 172」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 10.5,
-        "y": 4,
-        "rotation": 180,
-        "flipped": false,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 10.5,
-        "y": 8,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-173",
-    "index": 656,
-    "title": "抽象构成 173",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 173」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-174",
-    "index": 657,
-    "title": "抽象构成 174",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 174」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
         "x": 14.5,
-        "y": 7.5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-175",
-    "index": 658,
-    "title": "抽象构成 175",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 175」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 10.5,
-        "y": 4,
-        "rotation": 180,
-        "flipped": false,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 14.5,
-        "y": 8,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-176",
-    "index": 659,
-    "title": "抽象构成 176",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 176」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 7,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 10.5,
-        "y": 9,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-177",
-    "index": 660,
-    "title": "抽象构成 177",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 177」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 11.5,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-178",
-    "index": 661,
-    "title": "抽象构成 178",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 178」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 14,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-179",
-    "index": 662,
-    "title": "抽象构成 179",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 179」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 7,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 11.5,
-        "y": 8,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-180",
-    "index": 663,
-    "title": "抽象构成 180",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 180」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 7,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 9.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-181",
-    "index": 664,
-    "title": "抽象构成 181",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 181」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
-        "id": "S2",
-        "type": "small_triangle",
-        "x": 14,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8FB4"
-      }
-    ],
-    "rules": {
-      "useAllPieces": true,
-      "allowFlip": true,
-      "allowHints": true
-    },
-    "source": "classic",
-    "author": "七巧世界编辑部"
-  },
-  {
-    "id": "cre-182",
-    "index": 665,
-    "title": "抽象构成 182",
-    "chapterId": "creative",
-    "category": "创意",
-    "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 182」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
-    "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 10.5,
         "y": 7,
         "rotation": 90,
         "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 11,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": false,
-        "color": "#7EA9F6"
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
         "x": 13.5,
         "y": 5,
-        "rotation": 270,
+        "rotation": 90,
         "flipped": false,
         "color": "#F4CF4B"
       },
@@ -54602,56 +53126,56 @@ export const LEVELS: TangramLevel[] = [
     "author": "七巧世界编辑部"
   },
   {
-    "id": "cre-183",
-    "index": 666,
-    "title": "抽象构成 183",
+    "id": "cre-165",
+    "index": 648,
+    "title": "抽象构成 165",
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 183」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "regionHint": "先看「抽象构成 165」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
+        "x": 12.5,
         "y": 7,
-        "rotation": 180,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
+        "x": 10.5,
         "y": 5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
+        "x": 9.5,
         "y": 4,
-        "rotation": 180,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 180,
-        "flipped": true,
+        "x": 9.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
         "x": 14,
-        "y": 4.5,
+        "y": 5.5,
         "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
@@ -54660,7 +53184,1155 @@ export const LEVELS: TangramLevel[] = [
         "id": "S1",
         "type": "small_triangle",
         "x": 10.5,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-166",
+    "index": 649,
+    "title": "抽象构成 166",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 166」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 3.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 8.5,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 9.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 9.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-167",
+    "index": 650,
+    "title": "抽象构成 167",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 167」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 3.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 15,
+        "y": 9,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-168",
+    "index": 651,
+    "title": "抽象构成 168",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 168」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 9.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 10.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 15,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-169",
+    "index": 652,
+    "title": "抽象构成 169",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 169」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
         "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 8,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 15,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-170",
+    "index": 653,
+    "title": "抽象构成 170",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "regionHint": "先看「抽象构成 170」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14.5,
+        "y": 8,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 15.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-171",
+    "index": 654,
+    "title": "抽象构成 171",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 171」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 9.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14,
+        "y": 3,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-172",
+    "index": 655,
+    "title": "抽象构成 172",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 172」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 15.5,
+        "y": 4,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 9,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-173",
+    "index": 656,
+    "title": "抽象构成 173",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 173」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 15.5,
+        "y": 3.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 9,
+        "y": 9,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-174",
+    "index": 657,
+    "title": "抽象构成 174",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 174」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-175",
+    "index": 658,
+    "title": "抽象构成 175",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "regionHint": "先看「抽象构成 175」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 2,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9.5,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 9,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-176",
+    "index": 659,
+    "title": "抽象构成 176",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 176」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 9,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10,
+        "y": 3,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 9,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-177",
+    "index": 660,
+    "title": "抽象构成 177",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 177」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 9.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 7.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10,
+        "y": 8,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 15.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-178",
+    "index": 661,
+    "title": "抽象构成 178",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 178」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 8.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 15,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-179",
+    "index": 662,
+    "title": "抽象构成 179",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 179」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 7,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 9,
+        "y": 5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 8,
         "rotation": 0,
         "flipped": true,
         "color": "#F4CF4B"
@@ -54668,10 +54340,338 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8,
+        "x": 15,
+        "y": 9,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-180",
+    "index": 663,
+    "title": "抽象构成 180",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "regionHint": "先看「抽象构成 180」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 9.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 8.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 4,
         "rotation": 270,
         "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 15.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-181",
+    "index": 664,
+    "title": "抽象构成 181",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 181」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 8.5,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 3.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-182",
+    "index": 665,
+    "title": "抽象构成 182",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 182」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 3,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 8.5,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-183",
+    "index": 666,
+    "title": "抽象构成 183",
+    "chapterId": "creative",
+    "category": "创意",
+    "difficulty": 4,
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 183」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 8,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 4.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 16,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -54690,7 +54690,7 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 184」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
@@ -54732,18 +54732,18 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11,
-        "y": 9,
-        "rotation": 180,
-        "flipped": false,
+        "x": 9,
+        "y": 7,
+        "rotation": 90,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 14.5,
+        "y": 8.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#F4CF4B"
       },
@@ -54752,7 +54752,7 @@ export const LEVELS: TangramLevel[] = [
         "type": "small_triangle",
         "x": 13.5,
         "y": 3.5,
-        "rotation": 90,
+        "rotation": 270,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -54772,13 +54772,13 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 185」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "regionHint": "先看「抽象构成 185」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
+        "x": 11,
         "y": 7,
         "rotation": 180,
         "flipped": true,
@@ -54787,7 +54787,7 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
+        "x": 9,
         "y": 5,
         "rotation": 270,
         "flipped": true,
@@ -54796,7 +54796,7 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
+        "x": 12,
         "y": 4,
         "rotation": 180,
         "flipped": true,
@@ -54805,7 +54805,7 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
+        "x": 13,
         "y": 6,
         "rotation": 180,
         "flipped": true,
@@ -54814,27 +54814,27 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 11.5,
+        "y": 2.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 0,
+        "x": 13,
+        "y": 8,
+        "rotation": 90,
         "flipped": true,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8,
-        "rotation": 90,
+        "x": 14,
+        "y": 9,
+        "rotation": 0,
         "flipped": true,
         "color": "#EF8FB4"
       }
@@ -54854,14 +54854,14 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 186」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 186」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7,
+        "x": 10.5,
+        "y": 7.5,
         "rotation": 180,
         "flipped": true,
         "color": "#5B8DEF"
@@ -54869,8 +54869,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
+        "x": 8.5,
+        "y": 5.5,
         "rotation": 270,
         "flipped": true,
         "color": "#B18CE8"
@@ -54878,8 +54878,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4,
+        "x": 11.5,
+        "y": 4.5,
         "rotation": 180,
         "flipped": true,
         "color": "#5DBB80"
@@ -54887,8 +54887,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6,
+        "x": 12.5,
+        "y": 6.5,
         "rotation": 180,
         "flipped": true,
         "color": "#EF8A4E"
@@ -54896,27 +54896,27 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 11,
+        "y": 3,
+        "rotation": 180,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 0,
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 270,
         "flipped": true,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 11.5,
-        "y": 8,
-        "rotation": 0,
+        "x": 14.5,
+        "y": 8.5,
+        "rotation": 270,
         "flipped": true,
         "color": "#EF8FB4"
       }
@@ -54936,13 +54936,13 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 187」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
+        "x": 11,
         "y": 4,
         "rotation": 0,
         "flipped": false,
@@ -54951,7 +54951,7 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
+        "x": 9,
         "y": 6,
         "rotation": 270,
         "flipped": false,
@@ -54960,7 +54960,7 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
+        "x": 12,
         "y": 7,
         "rotation": 0,
         "flipped": false,
@@ -54969,7 +54969,7 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
+        "x": 13,
         "y": 5,
         "rotation": 0,
         "flipped": false,
@@ -54978,26 +54978,26 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
+        "x": 11.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 4,
-        "rotation": 180,
+        "x": 15,
+        "y": 5,
+        "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 8,
+        "x": 9,
+        "y": 3,
         "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
@@ -55018,69 +55018,69 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 188」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 188」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11,
-        "y": 4,
-        "rotation": 0,
+        "x": 8.5,
+        "y": 5.5,
+        "rotation": 270,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9,
-        "y": 6,
-        "rotation": 270,
+        "x": 10.5,
+        "y": 7.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12,
-        "y": 7,
-        "rotation": 0,
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 270,
         "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13,
-        "y": 5,
-        "rotation": 0,
+        "x": 9.5,
+        "y": 3.5,
+        "rotation": 270,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
+        "x": 13,
+        "y": 5,
+        "rotation": 270,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10,
-        "y": 4,
-        "rotation": 180,
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 270,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 8,
-        "rotation": 270,
+        "x": 14.5,
+        "y": 8.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -55100,15 +55100,15 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 189」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 189」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 90,
+        "x": 9.5,
+        "y": 5.5,
+        "rotation": 270,
         "flipped": false,
         "color": "#5B8DEF"
       },
@@ -55116,53 +55116,53 @@ export const LEVELS: TangramLevel[] = [
         "id": "L2",
         "type": "large_triangle",
         "x": 11.5,
-        "y": 4,
-        "rotation": 0,
+        "y": 7.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 90,
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 270,
         "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 90,
+        "x": 10.5,
+        "y": 3.5,
+        "rotation": 270,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": false,
+        "x": 14,
+        "y": 5,
+        "rotation": 270,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
         "x": 13.5,
-        "y": 5,
-        "rotation": 270,
+        "y": 8.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 4,
-        "rotation": 180,
+        "x": 11.5,
+        "y": 8.5,
+        "rotation": 270,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -55182,68 +55182,68 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 190」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "regionHint": "先看「抽象构成 190」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 13,
-        "y": 6,
-        "rotation": 90,
+        "x": 9.5,
+        "y": 4.5,
+        "rotation": 270,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11,
-        "y": 4,
-        "rotation": 0,
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 10,
-        "y": 7,
-        "rotation": 90,
+        "x": 12.5,
+        "y": 3.5,
+        "rotation": 270,
         "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 12,
-        "y": 8,
-        "rotation": 90,
+        "x": 10.5,
+        "y": 2.5,
+        "rotation": 270,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 10.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": false,
+        "x": 14,
+        "y": 4,
+        "rotation": 270,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 5,
-        "rotation": 270,
+        "x": 13.5,
+        "y": 7.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 4,
+        "x": 13.5,
+        "y": 9.5,
         "rotation": 270,
         "flipped": false,
         "color": "#EF8FB4"
@@ -55264,59 +55264,59 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 191」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 191」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 90,
+        "x": 10,
+        "y": 5,
+        "rotation": 270,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
+        "x": 12,
+        "y": 7,
+        "rotation": 180,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 90,
+        "x": 13,
+        "y": 4,
+        "rotation": 270,
         "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 90,
+        "x": 11,
+        "y": 3,
+        "rotation": 270,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": false,
+        "x": 14.5,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 5,
+        "x": 10,
+        "y": 8,
         "rotation": 270,
         "flipped": false,
         "color": "#F4CF4B"
@@ -55324,9 +55324,9 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 4,
-        "rotation": 90,
+        "x": 10,
+        "y": 10,
+        "rotation": 180,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -55346,70 +55346,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 192」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 192」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 12,
-        "y": 4,
-        "rotation": 0,
-        "flipped": true,
+        "x": 9,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 13,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 11,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 180,
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 14,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
         "x": 15,
-        "y": 4,
+        "y": 8,
         "rotation": 90,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -55428,59 +55428,59 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 193」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 193」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11,
-        "y": 4,
-        "rotation": 0,
+        "x": 12,
+        "y": 5.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9,
-        "y": 6,
-        "rotation": 270,
+        "x": 10,
+        "y": 3.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12,
-        "y": 7,
-        "rotation": 0,
+        "x": 9,
+        "y": 6.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13,
-        "y": 5,
-        "rotation": 0,
+        "x": 11,
+        "y": 7.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 90,
+        "x": 12.5,
+        "y": 3,
+        "rotation": 180,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10,
-        "y": 4,
+        "x": 15,
+        "y": 3.5,
         "rotation": 180,
         "flipped": false,
         "color": "#F4CF4B"
@@ -55488,8 +55488,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 8,
+        "x": 12,
+        "y": 8.5,
         "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
@@ -55510,70 +55510,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 194」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 194」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
+        "x": 13,
         "y": 4,
-        "rotation": 0,
-        "flipped": false,
+        "rotation": 90,
+        "flipped": true,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
+        "x": 11,
         "y": 6,
-        "rotation": 270,
-        "flipped": false,
+        "rotation": 180,
+        "flipped": true,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 0,
-        "flipped": false,
+        "x": 10,
+        "y": 3,
+        "rotation": 90,
+        "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 0,
-        "flipped": false,
+        "x": 12,
+        "y": 2,
+        "rotation": 90,
+        "flipped": true,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
+        "x": 13.5,
         "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
+        "rotation": 0,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 4,
-        "rotation": 180,
-        "flipped": false,
+        "x": 14,
+        "y": 8,
+        "rotation": 270,
+        "flipped": true,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 9,
-        "rotation": 180,
-        "flipped": false,
+        "x": 14,
+        "y": 10,
+        "rotation": 270,
+        "flipped": true,
         "color": "#EF8FB4"
       }
     ],
@@ -55592,70 +55592,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 195」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "regionHint": "先看「抽象构成 195」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 4,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11,
-        "y": 7.5,
+        "x": 13,
+        "y": 7,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
         "x": 9,
-        "y": 5.5,
+        "y": 7,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 90,
+        "x": 11.5,
+        "y": 3.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
         "id": "S2",
         "type": "small_triangle",
-        "x": 15,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -55674,24 +55674,24 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 196」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 196」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11,
-        "y": 7.5,
-        "rotation": 180,
+        "x": 9,
+        "y": 5,
+        "rotation": 270,
         "flipped": true,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 11,
+        "y": 3,
+        "rotation": 0,
         "flipped": true,
         "color": "#B18CE8"
       },
@@ -55699,17 +55699,17 @@ export const LEVELS: TangramLevel[] = [
         "id": "M1",
         "type": "medium_triangle",
         "x": 12,
-        "y": 4.5,
-        "rotation": 180,
+        "y": 6,
+        "rotation": 270,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 180,
+        "x": 10,
+        "y": 7,
+        "rotation": 270,
         "flipped": true,
         "color": "#EF8A4E"
       },
@@ -55717,26 +55717,26 @@ export const LEVELS: TangramLevel[] = [
         "id": "P1",
         "type": "parallelogram",
         "x": 13.5,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 0,
+        "x": 14,
+        "y": 3,
+        "rotation": 180,
         "flipped": true,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 3.5,
-        "rotation": 0,
+        "x": 10,
+        "y": 9,
+        "rotation": 270,
         "flipped": true,
         "color": "#EF8FB4"
       }
@@ -55756,70 +55756,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 197」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": true,
+        "x": 10,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
+        "x": 13,
         "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
+        "x": 12.5,
         "y": 8.5,
-        "rotation": 180,
+        "rotation": 0,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 9.5,
-        "y": 5,
+        "x": 10,
+        "y": 9,
         "rotation": 90,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 4,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10,
+        "y": 3,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -55838,69 +55838,69 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 198」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 198」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 12.5,
+        "y": 7,
+        "rotation": 90,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 12,
-        "y": 7.5,
-        "rotation": 180,
+        "x": 10.5,
+        "y": 5,
+        "rotation": 0,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 13,
-        "y": 4.5,
-        "rotation": 270,
+        "x": 9.5,
+        "y": 8,
+        "rotation": 90,
         "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 11,
-        "y": 3.5,
-        "rotation": 270,
+        "x": 11.5,
+        "y": 9,
+        "rotation": 90,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12.5,
-        "y": 3,
-        "rotation": 0,
+        "x": 13,
+        "y": 4.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10,
-        "y": 6.5,
-        "rotation": 90,
+        "x": 14.5,
+        "y": 6,
+        "rotation": 270,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 8.5,
-        "rotation": 270,
+        "x": 13.5,
+        "y": 3,
+        "rotation": 90,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -55920,70 +55920,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 199」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 90,
-        "flipped": false,
+        "x": 12,
+        "y": 7,
+        "rotation": 180,
+        "flipped": true,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
-        "flipped": false,
+        "x": 10,
+        "y": 5,
+        "rotation": 270,
+        "flipped": true,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 10.5,
-        "y": 7,
-        "rotation": 90,
-        "flipped": false,
+        "x": 13,
+        "y": 4,
+        "rotation": 180,
+        "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 90,
-        "flipped": false,
+        "x": 14,
+        "y": 6,
+        "rotation": 180,
+        "flipped": true,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": false,
+        "x": 9.5,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": false,
+        "x": 11,
+        "y": 9,
+        "rotation": 0,
+        "flipped": true,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 4,
+        "x": 11,
+        "y": 3,
         "rotation": 180,
-        "flipped": false,
+        "flipped": true,
         "color": "#EF8FB4"
       }
     ],
@@ -56002,69 +56002,69 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
     "regionHint": "先看「抽象构成 200」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 0,
+        "x": 12.5,
+        "y": 5.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
+        "x": 10.5,
+        "y": 3.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 0,
+        "x": 9.5,
+        "y": 6.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 5,
-        "rotation": 0,
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 90,
+        "x": 13,
+        "y": 3,
+        "rotation": 180,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 4,
-        "rotation": 180,
+        "x": 14.5,
+        "y": 2.5,
+        "rotation": 270,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 90,
+        "x": 11.5,
+        "y": 9.5,
+        "rotation": 270,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -56084,14 +56084,14 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 201」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 13.5,
-        "y": 6.5,
+        "x": 12.5,
+        "y": 7.5,
         "rotation": 90,
         "flipped": false,
         "color": "#5B8DEF"
@@ -56099,8 +56099,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4.5,
+        "x": 10.5,
+        "y": 5.5,
         "rotation": 0,
         "flipped": false,
         "color": "#B18CE8"
@@ -56108,8 +56108,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 10.5,
-        "y": 7.5,
+        "x": 9.5,
+        "y": 8.5,
         "rotation": 90,
         "flipped": false,
         "color": "#5DBB80"
@@ -56117,8 +56117,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "Q1",
         "type": "square",
-        "x": 12.5,
-        "y": 8.5,
+        "x": 11.5,
+        "y": 9.5,
         "rotation": 90,
         "flipped": false,
         "color": "#EF8A4E"
@@ -56126,8 +56126,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11,
-        "y": 9,
+        "x": 13,
+        "y": 5,
         "rotation": 180,
         "flipped": false,
         "color": "#7EA9F6"
@@ -56135,17 +56135,17 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 14.5,
+        "y": 4.5,
+        "rotation": 180,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 3.5,
+        "x": 14.5,
+        "y": 2.5,
         "rotation": 270,
         "flipped": false,
         "color": "#EF8FB4"
@@ -56166,70 +56166,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 202」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 202」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
         "x": 13.5,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10,
-        "y": 7.5,
+        "x": 11,
+        "y": 9.5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 15,
-        "y": 4.5,
+        "x": 12,
+        "y": 2.5,
         "rotation": 90,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -56248,70 +56248,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 203」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 203」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 4,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 2,
+        "rotation": 0,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 13.5,
+        "y": 1.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 12,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 12,
+        "y": 10,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -56330,70 +56330,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 204」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 204」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
         "x": 13.5,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
+        "y": 3.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 12,
+        "y": 10,
+        "rotation": 90,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 12,
+        "y": 2,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -56412,70 +56412,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 205」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "regionHint": "先看「抽象构成 205」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 8.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 11.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 13,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 13.5,
+        "y": 2.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 9.5,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 13,
+        "y": 8,
+        "rotation": 270,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 14,
+        "y": 9,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -56494,70 +56494,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 206」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 206」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 8.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 11.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 12.5,
+        "x": 12,
         "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 13,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 13.5,
+        "y": 2,
+        "rotation": 180,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 9.5,
+        "x": 13,
         "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
+        "rotation": 270,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 9.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -56576,14 +56576,14 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 207」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 4,
+        "x": 12,
+        "y": 3,
         "rotation": 0,
         "flipped": false,
         "color": "#5B8DEF"
@@ -56591,8 +56591,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
+        "x": 10,
+        "y": 5,
         "rotation": 270,
         "flipped": false,
         "color": "#B18CE8"
@@ -56600,8 +56600,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
+        "x": 13,
+        "y": 6,
         "rotation": 0,
         "flipped": false,
         "color": "#5DBB80"
@@ -56609,8 +56609,8 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 5,
+        "x": 14,
+        "y": 4,
         "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
@@ -56618,27 +56618,27 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 4,
-        "rotation": 180,
+        "x": 10,
+        "y": 2,
+        "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 11.5,
+        "x": 11,
         "y": 9,
-        "rotation": 180,
+        "rotation": 90,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -56658,69 +56658,69 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 208」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 208」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
+        "x": 11,
+        "y": 7,
+        "rotation": 180,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 11,
+        "y": 3,
+        "rotation": 0,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
+        "x": 12,
+        "y": 6,
         "rotation": 0,
-        "flipped": false,
+        "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 4.5,
+        "x": 13,
+        "y": 8,
         "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 6,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 3.5,
-        "rotation": 180,
+        "x": 9,
+        "y": 8,
+        "rotation": 270,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 270,
+        "x": 14,
+        "y": 3,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -56740,70 +56740,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 209」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10.5,
-        "y": 7.5,
+        "x": 11.5,
+        "y": 6,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 8.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11.5,
+        "y": 2,
+        "rotation": 0,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 11.5,
-        "y": 4.5,
-        "rotation": 180,
+        "x": 12.5,
+        "y": 5,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 13,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
         "x": 9.5,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13.5,
+        "y": 9,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -56822,33 +56822,42 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 210」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "regionHint": "先看「抽象构成 210」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
         "x": 11.5,
-        "y": 6.5,
+        "y": 8,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 12.5,
-        "y": 3.5,
-        "rotation": 180,
+        "y": 7,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
@@ -56856,36 +56865,27 @@ export const LEVELS: TangramLevel[] = [
         "id": "Q1",
         "type": "square",
         "x": 13.5,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 4,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 9.5,
+        "y": 9,
+        "rotation": 270,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 8.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13.5,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -56904,70 +56904,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 211」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
+        "x": 12.5,
         "y": 6.5,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12.5,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 3.5,
-        "rotation": 180,
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 4,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
         "x": 10.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": true,
+        "y": 7.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10.5,
+        "x": 9.5,
         "y": 8.5,
-        "rotation": 90,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -56986,69 +56986,69 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 212」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 212」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
+        "x": 12,
+        "y": 7,
+        "rotation": 180,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 12,
+        "y": 3,
+        "rotation": 0,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
+        "x": 13,
+        "y": 6,
         "rotation": 0,
-        "flipped": false,
+        "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 4.5,
+        "x": 14,
+        "y": 8,
         "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 6,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 3.5,
-        "rotation": 180,
+        "x": 10,
+        "y": 8,
+        "rotation": 270,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 90,
+        "x": 9,
+        "y": 7,
+        "rotation": 270,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -57068,33 +57068,42 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 213」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
         "x": 10.5,
-        "y": 7.5,
+        "y": 7,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 8.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 11.5,
-        "y": 4.5,
-        "rotation": 180,
+        "y": 6,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
@@ -57102,36 +57111,27 @@ export const LEVELS: TangramLevel[] = [
         "id": "Q1",
         "type": "square",
         "x": 12.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 13,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 9.5,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 8.5,
+        "y": 8,
+        "rotation": 270,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
         "x": 14.5,
-        "y": 4.5,
-        "rotation": 0,
-        "flipped": true,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -57150,70 +57150,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 214」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
       },
       {
         "id": "L2",
         "type": "large_triangle",
         "x": 12,
-        "y": 4,
+        "y": 3.5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 13,
-        "y": 7,
-        "rotation": 270,
+        "y": 6.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 11,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12.5,
+        "x": 14,
         "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
         "id": "S1",
         "type": "small_triangle",
         "x": 10,
-        "y": 5,
-        "rotation": 90,
-        "flipped": true,
+        "y": 8.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
+        "x": 9,
+        "y": 3.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -57232,23 +57232,32 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 215」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "regionHint": "先看「抽象构成 215」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 13,
+        "x": 11.5,
         "y": 6,
-        "rotation": 90,
+        "rotation": 180,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11,
-        "y": 4,
+        "x": 11.5,
+        "y": 2,
         "rotation": 0,
         "flipped": false,
         "color": "#B18CE8"
@@ -57256,35 +57265,26 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 10,
-        "y": 7,
-        "rotation": 90,
-        "flipped": false,
+        "x": 12.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": true,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 12,
-        "y": 8,
-        "rotation": 90,
+        "x": 13.5,
+        "y": 7,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 10.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 5,
+        "x": 9.5,
+        "y": 7,
         "rotation": 270,
         "flipped": false,
         "color": "#F4CF4B"
@@ -57292,9 +57292,9 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 4,
-        "rotation": 180,
+        "x": 11,
+        "y": 8.5,
+        "rotation": 270,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -57314,69 +57314,69 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 216」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 216」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
+        "x": 13,
+        "y": 5,
+        "rotation": 180,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 11,
+        "y": 3,
+        "rotation": 0,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": false,
+        "x": 14,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
         "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6,
-        "rotation": 90,
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 3.5,
-        "rotation": 180,
+        "x": 15,
+        "y": 8,
+        "rotation": 90,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 11.5,
-        "y": 8.5,
-        "rotation": 270,
+        "x": 10,
+        "y": 7,
+        "rotation": 90,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -57396,68 +57396,68 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 217」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 217」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
+        "x": 13.5,
+        "y": 5,
+        "rotation": 180,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 11.5,
+        "y": 3,
+        "rotation": 0,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": false,
+        "x": 14.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
         "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6,
-        "rotation": 90,
+        "x": 11,
+        "y": 5.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 3.5,
-        "rotation": 180,
+        "x": 15.5,
+        "y": 8,
+        "rotation": 90,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 9.5,
-        "y": 8.5,
+        "x": 8.5,
+        "y": 5,
         "rotation": 270,
         "flipped": false,
         "color": "#EF8FB4"
@@ -57478,42 +57478,15 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 218」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 218」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 4.5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 90,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 90,
+        "x": 11,
+        "y": 4.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
@@ -57521,26 +57494,53 @@ export const LEVELS: TangramLevel[] = [
         "id": "P1",
         "type": "parallelogram",
         "x": 11,
-        "y": 9,
-        "rotation": 180,
+        "y": 6.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 15.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 5.5,
-        "rotation": 270,
+        "x": 11.5,
+        "y": 8,
+        "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 9.5,
+        "x": 10,
         "y": 3.5,
-        "rotation": 270,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -57560,40 +57560,13 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 219」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 219」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
+        "x": 10.5,
         "y": 4.5,
         "rotation": 0,
         "flipped": false,
@@ -57602,18 +57575,45 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 6,
+        "x": 10.5,
+        "y": 6.5,
         "rotation": 90,
         "flipped": false,
         "color": "#7EA9F6"
       },
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 15,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 10.5,
-        "y": 3.5,
-        "rotation": 180,
+        "x": 11,
+        "y": 8,
+        "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
       },
@@ -57621,8 +57621,8 @@ export const LEVELS: TangramLevel[] = [
         "id": "S2",
         "type": "small_triangle",
         "x": 11.5,
-        "y": 8.5,
-        "rotation": 90,
+        "y": 3.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -57642,70 +57642,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
     "regionHint": "先看「抽象构成 220」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 15,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 12,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 11,
+        "y": 4.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 11,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14,
+        "y": 8.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -57724,59 +57724,59 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 221」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 221」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10,
+        "x": 14.5,
         "y": 5.5,
-        "rotation": 270,
+        "rotation": 90,
         "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 12,
-        "y": 7.5,
+        "x": 10.5,
+        "y": 5.5,
         "rotation": 180,
         "flipped": false,
         "color": "#B18CE8"
       },
       {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 13,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": false,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 11,
-        "y": 3.5,
-        "rotation": 270,
+        "x": 9.5,
+        "y": 7.5,
+        "rotation": 0,
         "flipped": false,
         "color": "#EF8A4E"
       },
       {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": false,
-        "color": "#7EA9F6"
-      },
-      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 5.5,
+        "x": 13.5,
+        "y": 7.5,
         "rotation": 0,
         "flipped": false,
         "color": "#F4CF4B"
@@ -57784,9 +57784,9 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10,
-        "y": 8.5,
-        "rotation": 270,
+        "x": 15.5,
+        "y": 7.5,
+        "rotation": 90,
         "flipped": false,
         "color": "#EF8FB4"
       }
@@ -57806,70 +57806,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 222」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7,
-        "rotation": 180,
-        "flipped": true,
+        "x": 16,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4,
+        "x": 12,
+        "y": 5.5,
         "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 14,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 90,
-        "flipped": true,
+        "x": 15,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 9.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 9,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -57888,70 +57888,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 223」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 223」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 15,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 12,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
+        "x": 11,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 13,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 11,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 10,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 3.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -57970,70 +57970,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 224」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 8,
         "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
+        "flipped": false,
+        "color": "#7EA9F6"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 12.5,
         "y": 6.5,
-        "rotation": 270,
+        "rotation": 90,
         "flipped": true,
         "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 15.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
         "x": 10.5,
         "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 8.5,
+        "y": 7.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -58052,70 +58052,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 225」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "regionHint": "先看「抽象构成 225」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
         "x": 11.5,
-        "y": 4,
+        "y": 5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
         "x": 10.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 6,
+        "x": 14.5,
+        "y": 5,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 4,
+        "x": 9.5,
+        "y": 6,
         "rotation": 90,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -58134,70 +58134,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 226」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 10,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 12,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 13,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 11,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
       {
         "id": "P1",
         "type": "parallelogram",
         "x": 12.5,
         "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
+        "x": 14,
         "y": 5,
-        "rotation": 180,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 11,
+        "x": 10,
         "y": 9,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -58216,70 +58216,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 227」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 8,
         "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
+        "flipped": false,
+        "color": "#7EA9F6"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
         "x": 12.5,
         "y": 6.5,
-        "rotation": 270,
+        "rotation": 90,
         "flipped": true,
         "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
         "x": 10.5,
         "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
+        "x": 14.5,
         "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 9.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -58298,70 +58298,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 228」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
-        "id": "Q1",
-        "type": "square",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#EF8A4E"
-      },
       {
         "id": "P1",
         "type": "parallelogram",
         "x": 11.5,
         "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 9,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12,
+        "x": 13,
         "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 15,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -58380,70 +58380,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 229」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
         "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 9.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
-      },
-      {
-        "id": "P1",
-        "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -58462,70 +58462,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
     "regionHint": "先看「抽象构成 230」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13.5,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 12,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 13,
-        "y": 6.5,
+        "x": 9.5,
+        "y": 5,
         "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 11,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 180,
+        "x": 13,
+        "y": 7.5,
+        "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 6.5,
+        "x": 9.5,
+        "y": 8,
         "rotation": 90,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -58544,70 +58544,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 231」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 231」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
         "x": 13.5,
-        "y": 5,
+        "y": 5.5,
         "rotation": 90,
-        "flipped": true,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 11,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 14,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
         "x": 14,
-        "y": 7.5,
+        "y": 3,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -58626,70 +58626,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 232」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 232」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 3,
+        "x": 10.5,
+        "y": 5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "x": 9.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
+        "x": 9.5,
         "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 5,
+        "x": 13.5,
+        "y": 9,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14.5,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -58708,70 +58708,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 233」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 233」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 5.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 9,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -58790,70 +58790,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 234」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 234」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
+        "x": 11,
+        "y": 5.5,
+        "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
         "x": 12.5,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 4.5,
+        "x": 9.5,
+        "y": 4,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -58872,70 +58872,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 235」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "regionHint": "先看「抽象构成 235」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11.5,
-        "y": 8,
-        "rotation": 180,
+        "x": 10,
+        "y": 6,
+        "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 9.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 12.5,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -58954,70 +58954,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 236」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 15,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 15,
+        "y": 3.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 12,
-        "y": 4,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 13,
-        "y": 7,
+        "x": 10,
+        "y": 6.5,
         "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
         "x": 11,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12.5,
-        "y": 8.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 15.5,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
         "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 13,
-        "y": 6,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13,
-        "y": 4,
+        "x": 9,
+        "y": 8.5,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -59036,70 +59036,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 237」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 237」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 4,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
+        "x": 13,
+        "y": 7,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
+        "x": 9,
+        "y": 7,
         "rotation": 270,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 5,
+        "x": 14.5,
+        "y": 8.5,
         "rotation": 90,
-        "flipped": true,
+        "flipped": false,
         "color": "#7EA9F6"
-      },
-      {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 11.5,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
-        "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 12,
+        "y": 3,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -59118,70 +59118,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 238」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 238」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14.5,
+        "y": 4,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13.5,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
-        "y": 6.5,
+        "x": 9.5,
+        "y": 7,
         "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11.5,
-        "y": 8,
-        "rotation": 180,
+        "x": 12,
+        "y": 3.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 12,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 7.5,
-        "rotation": 0,
-        "flipped": true,
+        "x": 8.5,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -59200,70 +59200,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 239」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 4,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
         "id": "L1",
         "type": "large_triangle",
-        "x": 9,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "x": 12,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 11,
-        "y": 4,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12,
+        "x": 8,
         "y": 7,
         "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 10,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 9,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 11.5,
-        "y": 8.5,
-        "rotation": 180,
+        "x": 10.5,
+        "y": 3.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
-        "id": "S1",
-        "type": "small_triangle",
-        "x": 12,
-        "y": 6,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#F4CF4B"
-      },
-      {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 4,
+        "x": 15,
+        "y": 7,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -59282,70 +59282,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 240」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
+    "regionHint": "先看「抽象构成 240」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 5,
+        "x": 10,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 7,
         "rotation": 90,
         "flipped": true,
-        "color": "#7EA9F6"
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 11.5,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 10.5,
+        "y": 9,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
         "x": 14.5,
-        "y": 7.5,
-        "rotation": 90,
-        "flipped": true,
+        "y": 3,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -59364,70 +59364,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
     "regionHint": "先看「抽象构成 241」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 9.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 9.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
         "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 15,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -59446,70 +59446,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
     "regionHint": "先看「抽象构成 242」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3.5,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
         "x": 10.5,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 8,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
         "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 15,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14.5,
-        "y": 7.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 13,
+        "y": 9.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -59528,70 +59528,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 243」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 243」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 10,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 12,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 13,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
-        "x": 11,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12.5,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
         "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 15,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 12,
-        "y": 8,
-        "rotation": 0,
-        "flipped": true,
+        "x": 14,
+        "y": 3.5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -59610,70 +59610,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 244」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 244」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
-      {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 3,
-        "rotation": 0,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
       {
         "id": "Q1",
         "type": "square",
         "x": 10.5,
-        "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
         "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 15,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 12.5,
-        "y": 5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8,
-        "rotation": 0,
-        "flipped": true,
+        "x": 10.5,
+        "y": 3,
+        "rotation": 270,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -59692,70 +59692,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
+    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
     "regionHint": "先看「抽象构成 245」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
-        "id": "L1",
-        "type": "large_triangle",
-        "x": 11.5,
-        "y": 7,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5B8DEF"
-      },
-      {
-        "id": "L2",
-        "type": "large_triangle",
-        "x": 9.5,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
-        "color": "#B18CE8"
-      },
-      {
-        "id": "M1",
-        "type": "medium_triangle",
-        "x": 12.5,
-        "y": 4,
-        "rotation": 180,
-        "flipped": true,
-        "color": "#5DBB80"
-      },
-      {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 180,
-        "flipped": true,
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 4.5,
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6,
         "rotation": 90,
         "flipped": true,
-        "color": "#7EA9F6"
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 16,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 11.5,
-        "y": 4,
-        "rotation": 90,
-        "flipped": true,
+        "x": 12,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8,
-        "rotation": 270,
-        "flipped": true,
+        "x": 9.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -59774,51 +59774,51 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。",
-    "regionHint": "先看「抽象构成 246」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 246」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10,
-        "y": 5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 12,
-        "y": 3,
+        "x": 11,
+        "y": 5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 13,
-        "y": 6,
-        "rotation": 270,
-        "flipped": true,
+        "x": 10,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 11,
+        "x": 10,
         "y": 7,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12.5,
-        "y": 7.5,
-        "rotation": 180,
+        "x": 14.5,
+        "y": 5.5,
+        "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
       },
@@ -59826,18 +59826,18 @@ export const LEVELS: TangramLevel[] = [
         "id": "S1",
         "type": "small_triangle",
         "x": 13,
-        "y": 5,
+        "y": 4,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13,
+        "x": 10,
         "y": 9,
         "rotation": 180,
-        "flipped": true,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -59856,50 +59856,50 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "抽象构成：不对应任何具体事物的剪影。观察它最突出的尖角，从那里开始尝试，剩下的位置往往迎刃而解。",
-    "regionHint": "先看「抽象构成 247」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 247」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11,
-        "y": 7.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 13,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12,
-        "y": 4.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 10,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 13.5,
-        "y": 5,
+        "x": 14.5,
+        "y": 6.5,
         "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
@@ -59907,19 +59907,19 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 11,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 13,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -59938,50 +59938,50 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。",
-    "regionHint": "先看「抽象构成 248」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。",
+    "regionHint": "先看「抽象构成 248」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 11.5,
+        "x": 12,
         "y": 7,
-        "rotation": 180,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
-        "x": 9.5,
+        "x": 10,
         "y": 5,
-        "rotation": 270,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 12.5,
+        "x": 9,
         "y": 4,
-        "rotation": 180,
-        "flipped": true,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
-        "x": 13.5,
-        "y": 6,
-        "rotation": 180,
-        "flipped": true,
+        "x": 9,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 14,
-        "y": 4.5,
+        "x": 13.5,
+        "y": 5.5,
         "rotation": 90,
         "flipped": true,
         "color": "#7EA9F6"
@@ -59989,19 +59989,19 @@ export const LEVELS: TangramLevel[] = [
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 11.5,
+        "x": 12,
         "y": 4,
-        "rotation": 90,
-        "flipped": true,
+        "rotation": 180,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 13.5,
-        "y": 8,
-        "rotation": 90,
-        "flipped": true,
+        "x": 15,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],
@@ -60020,70 +60020,70 @@ export const LEVELS: TangramLevel[] = [
     "chapterId": "creative",
     "category": "创意",
     "difficulty": 4,
-    "description": "七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。",
-    "regionHint": "先看「抽象构成 249」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "description": "这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。",
+    "regionHint": "先看「抽象构成 249」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
     "solution": [
       {
         "id": "L1",
         "type": "large_triangle",
-        "x": 10,
-        "y": 5.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 14,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5B8DEF"
       },
       {
         "id": "L2",
         "type": "large_triangle",
         "x": 12,
-        "y": 3.5,
+        "y": 5,
         "rotation": 0,
-        "flipped": true,
+        "flipped": false,
         "color": "#B18CE8"
       },
       {
         "id": "M1",
         "type": "medium_triangle",
-        "x": 13,
-        "y": 6.5,
-        "rotation": 270,
-        "flipped": true,
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#5DBB80"
       },
       {
         "id": "Q1",
         "type": "square",
         "x": 11,
-        "y": 7.5,
-        "rotation": 270,
-        "flipped": true,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
         "color": "#EF8A4E"
       },
       {
         "id": "P1",
         "type": "parallelogram",
-        "x": 12.5,
-        "y": 8,
-        "rotation": 180,
+        "x": 11.5,
+        "y": 8.5,
+        "rotation": 0,
         "flipped": true,
         "color": "#7EA9F6"
       },
       {
         "id": "S1",
         "type": "small_triangle",
-        "x": 13,
-        "y": 5.5,
-        "rotation": 180,
-        "flipped": true,
+        "x": 14,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
         "color": "#F4CF4B"
       },
       {
         "id": "S2",
         "type": "small_triangle",
-        "x": 14,
-        "y": 4.5,
-        "rotation": 90,
-        "flipped": true,
+        "x": 9,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
         "color": "#EF8FB4"
       }
     ],

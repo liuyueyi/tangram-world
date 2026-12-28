@@ -336,6 +336,22 @@ const LEVEL_DESC_EN: Record<string, string> = {
     'Abstract composition: a silhouette that represents nothing in particular. Spot its most prominent point, start there, and the rest usually falls into place.',
   '这是七块板自由拼合出的抽象轮廓，没有具体所指——像什么，由你说了算。先找最长的直边，再决定第一块板落在哪里。':
     'A free-form abstract outline with no fixed meaning — what it resembles is up to you. Find the longest straight edge first, then decide where the first piece goes.',
+  '这个抽象轮廓中间留着一个空洞——空洞的边缘往往就是某块板的直边，先想清楚哪块板围出了它。':
+    "This abstract outline has a hole in the middle — the hole's edge is usually a straight side of one piece; figure out which piece frames it first.",
+  '注意剪影里的镂空：七块板围成一圈，先搭出空洞的边框，再补外围的缺口。':
+    'Watch the cut-out in the silhouette: the seven pieces form a loop, so build the frame around the hole first, then fill the outer notches.',
+  '轮廓被拉得很长：先沿最长的直边拼出主干，再把凸出的尖角一块块补上。':
+    'The outline is stretched long: build the main spine along the longest straight edge first, then add the protruding points piece by piece.',
+  '细长的抽象构成，重心偏向一端。从最长的那条边开始，把七块板依次排开。':
+    'A slender abstract composition with its weight toward one end. Start from the longest edge and lay the seven pieces out in sequence.',
+  '这个轮廓尖角很多、凹凸交错：数一数最外侧有几个尖，每个尖通常对应一块三角形的顶角。':
+    "This outline is full of sharp points and alternating notches: count the outermost tips — each one usually comes from a triangle's corner.",
+  '锯齿状的抽象构成，别急着放板——先找出哪几段斜边属于同一块大三角形。':
+    'A jagged abstract composition — hold off on placing pieces and first work out which slanted edges belong to the same large triangle.',
+  '比较紧凑的抽象轮廓，先把两块大三角形的位置定下来，其余五块就只剩填空。':
+    'A fairly compact abstract outline: place the two large triangles first and the remaining five pieces are just filling in gaps.',
+  '紧凑的抽象构成：外轮廓转折不多，先看整体像哪种基本形，再考虑内部怎么切分。':
+    'A compact abstract composition with few turns in its outline: first see which basic shape it resembles, then decide how to split the interior.',
 }
 
 export function localizeLevelDescription(description: string, locale?: Locale): string {
