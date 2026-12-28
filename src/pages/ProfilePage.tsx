@@ -615,7 +615,7 @@ export function ProfilePage() {
                     <CalendarDays size={17} className="text-brand-purple" /> {t('每日挑战记录')}{' '}
                   </h3>
                   <Link to="/daily" className="link-underline text-[13px]">
-                    {t('今日挑战')} <ArrowRight size={13} />
+                    {t('挑战日历')} <ArrowRight size={13} />
                   </Link>
                 </div>
                 {dailyList.length === 0 ? (
@@ -647,7 +647,15 @@ export function ProfilePage() {
                               </div>
                             </div>
                           </div>
-                          <Stars value={record.stars} size={13} />
+                          <div className="flex shrink-0 items-center gap-2.5">
+                            <Stars value={record.stars} size={13} />
+                            <Link
+                              to={`/daily?play=${record.date}`}
+                              className="inline-flex items-center gap-1 rounded-full border border-line px-2.5 py-1 text-[11.5px] font-bold text-ink-soft transition-colors hover:border-ink hover:text-ink"
+                            >
+                              <RotateCcw size={11} /> {t('重新挑战')}
+                            </Link>
+                          </div>
                         </li>
                       )
                     })}

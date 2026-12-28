@@ -32,3 +32,17 @@ Thumbs.db
 .vercel
 
 docs/
+
+# Android 项目源码纳入 git 托管；仅忽略本地构建产物、缓存、IDE 与机器相关配置
+android/.gradle/
+android/.kotlin/
+android/build/
+android/**/build/
+android/.cxx/
+android/captures/
+android/.idea/
+android/*.iml
+android/local.properties
+android/screenshots/
+android/*.apk
+android/*.aab

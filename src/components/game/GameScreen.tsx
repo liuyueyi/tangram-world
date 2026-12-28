@@ -137,7 +137,7 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backT
           p0: level?.index ?? 1,
           p1: chapter?.title ?? t('七巧闯关'),
         })
-  const backTo = backToOverride || (isChallenge ? '/gallery' : mode === 'daily' ? '/' : `/play/${level?.chapterId ?? 'geometry'}`)
+  const backTo = backToOverride || (isChallenge ? '/gallery' : mode === 'daily' ? '/daily' : `/play/${level?.chapterId ?? 'geometry'}`)
   const nextLevel = mode === 'campaign' && level ? LEVELS.find((l) => l.index === level.index + 1) : undefined
   // 每个关卡（含每日挑战）都能包装成可分享作品，复用挑战分享图弹窗；挑战模式直接用原作品
   const shareWork = useMemo<PosterWork | null>(() => {
@@ -1574,8 +1574,8 @@ export function GameScreen({ mode, level, work, dailyDate, crumbs, backTo: backT
               </Link>
             )}
             {mode === 'daily' && (
-              <Link to="/" className="inline-flex items-center gap-1.5 hover:text-ink">
-                {t('返回首页')}{' '}
+              <Link to="/daily" className="inline-flex items-center gap-1.5 hover:text-ink">
+                {t('返回挑战日历')}{' '}
               </Link>
             )}
             {isChallenge && (

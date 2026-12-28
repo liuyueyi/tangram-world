@@ -393,7 +393,7 @@ export function HomePage() {
             </div>
             <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row lg:flex-col">
               <Link to="/daily" className="btn btn-lg bg-white text-ink hover:bg-white/90">
-                {dailyRecord?.completed ? t('再挑战一次') : t('接受今日挑战')} <ArrowRight size={17} />
+                {dailyRecord?.completed ? t('查看挑战日历') : t('接受今日挑战')} <ArrowRight size={17} />
               </Link>
               <Link to="/play" className="btn btn-lg border-white/20 bg-white/5 text-white hover:bg-white/10">
                 {t('浏览全部关卡')}{' '}

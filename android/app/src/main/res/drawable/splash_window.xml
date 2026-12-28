@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  冷启动预览窗口（Android 11 及以下没有系统 SplashScreen API 时使用）：
+  点击图标后立刻显示纸感底色 + 居中七巧板标志，而不是空白闪屏；
+  Activity 首帧的原生启动页 SplashOverlay 随即接管（标志同为居中 116dp，位置不跳）。
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/paper" />
+    <item
+        android:width="116dp"
+        android:height="116dp"
+        android:gravity="center"
+        android:drawable="@drawable/splash_logo" />
+</layer-list>

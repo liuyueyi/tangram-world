@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 与启动页 SplashOverlay / 应用图标同一套七块板配色；紧贴图形边界的 viewport 56×56，避免四周留白 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="112dp"
+    android:height="112dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+    <path android:fillColor="#5B8DEF" android:strokeColor="#FBFAF7" android:strokeWidth="1.1" android:strokeLineJoin="round" android:pathData="M0,0 L56,0 L28,28 Z" />
+    <path android:fillColor="#B18CE8" android:strokeColor="#FBFAF7" android:strokeWidth="1.1" android:strokeLineJoin="round" android:pathData="M0,56 L0,0 L28,28 Z" />
+    <path android:fillColor="#7EA9F6" android:strokeColor="#FBFAF7" android:strokeWidth="1.1" android:strokeLineJoin="round" android:pathData="M42,42 L14,42 L0,56 L28,56 Z" />
+    <path android:fillColor="#F4CF4B" android:strokeColor="#FBFAF7" android:strokeWidth="1.1" android:strokeLineJoin="round" android:pathData="M42,42 L14,42 L28,28 Z" />
+    <path android:fillColor="#5DBB80" android:strokeColor="#FBFAF7" android:strokeWidth="1.1" android:strokeLineJoin="round" android:pathData="M56,56 L56,28 L28,56 Z" />
+    <path android:fillColor="#EF8FB4" android:strokeColor="#FBFAF7" android:strokeWidth="1.1" android:strokeLineJoin="round" android:pathData="M56,0 L56,28 L42,14 Z" />
+    <path android:fillColor="#EF8A4E" android:strokeColor="#FBFAF7" android:strokeWidth="1.1" android:strokeLineJoin="round" android:pathData="M42,14 L56,28 L42,42 L28,28 Z" />
+</vector>

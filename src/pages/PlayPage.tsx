@@ -223,7 +223,7 @@ export function PlayPage({
             </div>
           </div>
           <Link to="/daily" className="btn btn-lg relative shrink-0 bg-white text-ink hover:bg-white/90">
-            {todayDone ? t('再挑战一次') : t('接受今日挑战')} <ArrowRight size={17} />
+            {todayDone ? t('查看挑战日历') : t('接受今日挑战')} <ArrowRight size={17} />
           </Link>
         </div>
       </section>

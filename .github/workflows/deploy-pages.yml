@@ -20,8 +20,14 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      # Web 端部署只检出站点源码，排除 android/ 移动端工程
+      - name: Checkout (web only)
         uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /*
+            !/android/
+          sparse-checkout-cone-mode: false
 
       - name: Setup Node
         uses: actions/setup-node@v4

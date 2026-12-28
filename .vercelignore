@@ -1,0 +1,9 @@
+# Web 端构建与部署不需要移动端源码（android/ 单独维护、独立构建）
+android/
+
+# 本地开发缓存与工具数据
+.data/
+.workbuddy-ai/
+scripts/sheets/
+scripts/seed-out/*.png
+*.log
