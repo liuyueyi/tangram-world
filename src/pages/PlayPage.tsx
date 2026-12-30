@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useNavigate, useSearchParams } from '../i18n/router'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowRight, CalendarDays, Check, ChevronRight, Lock, Pencil, Sparkles, Star, Trophy } from 'lucide-react'
-import { CHAPTERS, LEVELS, LEVELS_BY_CHAPTER } from '../data/localized'
+import { CHAPTERS, LEVELS, LEVELS_BY_CHAPTER, useLevelsVersion } from '../data/localized'
 import { getDailyLevel } from '../data/presets'
 import { CHAPTER_STYLES } from '../data/styles'
 import { useAppStore } from '../store/useAppStore'
@@ -30,6 +30,8 @@ export function PlayPage({
   const dailyRecords = useAppStore((s) => s.dailyRecords)
   const settings = useAppStore((s) => s.settings)
   const updateSettings = useAppStore((s) => s.updateSettings)
+  // 关卡覆盖变化时刷新章节关卡剪影
+  useLevelsVersion()
   const [notice, setNotice] = useState<string | null>(null)
   useEffect(() => {
     if (!notice) return
@@ -83,7 +85,7 @@ export function PlayPage({
               </span>
             </h1>
             <p className="mt-6 max-w-xl text-[16px] leading-relaxed text-ink-soft">
-              {LEVELS.length} {t('道经过几何校验的关卡，分为六个章节。每一关的剪影都真实可拼——先观察轮廓，再动手旋转、翻转与吸附，最后让七块板严丝合缝。')}{' '}
+              {LEVELS.length} {t('道经过几何校验的关卡，分为 {p0} 个章节。每一关的剪影都真实可拼——先观察轮廓，再动手旋转、翻转与吸附，最后让七块板严丝合缝。', { p0: CHAPTERS.length })}{' '}
             </p>
           </div>
 
@@ -114,7 +116,7 @@ export function PlayPage({
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <h2 className="text-[22px] font-extrabold tracking-[-0.02em] text-ink">{t('选择章节')}</h2>
-            <p className="mt-1 text-sm text-muted">{t('六个主题，从几何启蒙到创意挑战')}</p>
+            <p className="mt-1 text-sm text-muted">{t('{p0} 个主题，从几何启蒙到字母与餐具、创意挑战', { p0: CHAPTERS.length })}</p>
           </div>
           <label className="inline-flex cursor-pointer items-center gap-2.5 rounded-full border border-line bg-white px-4 py-2 text-[13px] font-semibold text-ink-soft shadow-soft">
             <button

@@ -16,6 +16,7 @@ export const CATEGORY_STYLES: Record<string, CategoryStyle> = {
   人物: { color: '#EF8FB4', tint: '#FDEDF3' },
   交通: { color: '#EF8A4E', tint: '#FDF0E8' },
   建筑: { color: '#E0B42F', tint: '#FCF6DF' },
+  字母器皿: { color: '#4EB8C6', tint: '#E7F6F8' },
   创意: { color: '#B18CE8', tint: '#F2ECFC' },
 }
 
@@ -29,6 +30,7 @@ export const CHAPTER_STYLES: Record<string, CategoryStyle> = {
   people: { color: '#EF8FB4', tint: '#FDEDF3' },
   transport: { color: '#EF8A4E', tint: '#FDF0E8' },
   architecture: { color: '#E0B42F', tint: '#FCF6DF' },
+  symbols: { color: '#4EB8C6', tint: '#E7F6F8' },
   creative: { color: '#B18CE8', tint: '#F2ECFC' },
 }
 

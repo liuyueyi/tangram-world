@@ -24,6 +24,8 @@ import { LearnPage } from './pages/LearnPage'
 import { ProfilePage } from './pages/ProfilePage'
 import { LoginPage } from './pages/LoginPage'
 import { LeaderboardPage } from './pages/LeaderboardPage'
+import { LevelEditorPage } from './pages/LevelEditorPage'
+import { loadRemoteOverrides } from './data/levelOverrides'
 
 /** 游戏进行中的沉浸式页面：不显示页脚，让注意力留在拼图上 */
 const IMMERSIVE_PATTERN = /^\/(play\/[^/]+|daily|challenge)\/?$/
@@ -41,6 +43,14 @@ function ScrollManager() {
     root.style.scrollBehavior = previous
   }, [pathname, hash, key])
 
+  return null
+}
+
+/** 启动时拉取服务端发布的关卡覆盖（编辑页保存后所有访客立即看到新剪影） */
+function RemoteOverridesLoader() {
+  useEffect(() => {
+    void loadRemoteOverrides()
+  }, [])
   return null
 }
 
@@ -89,6 +99,7 @@ function AppShell() {
       </a>
       <Navbar />
       <AuthBootstrap />
+      <RemoteOverridesLoader />
       <main id="main-content" className="flex-1">
         <Outlet />
       </main>
@@ -112,6 +123,7 @@ function routeChildren() {
     <Route key="profile" path="profile" element={<ProfilePage />} />,
     <Route key="login" path="login" element={<LoginPage />} />,
     <Route key="leaderboard" path="leaderboard" element={<LeaderboardPage />} />,
+    <Route key="editor" path="editor" element={<LevelEditorPage />} />,
     <Route key="notfound" path="*" element={<NotFoundPage />} />,
   ]
 }

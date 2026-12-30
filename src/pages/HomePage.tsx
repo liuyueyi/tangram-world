@@ -17,7 +17,7 @@ import {
   Shapes,
   Sparkles,
 } from 'lucide-react'
-import { CHAPTERS, LEVELS, LEVELS_BY_CHAPTER, getLevelById } from '../data/localized'
+import { CHAPTERS, LEVELS, LEVELS_BY_CHAPTER, getLevelById, useLevelsVersion } from '../data/localized'
 import { OFFICIAL_WORKS, getDailyLevel } from '../data/presets'
 import { CHAPTER_STYLES } from '../data/styles'
 import { useAppStore } from '../store/useAppStore'
@@ -35,6 +35,8 @@ const CHAPTER_PREVIEW: Record<string, string> = {
   creative: 'cre-01',
 }
 export function HomePage() {
+  // 关卡覆盖变化时重新读取预览剪影
+  useLevelsVersion()
   const progress = useAppStore((s) => s.progress)
   const dailyRecords = useAppStore((s) => s.dailyRecords)
   const today = dateKey()
@@ -99,7 +101,7 @@ export function HomePage() {
                   label: t('道验证关卡'),
                 },
                 {
-                  value: '6',
+                  value: String(CHAPTERS.length),
                   label: t('大主题章节'),
                 },
                 {

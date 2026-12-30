@@ -23,6 +23,7 @@ import {
 import { isEmailServiceConfigured, sendVerificationEmail } from './email.ts'
 import { isValidLevelId, verifySubmission } from './puzzle.ts'
 import { WORK_CATEGORIES, decodeWorkPayload, isValidWorkId, payloadHash } from './works.ts'
+import { getPublishedOverrides, savePublishedOverrides } from './levelOverrides.ts'
 
 export interface ApiRequest {
   method: string
@@ -75,6 +76,14 @@ function getOAuthConfig(provider: 'google' | 'github') {
     tokenUrl: 'https://github.com/login/oauth/access_token',
     scope: 'user:email',
   }
+}
+
+/** 允许进入关卡编辑的账号（与前端 src/data/editorAccess.ts 保持一致） */
+const LEVEL_EDITOR_EMAILS = new Set(['bangzewu@126.com', 'yihuihuiyi@gmail.com'])
+
+export function isLevelEditorUser(user: { email: string | null } | null): boolean {
+  const email = user?.email?.trim().toLowerCase()
+  return !!email && LEVEL_EDITOR_EMAILS.has(email)
 }
 
 /** 不受剪影广场「每日发布数量」限制的账号（邮箱，忽略大小写） */
@@ -614,6 +623,19 @@ export async function handleApi(req: ApiRequest): Promise<ApiResponse> {
       }
       await queryRows('DELETE FROM leaderboard_entries WHERE player_key = $1', [guestKey])
       return json(200, { ok: true, merged: mergedCount })
+    }
+
+    // ---------------------- 关卡编辑（覆盖） ----------------------
+    if (method === 'GET' && path === 'levels/overrides') {
+      const overrides = await getPublishedOverrides()
+      return json(200, { overrides }, { 'Cache-Control': 'no-store' })
+    }
+
+    if (method === 'PUT' && path === 'levels/overrides') {
+      if (!user) return json(401, { error: '请先登录后再保存关卡修改', code: 'UNAUTHORIZED' })
+      if (!isLevelEditorUser(user)) return json(403, { error: '当前账号没有关卡编辑权限', code: 'FORBIDDEN' })
+      const { overrides, changed } = await savePublishedOverrides(body.overrides, body.base, user.id)
+      return json(200, { ok: true, overrides, changed })
     }
 
     // ---------------------- 剪影广场 ----------------------

@@ -17,6 +17,8 @@ export function localApiPlugin(): Plugin {
           return
         }
         try {
+          // 本地开发写入的关卡覆盖同步到仓库文件，让静态托管与 npm run build 的预渲染直接生效
+          process.env.TANGRAM_SYNC_OVERRIDE_FILE = '1'
           const nodeReq = req as IncomingMessage
           const rawBody: string = await new Promise((resolve, reject) => {
             let data = ''

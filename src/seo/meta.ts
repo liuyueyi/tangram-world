@@ -176,14 +176,14 @@ function homeSeo(locale: Locale): SeoMeta {
     featureList: en
       ? [
           `${LEVELS.length} geometry-verified tangram levels`,
-          'Six themed chapters: Geometry Basics, Animal Kingdom, People in Motion, Transport, Architecture and Creative Challenges',
+          'Seven themed chapters: Geometry Basics, Animal Kingdom, People in Motion, Transport, Architecture, Letters & Tableware and Creative Challenges',
           'Free creation studio: arrange the seven pieces, generate a silhouette, export PNG and publish challenge links',
           'Tangram Classroom: history, area ratios, rotation and flipping, teaching tips',
           'No sign-up — progress is saved locally in your browser',
         ]
       : [
           `${LEVELS.length} 道经过几何校验的七巧板关卡`,
-          '六大主题章节：几何启蒙、动物世界、人物百态、交通世界、建筑天地、创意挑战',
+          '七大主题章节：几何启蒙、动物世界、人物百态、交通世界、建筑天地、字母与餐具、创意挑战',
           '自由创作工坊：排列七块板、生成剪影、导出 PNG、发布挑战链接',
           '七巧课堂：历史、面积比例、旋转与翻转、教学建议',
           '无需注册，进度保存在本地浏览器',
@@ -280,8 +280,8 @@ function chapterDescription(chapter: Chapter, levels: TangramLevel[], locale: Lo
 function playSeo(locale: Locale): SeoMeta {
   const en = locale === 'en'
   const description = en
-    ? `All ${LEVELS.length} tangram levels on Tangram World, grouped into six themed chapters: Geometry Basics, Animal Kingdom, People in Motion, Transport, Architecture and Creative Challenges. Every level is genuinely assembled from the seven pieces and geometry-verified, progressing by difficulty with hints and three-star scoring.`
-    : `七巧世界全部 ${LEVELS.length} 道七巧板关卡，分为六大主题章节：几何启蒙、动物世界、人物百态、交通世界、建筑天地与创意挑战。每一关都由七块板真实拼出并通过几何校验，按难度循序渐进，支持提示与三星评价。`
+    ? `All ${LEVELS.length} tangram levels on Tangram World, grouped into seven themed chapters: Geometry Basics, Animal Kingdom, People in Motion, Transport, Architecture, Letters & Tableware and Creative Challenges. Every level is genuinely assembled from the seven pieces and geometry-verified, progressing by difficulty with hints and three-star scoring.`
+    : `七巧世界全部 ${LEVELS.length} 道七巧板关卡，分为七大主题章节：几何启蒙、动物世界、人物百态、交通世界、建筑天地、字母与餐具与创意挑战。每一关都由七块板真实拼出并通过几何校验，按难度循序渐进，支持提示与三星评价。`
   const chapterItems = CHAPTERS.map((c) => ({
     name: en ? `${chapterTitleOf(c, locale)} (${(LEVELS_BY_CHAPTER[c.id] ?? []).length} levels)` : `${chapterTitleOf(c, locale)}（${(LEVELS_BY_CHAPTER[c.id] ?? []).length} 关）`,
     basePath: `/play/${c.id}`,
@@ -291,7 +291,7 @@ function playSeo(locale: Locale): SeoMeta {
     mainEntity: itemListNode(locale, chapterItems, en ? 'Tangram chapters' : '七巧板章节列表'),
   }
   return build(locale, '/play', {
-    title: en ? `Play Tangram: ${LEVELS.length} online levels across six themed chapters | Tangram World` : `玩七巧板：${LEVELS.length} 道在线闯关，六大主题章节 | 七巧世界`,
+    title: en ? `Play Tangram: ${LEVELS.length} online levels across seven themed chapters | Tangram World` : `玩七巧板：${LEVELS.length} 道在线闯关，七大主题章节 | 七巧世界`,
     description,
     ogType: 'website',
     keywords: en ? 'tangram online,tangram game,tangram levels,tangram puzzle,free tangram game,Tangram puzzle' : '七巧板在线玩,七巧板闯关,七巧板关卡,七巧板拼图,免费七巧板游戏,Tangram puzzle',
@@ -671,6 +671,20 @@ function loginSeo(locale: Locale): SeoMeta {
   })
 }
 
+function editorSeo(locale: Locale): SeoMeta {
+  const en = locale === 'en'
+  return build(locale, '/editor', {
+    title: en ? 'Level Editor | Tangram World' : '关卡编辑 | 七巧世界',
+    description: en
+      ? 'Edit tangram level information — title, description, difficulty and the reference arrangement of the seven pieces — and export the overrides as JSON.'
+      : '编辑七巧板关卡信息：标题、描述、难度与七块板的参考解，可导出覆盖 JSON 写回仓库。',
+    robots: NOINDEX,
+    ogType: 'website',
+    keywords: en ? 'tangram level editor' : '七巧板关卡编辑',
+    jsonLd: [webPageNode(locale, '/editor', en ? 'Level Editor' : '关卡编辑', en ? 'Edit tangram level information' : '编辑七巧板关卡信息')],
+  })
+}
+
 export function notFoundSeo(basePath = '/404', locale: Locale = getActiveLocale()): SeoMeta {
   const en = locale === 'en'
   return build(locale, basePath, {
@@ -703,6 +717,7 @@ export function resolveSeo(rawPathname: string, localeArg?: Locale): SeoMeta {
   if (pathname === '/leaderboard') return leaderboardSeo(locale)
   if (pathname === '/login') return loginSeo(locale)
   if (pathname === '/challenge') return challengeSeo(locale)
+  if (pathname === '/editor') return editorSeo(locale)
 
   const playMatch = /^\/play\/([^/]+)$/.exec(pathname)
   if (playMatch) {

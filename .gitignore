@@ -25,6 +25,7 @@ scripts/levels-report.json
 npm-debug.log*
 .DS_Store
 Thumbs.db
+*.miora
 
 # 本地开发数据库
 .data/

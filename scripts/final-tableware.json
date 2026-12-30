@@ -1,0 +1,3432 @@
+[
+  {
+    "group": "tableware",
+    "n": 0,
+    "iou": 0.7802,
+    "pieces": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 1,
+    "iou": 0.636,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 2,
+    "iou": 0.6247,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 3,
+    "iou": 0.6052,
+    "pieces": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 4,
+    "iou": 0.6619,
+    "pieces": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 5,
+    "iou": 0.6334,
+    "pieces": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 6,
+    "iou": 0.5538,
+    "pieces": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 15,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 7,
+    "iou": 0.6693,
+    "pieces": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 8,
+    "iou": 0.5806,
+    "pieces": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 9,
+    "iou": 0.7486,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14,
+        "y": 5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 10,
+    "iou": 0.645,
+    "pieces": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 16,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 15,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 11,
+    "iou": 0.6757,
+    "pieces": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 15,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 12,
+    "iou": 0.6286,
+    "pieces": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 15,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 15,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 13,
+    "iou": 0.8553,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 14,
+    "iou": 0.7825,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 15,
+    "iou": 0.6692,
+    "pieces": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 16,
+    "iou": 0.6119,
+    "pieces": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 9,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 9.5,
+        "y": 5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 17,
+    "iou": 0.6781,
+    "pieces": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 18,
+    "iou": 0.6609,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 19,
+    "iou": 0.6906,
+    "pieces": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 20,
+    "iou": 0.7108,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 21,
+    "iou": 0.6927,
+    "pieces": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 7.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 22,
+    "iou": 0.7245,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 23,
+    "iou": 0.7056,
+    "pieces": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 24,
+    "iou": 0.7227,
+    "pieces": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9.5,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 25,
+    "iou": 0.7906,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 26,
+    "iou": 0.7121,
+    "pieces": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 27,
+    "iou": 0.6519,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 28,
+    "iou": 0.7441,
+    "pieces": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 29,
+    "iou": 0.5988,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 30,
+    "iou": 0.6324,
+    "pieces": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 3.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 31,
+    "iou": 0.7273,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 32,
+    "iou": 0.7039,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 8,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 33,
+    "iou": 0.7434,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 15,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 34,
+    "iou": 0.7039,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 35,
+    "iou": 0.7258,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 36,
+    "iou": 0.7722,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 37,
+    "iou": 0.7311,
+    "pieces": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 38,
+    "iou": 0.6893,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 39,
+    "iou": 0.8742,
+    "pieces": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 40,
+    "iou": 0.7626,
+    "pieces": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 41,
+    "iou": 0.7907,
+    "pieces": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 42,
+    "iou": 0.5598,
+    "pieces": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 8,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 9,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 11,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 10,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 2.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 43,
+    "iou": 0.5341,
+    "pieces": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 3,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 2,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 9.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 44,
+    "iou": 0.6944,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 8,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 45,
+    "iou": 0.6328,
+    "pieces": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 46,
+    "iou": 0.7562,
+    "pieces": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 47,
+    "iou": 0.7503,
+    "pieces": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ]
+  },
+  {
+    "group": "tableware",
+    "n": 48,
+    "iou": 0.7692,
+    "pieces": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ]
+  }
+]

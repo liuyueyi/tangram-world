@@ -20,7 +20,7 @@ import { Stars } from '../components/Stars'
 import { Breadcrumbs } from '../components/Breadcrumbs'
 import { RingMotif } from '../components/RingMotif'
 import { getDailyLevel } from '../data/presets'
-import { getLevelById } from '../data/localized'
+import { getLevelById, useLevelsVersion } from '../data/localized'
 import { useAppStore } from '../store/useAppStore'
 import { cn, dateKey, formatDateCN, formatTime } from '../utils/format'
 
@@ -85,6 +85,7 @@ function currentStreak(dates: string[], today: string): number {
 
 export function DailyPage() {
   const [params] = useSearchParams()
+  const version = useLevelsVersion()
   const dailyRecords = useAppStore((s) => s.dailyRecords)
   const today = dateKey()
   const playParam = params.get('play')
@@ -95,7 +96,7 @@ export function DailyPage() {
     const level = getDailyLevel(playDate)
     return (
       <GameScreen
-        key={`daily-${playDate}`}
+        key={`daily-${playDate}:${version}`}
         mode="daily"
         level={level}
         dailyDate={playDate}
@@ -118,6 +119,8 @@ function DailyHub({
   dailyRecords: ReturnType<typeof useAppStore.getState>['dailyRecords']
   today: string
 }) {
+  // 关卡覆盖变化时刷新每日谜题剪影与标题
+  useLevelsVersion()
   const todayDate = parseDateKey(today)
   const [viewYear, setViewYear] = useState(todayDate.getFullYear())
   const [viewMonth, setViewMonth] = useState(todayDate.getMonth() + 1)

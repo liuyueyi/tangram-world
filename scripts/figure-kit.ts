@@ -14,7 +14,7 @@ export type LatticePoint = [number, number]
 
 export interface FigureSpec {
   title: string
-  chapter: 'geometry' | 'animals' | 'people' | 'transport' | 'architecture' | 'creative'
+  chapter: 'geometry' | 'animals' | 'people' | 'transport' | 'architecture' | 'creative' | 'symbols'
   description?: string
   /**
    * 剪影 = 若干简单多边形的并集（世界坐标，顶点为 0.5 的倍数，边为水平/垂直/45° 斜线）。
@@ -59,7 +59,7 @@ function insideAny(x: number, y: number, polys: [number, number][][]): boolean {
   return false
 }
 
-function buildGrid(polysH: [number, number][][]): AtomicGrid {
+export function buildGrid(polysH: [number, number][][]): AtomicGrid {
   let minX = Infinity
   let minY = Infinity
   let maxX = -Infinity
@@ -144,7 +144,7 @@ function orientedVertices(type: PieceType, rotation: number, flipped: boolean): 
 
 const PIECE_TYPES: PieceType[] = ['large_triangle', 'medium_triangle', 'small_triangle', 'square', 'parallelogram']
 
-function enumeratePlacements(grid: AtomicGrid, polysH: [number, number][][], type: PieceType): Placement[] {
+export function enumeratePlacements(grid: AtomicGrid, polysH: [number, number][][], type: PieceType): Placement[] {
   let minX = Infinity
   let minY = Infinity
   let maxX = -Infinity
@@ -428,7 +428,7 @@ export type { PiecePlacement, Point }
 // ---------------------------------------------------------------------------
 export interface VertexFigureSpec {
   title: string
-  chapter: 'geometry' | 'animals' | 'people' | 'transport' | 'architecture' | 'creative'
+  chapter: 'geometry' | 'animals' | 'people' | 'transport' | 'architecture' | 'creative' | 'symbols'
   description?: string
   difficulty?: 1 | 2 | 3 | 4 | 5
   /** 七块板各自的顶点（世界坐标，顶点为 0.5 的倍数），顺序不限。 */

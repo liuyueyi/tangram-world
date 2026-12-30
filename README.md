@@ -39,7 +39,7 @@
 
 **七巧世界（Tangram World）** 是一个运行在浏览器里的七巧板互动平台，把「玩、创、看、学」放进同一个地方：
 
-- **玩**：731 道经过几何校验的七巧板关卡，分成几何启蒙、动物世界、人物百态、交通世界、建筑天地、创意挑战六大章节；
+- **玩**：807 道经过几何校验的七巧板关卡，分成几何启蒙、动物世界、人物百态、交通世界、建筑天地、字母与餐具、创意挑战七大章节；
 - **创**：在自由创作工坊里拖动、旋转、翻转七块标准七巧板，一键生成剪影、导出 PNG，或者把作品发布成一条挑战链接；
 - **看**：作品图鉴收录官方精选与玩家创作，每一件作品都可以直接变成一道谜题；
 - **学**：七巧课堂用图文与可操作演示讲清七巧板的历史、组成、面积比例、旋转与翻转，以及分龄教学建议。
@@ -52,7 +52,7 @@
 
 | 模块 | 你能做什么 |
 | --- | --- |
-| 🧩 **经典闯关** | 6 大主题章节、731 道关卡，逐关解锁；拖动、45° 旋转、翻转、自动吸附；三级提示与三星评价 |
+| 🧩 **经典闯关** | 7 大主题章节、807 道关卡，逐关解锁；拖动、45° 旋转、翻转、自动吸附；三级提示与三星评价 |
 | 📅 **每日挑战** | 每天一道固定谜题，所有人拼同一块剪影，不计时也能玩 |
 | ✏️ **创作工坊** | 自由排列七块板，剪影 / 配色双模式预览，导出 PNG，发布挑战链接 |
 | 🖼️ **作品图鉴** | 26 件官方精选 + 你的本地作品，支持按主题筛选与搜索 |
@@ -133,11 +133,11 @@ npm run dev        # http://127.0.0.1:5173
 `npm run build` 不只是打包，还会把整站「拍平」成搜索引擎与 AI 助手可以直接读取的静态页面：
 
 1. **`vite build`**：正常打包前端资源到 `dist/`。
-2. **`scripts/prerender.tsx`**：用 `react-dom/server` 的 `renderToString` + `StaticRouter` 渲染全部 **1542 个路由**（中文 771 个 + 英文 `/en` 771 个：首页、七巧课堂、玩七巧板、6 个章节页、731 个关卡页、作品图鉴、26 个作品页、创作工坊、每日挑战、个人中心、挑战页），写入 `dist/<route>/index.html`（英文在 `dist/en/<route>/index.html`）。
+2. **`scripts/prerender.tsx`**：用 `react-dom/server` 的 `renderToString` + `StaticRouter` 渲染全部 **1702 个路由**（中文 851 个 + 英文 `/en` 851 个：首页、七巧课堂、玩七巧板、7 个章节页、807 个关卡页、作品图鉴、26 个作品页、创作工坊、每日挑战、个人中心、挑战页），写入 `dist/<route>/index.html`（英文在 `dist/en/<route>/index.html`）。
 3. **注入 head**：每个页面都有独立的 `title`、`description`、`canonical`、`hreflang` 互链（`zh-CN` / `en` / `x-default`）、本地化 `og:locale`、Open Graph / Twitter 卡片与 JSON-LD（`WebSite`、`Organization`、`SoftwareApplication`、`Article`、`FAQPage`、`LearningResource`、`CollectionPage`、`ItemList`、`VisualArtwork`、`HowTo`、`BreadcrumbList`，均带 `inLanguage`）。
 4. **生成 GEO 文件**：
    - `robots.txt`：明确放行 GPTBot、OAI-SearchBot、ClaudeBot、PerplexityBot 等 17 个 AI 抓取器（并放行 `/en` 页面）；
-   - `sitemap.xml`：1538 个可索引 URL（中英双语，每条附 `xhtml:link hreflang` 互链）；
+   - `sitemap.xml`：1628 个可索引 URL（中英双语，每条附 `xhtml:link hreflang` 互链）；
    - `llms.txt` / `en/llms.txt`：站点简介、核心事实、主要页面、章节与 FAQ（中英双语）；
    - `llms-full.txt` / `en/llms-full.txt`：七巧课堂全文 + 8 条 FAQ + 731 关完整目录（中英双语）；
    - `404.html` / `en/404.html`：带完整站点外壳的兜底页（noindex）。
@@ -204,6 +204,9 @@ tangram-world/
 │   ├── build-levels.ts      # 由图形定义生成 src/data/levels.generated.ts
 │   ├── creative-selection.ts # 创意挑战抽象构成的候选池 + 多样性选关（FPS）
 │   ├── silhouette-similarity.ts # 剪影相似度（8 朝向栅格 IoU）
+│   ├── match-letters-tableware.ts # 字母/餐具截图网格提取与布局池匹配
+│   ├── optimize-letter-lattice.ts # 0.5 网格七块板最大覆盖求解（字母/餐具）
+│   ├── letters-tableware-figures.ts # 字母与餐具章节题库集成
 │   └── *-figures.ts         # 各章节图形数据源
 ├── .github/workflows/       # deploy-pages.yml
 ├── vercel.json              # Vercel 构建与响应头配置
@@ -213,12 +216,17 @@ tangram-world/
 
 ## 题库与关卡是怎么来的
 
-731 关不是随机摆出来的，每一关都经过几何求解与校验：
+807 关不是随机摆出来的，每一关都经过几何求解与校验：
 
-- **真实图形**（482 关）：人工设计或从经典七巧板剪影中匹配而来，按主题归入几何、动物、人物、交通、建筑章节，逐关目检；
+- **真实图形**（558 关）：人工设计或从经典七巧板剪影中匹配而来，按主题归入几何、动物、人物、交通、建筑、字母与餐具章节，逐关目检；其中「字母与餐具」75 关（26 个字母 A–Z + 49 件器皿）由两张经典剪影截图逐格还原：`fit-letters.ts` 提取橙色剪影掩码并用连续模拟退火 + 多边形精修把七块板（允许 45° 旋转与非格点坐标）拟合到截图剪影，`merge-fits.ts` 校验零重叠后择优，最终剪影与参考图 IoU 平均 0.83；
 - **抽象构成**（249 关）：七块板自由拼合出的抽象轮廓，统一归入「创意挑战」；由 `scripts/creative-selection.ts` 从合并候选池（`layouts.json` + `diverse-pool.json` + `seed-out/*.json`）里按剪影相似度做最远点采样选出，任意两关剪影相似度（8 朝向最大 IoU）≤ 0.78，避免「完成一关后其余几乎相同」的近重复；
-- 每个布局都由标准七块板在 0.5 格网格上精确拼成，`validatePiecesAgainstTarget` 校验覆盖率、重叠与溢出，**保证每一关都有解**；
+- 每个布局都由标准七块板精确拼成（网格布局落在 0.5 格点，混排布局允许 45° 旋转与非格点坐标），`validatePiecesAgainstTarget` 校验覆盖率、重叠与溢出，**保证每一关都有解**；
 - 修改图形后运行 `npx tsx scripts/build-levels.ts` 重新生成关卡数据，再执行 `npm run build` 即可更新全部预渲染页面。
+- **关卡编辑**：`/editor` 采用与创作工坊同款的自由画布（`src/hooks/useWorkspaceBoard.ts`）：直接拖动、45° 旋转圆环、翻转、改色七块板调整剪影，画布下方可切换剪影预览与「对照原剪影」，右侧面板修改标题、描述与难度，顶部可切换关卡（支持搜索 / 章节筛选 / 只看已改）、导入导出 JSON、恢复默认；「是否仍可拼」校验实时显示。
+  - **保存立即应用到关卡（所有访客生效）**：点「保存修改」后先写入浏览器本地（`tangram-world-level-overrides-v1`），随后 `PUT /api/levels/overrides` 同步到服务端表 `level_overrides`（`key = 'published'`，JSONB）；每次打开站点都会 `GET /api/levels/overrides` 并在覆盖变化时刷新关卡数据，因此关卡详情、章节与关卡列表、首页预览、每日挑战与游戏画布的目标剪影/标题/描述/难度立即更新（`src/data/levelOverrides.ts` 三级合并：`src/data/level-overrides.json` → 服务端 → 本地；`src/data/localized.ts` 用 Proxy + `useLevelsVersion()` 订阅）。`PUT` 需要白名单账号登录（401 未登录 / 403 无权限），请求体 `{ overrides, base }` 由服务端按 `base` 做合并保存，避免覆盖其他账号刚发布的修改；`changed` 返回本次写入的关卡 id。
+  - **本地开发**：`scripts/vite-api-plugin.ts` 挂载 `/api/*`（PGlite `.data/pglite`）并设置 `TANGRAM_SYNC_OVERRIDE_FILE=1`，保存成功后 `api/_lib/levelOverrides.ts` 会把合并结果原子写回 `src/data/level-overrides.json`，`npm run build` 的预渲染（标题/描述/难度进入静态页与 SEO，`scripts/prerender.tsx` 同步更新对应 `/play/{id}` 的 sitemap `lastmod`）直接携带，静态托管（GitHub Pages）即生效；PGlite 写入后即时 `syncToFs()` 落盘。
+  - **静态托管 / 离线兜底**：服务端不可用（404 非 JSON 或网络错误）时修改仅保存在当前浏览器，顶栏显示「仅本地 · 待同步」，登录白名单账号后点「同步到服务端」即可发布；也可点「导出 JSON」把 `level-overrides.json` 覆盖到 `src/data/level-overrides.json` 后 `npm run build`。
+  - **访问限制**（`src/data/editorAccess.ts`）：仅本地开发环境（`npm run dev` 或 localhost / 127.0.0.1）与白名单账号 `bangzewu@126.com`、`yihuihuiyi@gmail.com` 可进入；其他访问者会看到锁定页，可登录 / 切换账号。个人中心「关卡编辑」入口也只在有权限时显示。服务端写入另用 `isLevelEditorUser`（`api/_lib/router.ts`）做同样的邮箱白名单校验。
 
 ## 常见问题 FAQ
 

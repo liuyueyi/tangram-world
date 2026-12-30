@@ -2,10 +2,12 @@ import { t } from '../i18n'
 import { Link, useParams } from '../i18n/router'
 import { ArrowLeft } from 'lucide-react'
 import { GameScreen } from '../components/game/GameScreen'
-import { CHAPTERS, getChapterById, getLevelById } from '../data/localized'
+import { CHAPTERS, getChapterById, getLevelById, useLevelsVersion } from '../data/localized'
 import { PlayPage } from './PlayPage'
 export function GamePage() {
   const { levelId } = useParams()
+  // 订阅关卡覆盖：编辑页保存后，画布目标剪影、标题与描述立即更新
+  const version = useLevelsVersion()
   // 章节拥有独立可索引路径：/play/geometry、/play/animals …
   if (levelId && CHAPTERS.some((c) => c.id === levelId)) {
     return <PlayPage chapterId={levelId} />
@@ -27,7 +29,7 @@ export function GamePage() {
   const chapterTitle = chapter?.title ?? t('七巧闯关')
   return (
     <GameScreen
-      key={level.id}
+      key={`${level.id}:${version}`}
       mode="campaign"
       level={level}
       crumbs={[

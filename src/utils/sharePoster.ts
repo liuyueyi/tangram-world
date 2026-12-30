@@ -2,7 +2,7 @@ import QRCode from 'qrcode'
 import { fitLayout, getPiecePolygon, multiPolygonToPath, pointsToSvg, unionPieces } from '../engine/geometry'
 import type { PiecePlacement } from '../engine/types'
 import { categoryStyle } from '../data/styles'
-import { LEVELS } from '../data/levels.generated'
+import { CHAPTERS, LEVELS } from '../data/levels.generated'
 import { SQUARE_PLACEMENTS } from '../data/presets'
 import { authorLabel, categoryLabel, localizeLevelDescription, localizeLevelTitle } from '../i18n/content'
 import { tx, type Locale } from '../i18n'
@@ -499,8 +499,8 @@ function getStrings(locale: Locale): PosterStrings {
     scanCta: tx(locale, '扫码来挑战 · 无需下载与注册'),
     creator: tx(locale, '创作者'),
     piecesLabel: tx(locale, '7 块标准板 · 面积 16'),
-    promo: [tx(locale, '{p0} 道关卡', { p0: LEVELS.length }), tx(locale, '6 大主题'), tx(locale, '全年龄'), tx(locale, '无需登录')],
-    promoStacked: [tx(locale, '{p0} 道关卡 · 6 大主题', { p0: LEVELS.length }), tx(locale, '7 块标准板 · 无需登录')],
+    promo: [tx(locale, '{p0} 道关卡', { p0: LEVELS.length }), tx(locale, '{p0} 大主题', { p0: CHAPTERS.length }), tx(locale, '全年龄'), tx(locale, '无需登录')],
+    promoStacked: [tx(locale, '{p0} 道关卡 · {p1} 大主题', { p0: LEVELS.length, p1: CHAPTERS.length }), tx(locale, '7 块标准板 · 无需登录')],
     slogan: tx(locale, '七块板，拼出无限可能'),
     myResult: tx(locale, '我的成绩'),
     timeLabel: tx(locale, '耗时'),

@@ -71,6 +71,7 @@ const CATEGORY_EN: Record<string, string> = {
   人物: 'People',
   交通: 'Transport',
   建筑: 'Architecture',
+  字母器皿: 'Letters & Tableware',
   创意: 'Creative',
 }
 
@@ -139,6 +140,13 @@ const CHAPTER_EN: Record<string, ChapterText> = {
     theme: 'Architecture',
     description: 'Medium chapter: from roof to foundation, understand balance and proportion.',
   },
+  symbols: {
+    title: 'Letters & Tableware',
+    subtitle: 'Classic tangram alphabet and glassware silhouettes',
+    theme: 'Letters & Tableware',
+    description:
+      'Medium chapter: classic tangram letters A–Z plus goblets, wine glasses, bowls and cups — explore straight lines, diagonals and symmetry.',
+  },
   creative: {
     title: 'Creative Challenge',
     subtitle: 'Abstract compositions: shapes that mean whatever you see',
@@ -200,6 +208,7 @@ const TITLE_EN: Record<string, string> = {
   经典狗形: 'Classic Dog',
   经典猫形: 'Classic Cat',
   经典鱼形: 'Classic Fish',
+  餐具: 'Tableware',
   翻飞的小鸟: 'Soaring Bird',
   舞者: 'Dancer',
   面向左的人: 'Person Facing Left',
@@ -244,6 +253,10 @@ export function localizeLevelTitle(title: string, locale?: Locale): string {
     const n = parseChineseNumber(birdMatch[1])
     if (n !== null) return `Little Bird ${n}`
   }
+
+  // 字母 A / 字母 i
+  const letterMatch = /^字母\s*([A-Zi])$/.exec(title)
+  if (letterMatch) return `Letter ${letterMatch[1].toUpperCase()}`
 
   // 抽象构成 01
   const abstractMatch = /^抽象构成\s*(\d+)$/.exec(title)
@@ -328,6 +341,22 @@ const LEVEL_DESC_EN: Record<string, string> = {
   '短塔顶上挑出一片很宽的斜屋檐，左右两端都伸出塔身之外。': 'A short tower is topped by a very wide slanted eave extending past the body on both sides.',
   '细长的塔身顶端斜斜折出，像一座受风倾斜的塔。': 'The top of the slender tower bends at an angle, like a spire leaning in the wind.',
   '经典七巧板建筑剪影：屋顶、塔尖与屋身都由七块板拼出。': 'A classic tangram building silhouette: roof, spire and body all made from the seven pieces.',
+  '经典七巧板英文字母剪影：沿直线与 45° 斜边找到笔画的两端，先放下最大的三角形。':
+    'A classic tangram letter silhouette: trace the straight and 45° edges to find the ends of each stroke, and place a large triangle first.',
+  '英文字母的七巧板造型：注意字母中的直角与缺口，从最宽的横笔或竖笔开始拼。':
+    'A tangram take on an English letter: watch for right angles and notches, and start with the widest horizontal or vertical stroke.',
+  '这个字母由七块板围出笔画与留白，先定好最长的一条直边，再补齐转折处。':
+    'Seven pieces shape both the strokes and the negative space of this letter. Anchor the longest straight edge first, then fill in the turns.',
+  '字母剪影里的斜边大多来自三角形的斜边，先把两块大三角形安顿好，其余就顺了。':
+    'Most diagonals in this letter come from triangle hypotenuses. Settle the two large triangles first and the rest falls into place.',
+  '经典七巧板器皿剪影：杯口、杯身与底座往往沿竖直中线对称，先找那条对称轴。':
+    'A classic tangram tableware silhouette: rims, bodies and stems are often symmetric about a vertical axis — find that axis first.',
+  '高脚杯与碗盏的七巧板造型：先确定杯口或碗口的水平直边，再向下拼出杯座。':
+    'A tangram goblet or bowl: fix the horizontal rim first, then build the body and stem downward.',
+  '这件器皿由七块板拼出，注意上宽下窄的梯形与尖角，大三角形通常藏在杯身里。':
+    'Seven pieces form this vessel. Watch the tapering trapezoid and pointed corners — a large triangle usually hides in the body.',
+  '七巧板经典餐具剪影：观察收腰与外扩的转折，从中间最窄处向两端展开。':
+    'A classic tangram tableware silhouette: study where the waist narrows and flares, then work outward from the narrowest point.',
   '七块板随机拼接、经过校验的抽象图形，考验的是耐心与整体观察。卡住时，先找中间那块正方形的位置。':
     'A verified abstract figure assembled from the seven pieces at random — a test of patience and overall observation. When stuck, start with the square in the middle.',
   '没有标准答案的形状，只有七块板与一个轮廓。试试从面积最大的两块三角形入手，先把斜边对准。':

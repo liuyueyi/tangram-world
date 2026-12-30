@@ -33,7 +33,7 @@ import {
   Volume2,
   VolumeX,
 } from 'lucide-react'
-import { CHAPTERS, LEVELS, LEVELS_BY_CHAPTER, getLevelById } from '../data/localized'
+import { CHAPTERS, LEVELS, LEVELS_BY_CHAPTER, getLevelById, useLevelsVersion } from '../data/localized'
 import { OFFICIAL_WORKS } from '../data/presets'
 import { useAppStore } from '../store/useAppStore'
 import { computeAchievements, type Achievement } from '../utils/achievements'
@@ -46,6 +46,7 @@ import { Stars } from '../components/Stars'
 import { Modal } from '../components/Modal'
 import { RingMotif } from '../components/RingMotif'
 import { useAuthStore } from '../store/useAuthStore'
+import { useEditorAccess } from '../data/editorAccess'
 const TABS = [
   {
     id: 'works',
@@ -200,6 +201,8 @@ function EmptyState({
 /* ------------------------------------------------------------------ */
 
 export function ProfilePage() {
+  // 关卡覆盖变化时刷新收藏等区域中的关卡剪影
+  useLevelsVersion()
   const [params, setParams] = useSearchParams()
   const progress = useAppStore((s) => s.progress)
   const works = useAppStore((s) => s.works)
@@ -215,6 +218,7 @@ export function ProfilePage() {
   const openLoginModal = useAuthStore((s) => s.openLoginModal)
   const logoutAuth = useAuthStore((s) => s.logout)
   const updateAuthNickname = useAuthStore((s) => s.updateNickname)
+  const editorAccess = useEditorAccess()
   const [accountNickname, setAccountNickname] = useState('')
   const [accountBusy, setAccountBusy] = useState(false)
   useEffect(() => {
@@ -1074,6 +1078,21 @@ export function ProfilePage() {
                   {t('清除浏览器数据或更换设备后，进度不会同步。已发布的作品可以通过挑战链接分享给朋友。')}{' '}
                 </p>
               </section>
+
+              {/* 关卡编辑（仅本地开发或白名单账号可见） */}
+              {editorAccess.allowed && (
+                <section className="rounded-[28px] border border-line bg-white p-6 shadow-soft sm:p-7">
+                  <h3 className="inline-flex items-center gap-2 text-[17px] font-extrabold tracking-[-0.01em] text-ink">
+                    <Pencil size={16} className="text-brand-blue" /> {t('关卡编辑')}
+                  </h3>
+                  <p className="mt-2 text-[13px] leading-relaxed text-ink-soft">
+                    {t('像创作工坊一样直接拖拽、旋转、翻转七块板来调整关卡剪影，并修改标题、描述与难度。修改保存在当前浏览器，可导出覆盖 JSON 写回仓库后永久生效。')}
+                  </p>
+                  <Link to="/editor" className="btn btn-outline btn-sm mt-4">
+                    <Pencil size={14} /> {t('打开关卡编辑')}
+                  </Link>
+                </section>
+              )}
 
               {/* 重置进度 */}
               <section className="rounded-[28px] border border-brand-orange/25 bg-brand-orange/6 p-6 sm:p-7">

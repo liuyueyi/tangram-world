@@ -47,12 +47,17 @@ async function createRunner(): Promise<SqlRunner> {
     PGlite: new (dir?: string) => {
       query: (text: string, params?: unknown[]) => Promise<{ rows: unknown[] }>
       exec: (text: string) => Promise<unknown>
+      syncToFs?: () => Promise<void>
     }
   }
   const db = new mod.PGlite(dataDir)
   return {
     async query<T>(text: string, params: unknown[] = []) {
       const res = await db.query(text, params)
+      // PGlite 默认 1 秒才把内存中的修改落盘；写操作后立即同步，避免「保存后刷新」读到旧数据
+      if (/^\s*(insert|update|delete|create|alter|begin|commit)\b/i.test(text)) {
+        await db.syncToFs?.().catch(() => {})
+      }
       return res.rows as T[]
     },
   }
@@ -159,6 +164,12 @@ const SCHEMA_STATEMENTS = [
   `CREATE INDEX IF NOT EXISTS idx_shared_works_created ON shared_works(created_at DESC)`,
   `CREATE INDEX IF NOT EXISTS idx_shared_works_plays ON shared_works(plays DESC, created_at DESC)`,
   `CREATE INDEX IF NOT EXISTS idx_shared_works_player ON shared_works(player_key, created_at DESC)`,
+  `CREATE TABLE IF NOT EXISTS level_overrides (
+    key TEXT PRIMARY KEY,
+    overrides JSONB NOT NULL DEFAULT '{}'::jsonb,
+    updated_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    updated_by UUID REFERENCES users(id) ON DELETE SET NULL
+  )`,
   `CREATE TABLE IF NOT EXISTS shared_work_plays (
     work_id UUID NOT NULL REFERENCES shared_works(id) ON DELETE CASCADE,
     player_key TEXT NOT NULL,

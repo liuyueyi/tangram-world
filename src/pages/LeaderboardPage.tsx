@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { ArrowRight, Clock, Footprints, Loader2, Play, Search, Trophy } from 'lucide-react'
-import { CHAPTERS, LEVELS } from '../data/localized'
+import { CHAPTERS, LEVELS, useLevelsVersion } from '../data/localized'
 import { t } from '../i18n'
 import { categoryLabel } from '../i18n/content'
 import { Link } from '../i18n/router'
@@ -11,6 +11,8 @@ import { fetchLeaderboard, type LeaderboardData } from '../lib/leaderboardApi'
 import { DualLeaderboardColumns, LeaderboardTabs } from '../components/leaderboard/LeaderboardView'
 
 export function LeaderboardPage() {
+  // 关卡覆盖变化时刷新剪影与关卡名
+  useLevelsVersion()
   const [searchParams, setSearchParams] = useSearchParams()
   const initialLevelId = searchParams.get('level') || LEVELS[0]?.id || 'geo-01'
   const [selectedId, setSelectedId] = useState(

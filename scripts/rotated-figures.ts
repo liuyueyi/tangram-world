@@ -10,7 +10,7 @@ import type { PieceId, PiecePlacement } from '../src/engine/types'
 
 export interface RotatedFigure {
   title: string
-  chapter: 'geometry' | 'animals' | 'people' | 'transport' | 'architecture' | 'creative'
+  chapter: 'geometry' | 'animals' | 'people' | 'transport' | 'architecture' | 'creative' | 'symbols'
   description: string
   difficulty: 1 | 2 | 3 | 4 | 5
   /** 直接给出七块板的放置（世界坐标，允许 45° 旋转与任意实数坐标） */

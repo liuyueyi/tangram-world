@@ -58,6 +58,17 @@ export const CHAPTERS: Chapter[] = [
     "index": 5
   },
   {
+    "id": "symbols",
+    "title": "字母与餐具",
+    "subtitle": "英文字母与高脚杯、碗盏等器皿剪影",
+    "theme": "字母器皿",
+    "color": "#4EB8C6",
+    "tint": "#E7F6F8",
+    "difficulty": 3,
+    "description": "中等章节：A–Z 的经典七巧板字母，以及高脚杯、酒杯、碗盏等器皿造型，感受直线、斜边与对称。",
+    "index": 6
+  },
+  {
     "id": "creative",
     "title": "创意挑战",
     "subtitle": "抽象构成：没有具体所指的形状",
@@ -66,7 +77,7 @@ export const CHAPTERS: Chapter[] = [
     "tint": "#F2ECFC",
     "difficulty": 4,
     "description": "抽象轮廓与留白：这些剪影是七块板自由拼合出的抽象构成，不对应具体事物——像什么由你说了算。",
-    "index": 6
+    "index": 7
   }
 ]
 
@@ -39678,8 +39689,6158 @@ export const LEVELS: TangramLevel[] = [
     "author": "七巧世界编辑部"
   },
   {
-    "id": "cre-01",
+    "id": "sym-01",
     "index": 484,
+    "title": "字母 A",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 4,
+    "description": "经典七巧板英文字母剪影：沿直线与 45° 斜边找到笔画的两端，先放下最大的三角形。",
+    "regionHint": "先看「字母 A」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.914207,
+        "y": 4.835793,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9.500007,
+        "y": 7.249993,
+        "rotation": 315,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.914207,
+        "y": 5.835793,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.914207,
+        "y": 5.835793,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.914207,
+        "y": 5.835793,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 14.914207,
+        "y": 6.835793,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.414207,
+        "y": 5.335793,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-02",
+    "index": 485,
+    "title": "字母 B",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 4,
+    "description": "英文字母的七巧板造型：注意字母中的直角与缺口，从最宽的横笔或竖笔开始拼。",
+    "regionHint": "先看「字母 B」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.0268,
+        "y": 5.7457,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 8.2725,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.9718,
+        "y": 3.2764,
+        "rotation": 135,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.455,
+        "y": 4.2275,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.455,
+        "y": 6.2275,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 7.2725,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.955,
+        "y": 5.7275,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-03",
+    "index": 486,
+    "title": "字母 C",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "这个字母由七块板围出笔画与留白，先定好最长的一条直边，再补齐转折处。",
+    "regionHint": "先看「字母 C」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.207107,
+        "y": 6.04285,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.792907,
+        "y": 4.62865,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.207107,
+        "y": 7.45705,
+        "rotation": 225,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.207107,
+        "y": 3.62865,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.328507,
+        "y": 8.16425,
+        "rotation": 315,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.500007,
+        "y": 3.33575,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.621407,
+        "y": 8.16425,
+        "rotation": 315,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-04",
+    "index": 487,
+    "title": "字母 D",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "字母剪影里的斜边大多来自三角形的斜边，先把两块大三角形安顿好，其余就顺了。",
+    "regionHint": "先看「字母 D」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-05",
+    "index": 488,
+    "title": "字母 E",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "经典七巧板英文字母剪影：沿直线与 45° 斜边找到笔画的两端，先放下最大的三角形。",
+    "regionHint": "先看「字母 E」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 9.51165,
+        "y": 5.25,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.48835,
+        "y": 3.2902,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.92585,
+        "y": 6.25,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11.51165,
+        "y": 8.25,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.48835,
+        "y": 4.2902,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.51165,
+        "y": 7.25,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.01165,
+        "y": 7.75,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-06",
+    "index": 489,
+    "title": "字母 F",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 4,
+    "description": "英文字母的七巧板造型：注意字母中的直角与缺口，从最宽的横笔或竖笔开始拼。",
+    "regionHint": "先看「字母 F」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.292897,
+        "y": 5.750004,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.292897,
+        "y": 8.750004,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.292897,
+        "y": 4.750004,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.292897,
+        "y": 6.750004,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.999997,
+        "y": 3.457104,
+        "rotation": 225,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.507897,
+        "y": 5.795004,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.792897,
+        "y": 3.250004,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-07",
+    "index": 490,
+    "title": "字母 G",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "这个字母由七块板围出笔画与留白，先定好最长的一条直边，再补齐转折处。",
+    "regionHint": "先看「字母 G」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 9.2929,
+        "y": 6.75,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.2929,
+        "y": 4.75,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.2929,
+        "y": 7.75,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 3.4571,
+        "rotation": 135,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 8.0429,
+        "rotation": 135,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.8204,
+        "y": 6.6287,
+        "rotation": 45,
+        "flipped": true,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.2071,
+        "y": 3.25,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-08",
+    "index": 491,
+    "title": "字母 H",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "字母剪影里的斜边大多来自三角形的斜边，先把两块大三角形安顿好，其余就顺了。",
+    "regionHint": "先看「字母 H」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.585793,
+        "y": 6.469204,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.999993,
+        "y": 5.750004,
+        "rotation": 315,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.171593,
+        "y": 4.469204,
+        "rotation": 135,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.878693,
+        "y": 7.762104,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.292893,
+        "y": 6.457104,
+        "rotation": 135,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.707093,
+        "y": 7.871304,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.707093,
+        "y": 4.335804,
+        "rotation": 135,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-09",
+    "index": 492,
+    "title": "字母 J",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "经典七巧板英文字母剪影：沿直线与 45° 斜边找到笔画的两端，先放下最大的三角形。",
+    "regionHint": "先看「字母 J」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6.25,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 4.25,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 7.25,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 3.25,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 2.25,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 8.25,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.455,
+        "y": 8.75,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-10",
+    "index": 493,
+    "title": "字母 i",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "英文字母的七巧板造型：注意字母中的直角与缺口，从最宽的横笔或竖笔开始拼。",
+    "regionHint": "先看「字母 i」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5.897304,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7.897304,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 8.897304,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 9.897304,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 3.897304,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.0087,
+        "y": 1.309804,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 4.397304,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-11",
+    "index": 494,
+    "title": "字母 K",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 4,
+    "description": "这个字母由七块板围出笔画与留白，先定好最长的一条直边，再补齐转折处。",
+    "regionHint": "先看「字母 K」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.613,
+        "y": 4.282754,
+        "rotation": 225,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10.613,
+        "y": 7.111153,
+        "rotation": 315,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.613,
+        "y": 5.696954,
+        "rotation": 135,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14.0941,
+        "y": 3.681753,
+        "rotation": 315,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.0941,
+        "y": 6.510153,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 14.0941,
+        "y": 7.924354,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.387,
+        "y": 5.095954,
+        "rotation": 135,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-12",
+    "index": 495,
+    "title": "字母 L",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 4,
+    "description": "字母剪影里的斜边大多来自三角形的斜边，先把两块大三角形安顿好，其余就顺了。",
+    "regionHint": "先看「字母 L」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.500007,
+        "y": 7.87135,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10.500007,
+        "y": 3.62865,
+        "rotation": 135,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.500007,
+        "y": 5.04285,
+        "rotation": 315,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9.792907,
+        "y": 5.75005,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 9.792907,
+        "y": 7.16425,
+        "rotation": 225,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.914207,
+        "y": 8.28555,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.414207,
+        "y": 8.78555,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-13",
+    "index": 496,
+    "title": "字母 M",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 4,
+    "description": "经典七巧板英文字母剪影：沿直线与 45° 斜边找到笔画的两端，先放下最大的三角形。",
+    "regionHint": "先看「字母 M」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5858,
+        "y": 4.335754,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13.4142,
+        "y": 4.335754,
+        "rotation": 315,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 5.749954,
+        "rotation": 225,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9.8787,
+        "y": 6.457054,
+        "rotation": 135,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.1213,
+        "y": 7.871354,
+        "rotation": 225,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 14.1213,
+        "y": 6.457054,
+        "rotation": 315,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 9.8787,
+        "y": 7.164154,
+        "rotation": 135,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-14",
+    "index": 497,
+    "title": "字母 N",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 4,
+    "description": "英文字母的七巧板造型：注意字母中的直角与缺口，从最宽的横笔或竖笔开始拼。",
+    "regionHint": "先看「字母 N」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.000043,
+        "y": 5.74995,
+        "rotation": 315,
+        "flipped": true,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9.585743,
+        "y": 5.16425,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.000043,
+        "y": 7.16425,
+        "rotation": 225,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9.585743,
+        "y": 8.16425,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10.585743,
+        "y": 7.16425,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.585743,
+        "y": 6.16425,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.914243,
+        "y": 3.83575,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-15",
+    "index": 498,
+    "title": "字母 O",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "这个字母由七块板围出笔画与留白，先定好最长的一条直边，再补齐转折处。",
+    "regionHint": "先看「字母 O」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 6.25,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 5.25,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 5.25,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 8.25,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 6.25,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 7.25,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 3.75,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-16",
+    "index": 499,
+    "title": "字母 P",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 4,
+    "description": "字母剪影里的斜边大多来自三角形的斜边，先把两块大三角形安顿好，其余就顺了。",
+    "regionHint": "先看「字母 P」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.499957,
+        "y": 5.04285,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.499957,
+        "y": 7.87135,
+        "rotation": 135,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.499957,
+        "y": 2.21445,
+        "rotation": 225,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.914257,
+        "y": 4.21445,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.914257,
+        "y": 5.21445,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.914257,
+        "y": 3.21445,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.792857,
+        "y": 3.62865,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-17",
+    "index": 500,
+    "title": "字母 Q",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 4,
+    "description": "经典七巧板英文字母剪影：沿直线与 45° 斜边找到笔画的两端，先放下最大的三角形。",
+    "regionHint": "先看「字母 Q」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.82845,
+        "y": 3.75,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10.58575,
+        "y": 5.75,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.82845,
+        "y": 4.75,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.99995,
+        "y": 7.1642,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.99995,
+        "y": 6.1642,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.17155,
+        "y": 4.3358,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.41425,
+        "y": 6.4571,
+        "rotation": 135,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-18",
+    "index": 501,
+    "title": "字母 R",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 4,
+    "description": "英文字母的七巧板造型：注意字母中的直角与缺口，从最宽的横笔或竖笔开始拼。",
+    "regionHint": "先看「字母 R」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.186397,
+        "y": 4.421593,
+        "rotation": 135,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10.186397,
+        "y": 7.249993,
+        "rotation": 135,
+        "flipped": true,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 9.772097,
+        "y": 4.835793,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.106597,
+        "y": 6.957093,
+        "rotation": 225,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.520797,
+        "y": 6.957093,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.772097,
+        "y": 3.835793,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.399497,
+        "y": 5.542893,
+        "rotation": 45,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-19",
+    "index": 502,
+    "title": "字母 S",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 4,
+    "description": "这个字母由七块板围出笔画与留白，先定好最长的一条直边，再补齐转折处。",
+    "regionHint": "先看「字母 S」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.778597,
+        "y": 5.04295,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.707097,
+        "y": 7.87135,
+        "rotation": 315,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.192797,
+        "y": 3.62865,
+        "rotation": 315,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.121297,
+        "y": 6.45715,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10.585797,
+        "y": 7.99265,
+        "rotation": 135,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.292897,
+        "y": 8.28555,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.778597,
+        "y": 4.33575,
+        "rotation": 45,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-20",
+    "index": 503,
+    "title": "字母 T",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 4,
+    "description": "字母剪影里的斜边大多来自三角形的斜边，先把两块大三角形安顿好，其余就顺了。",
+    "regionHint": "先看「字母 T」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.4142,
+        "y": 4.335754,
+        "rotation": 225,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10.5858,
+        "y": 4.335754,
+        "rotation": 135,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 4.335754,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11.9182,
+        "y": 6.457054,
+        "rotation": 315,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.9182,
+        "y": 5.042854,
+        "rotation": 135,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.9182,
+        "y": 7.871354,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.9182,
+        "y": 5.749954,
+        "rotation": 135,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-21",
+    "index": 504,
+    "title": "字母 U",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 4,
+    "description": "经典七巧板英文字母剪影：沿直线与 45° 斜边找到笔画的两端，先放下最大的三角形。",
+    "regionHint": "先看「字母 U」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.6714,
+        "y": 4.335793,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.3286,
+        "y": 4.335793,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.068,
+        "y": 7.749993,
+        "rotation": 225,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.6215,
+        "y": 7.042893,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.3785,
+        "y": 5.628693,
+        "rotation": 315,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.3785,
+        "y": 7.042893,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.6215,
+        "y": 6.335793,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-22",
+    "index": 505,
+    "title": "字母 V",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "英文字母的七巧板造型：注意字母中的直角与缺口，从最宽的横笔或竖笔开始拼。",
+    "regionHint": "先看「字母 V」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 6.835793,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 8.5858,
+        "y": 5.421593,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5858,
+        "y": 6.835793,
+        "rotation": 315,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14.4142,
+        "y": 6.249993,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.4142,
+        "y": 6.249993,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.4142,
+        "y": 7.249993,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14.9142,
+        "y": 4.749993,
+        "rotation": 270,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-23",
+    "index": 506,
+    "title": "字母 W",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "这个字母由七块板围出笔画与留白，先定好最长的一条直边，再补齐转折处。",
+    "regionHint": "先看「字母 W」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 7.75,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 7.5,
+        "y": 5.75,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 15.5,
+        "y": 5.75,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9.5,
+        "y": 6.75,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 5.75,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 6.75,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 9,
+        "y": 7.25,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-24",
+    "index": 507,
+    "title": "字母 X",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "字母剪影里的斜边大多来自三角形的斜边，先把两块大三角形安顿好，其余就顺了。",
+    "regionHint": "先看「字母 X」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.207104,
+        "y": 6.249997,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13.207104,
+        "y": 5.249997,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.207104,
+        "y": 7.249997,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.207104,
+        "y": 5.249997,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.207104,
+        "y": 7.249997,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 9.500004,
+        "y": 7.542897,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 9.707104,
+        "y": 4.749997,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-25",
+    "index": 508,
+    "title": "字母 Y",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "经典七巧板英文字母剪影：沿直线与 45° 斜边找到笔画的两端，先放下最大的三角形。",
+    "regionHint": "先看「字母 Y」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 4.835793,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 7.664193,
+        "rotation": 135,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.9142,
+        "y": 7.249993,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14.9142,
+        "y": 4.249993,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10.0858,
+        "y": 3.421593,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.9142,
+        "y": 5.249993,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5858,
+        "y": 3.921593,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-26",
+    "index": 509,
+    "title": "字母 Z",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "英文字母的七巧板造型：注意字母中的直角与缺口，从最宽的横笔或竖笔开始拼。",
+    "regionHint": "先看「字母 Z」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.074204,
+        "y": 4.504207,
+        "rotation": 135,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.582604,
+        "y": 5.995807,
+        "rotation": 315,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14.168404,
+        "y": 7.410007,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9.538704,
+        "y": 3.797107,
+        "rotation": 315,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.168404,
+        "y": 7.410007,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.952904,
+        "y": 3.797107,
+        "rotation": 45,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.668404,
+        "y": 7.910007,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-27",
+    "index": 510,
+    "title": "餐具 01",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "经典七巧板器皿剪影：杯口、杯身与底座往往沿竖直中线对称，先找那条对称轴。",
+    "regionHint": "先看「餐具 01」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-28",
+    "index": 511,
+    "title": "餐具 02",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "高脚杯与碗盏的七巧板造型：先确定杯口或碗口的水平直边，再向下拼出杯座。",
+    "regionHint": "先看「餐具 02」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-29",
+    "index": 512,
+    "title": "餐具 03",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "这件器皿由七块板拼出，注意上宽下窄的梯形与尖角，大三角形通常藏在杯身里。",
+    "regionHint": "先看「餐具 03」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-30",
+    "index": 513,
+    "title": "餐具 04",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "七巧板经典餐具剪影：观察收腰与外扩的转折，从中间最窄处向两端展开。",
+    "regionHint": "先看「餐具 04」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-31",
+    "index": 514,
+    "title": "餐具 05",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "经典七巧板器皿剪影：杯口、杯身与底座往往沿竖直中线对称，先找那条对称轴。",
+    "regionHint": "先看「餐具 05」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-32",
+    "index": 515,
+    "title": "餐具 06",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "高脚杯与碗盏的七巧板造型：先确定杯口或碗口的水平直边，再向下拼出杯座。",
+    "regionHint": "先看「餐具 06」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-33",
+    "index": 516,
+    "title": "餐具 07",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "这件器皿由七块板拼出，注意上宽下窄的梯形与尖角，大三角形通常藏在杯身里。",
+    "regionHint": "先看「餐具 07」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 15,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-34",
+    "index": 517,
+    "title": "餐具 08",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "七巧板经典餐具剪影：观察收腰与外扩的转折，从中间最窄处向两端展开。",
+    "regionHint": "先看「餐具 08」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-35",
+    "index": 518,
+    "title": "餐具 09",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "经典七巧板器皿剪影：杯口、杯身与底座往往沿竖直中线对称，先找那条对称轴。",
+    "regionHint": "先看「餐具 09」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 3,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-36",
+    "index": 519,
+    "title": "餐具 10",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "高脚杯与碗盏的七巧板造型：先确定杯口或碗口的水平直边，再向下拼出杯座。",
+    "regionHint": "先看「餐具 10」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 14,
+        "y": 5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-37",
+    "index": 520,
+    "title": "餐具 11",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "这件器皿由七块板拼出，注意上宽下窄的梯形与尖角，大三角形通常藏在杯身里。",
+    "regionHint": "先看「餐具 11」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 16,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 15,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-38",
+    "index": 521,
+    "title": "餐具 12",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "七巧板经典餐具剪影：观察收腰与外扩的转折，从中间最窄处向两端展开。",
+    "regionHint": "先看「餐具 12」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 15,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-39",
+    "index": 522,
+    "title": "餐具 13",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "经典七巧板器皿剪影：杯口、杯身与底座往往沿竖直中线对称，先找那条对称轴。",
+    "regionHint": "先看「餐具 13」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 15,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 15,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-40",
+    "index": 523,
+    "title": "餐具 14",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "高脚杯与碗盏的七巧板造型：先确定杯口或碗口的水平直边，再向下拼出杯座。",
+    "regionHint": "先看「餐具 14」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-41",
+    "index": 524,
+    "title": "餐具 15",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "这件器皿由七块板拼出，注意上宽下窄的梯形与尖角，大三角形通常藏在杯身里。",
+    "regionHint": "先看「餐具 15」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-42",
+    "index": 525,
+    "title": "餐具 16",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "七巧板经典餐具剪影：观察收腰与外扩的转折，从中间最窄处向两端展开。",
+    "regionHint": "先看「餐具 16」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-43",
+    "index": 526,
+    "title": "餐具 17",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "经典七巧板器皿剪影：杯口、杯身与底座往往沿竖直中线对称，先找那条对称轴。",
+    "regionHint": "先看「餐具 17」最上方的轮廓，那里通常藏着中三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 9,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 9.5,
+        "y": 5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 7,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-44",
+    "index": 527,
+    "title": "餐具 18",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "高脚杯与碗盏的七巧板造型：先确定杯口或碗口的水平直边，再向下拼出杯座。",
+    "regionHint": "先看「餐具 18」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 6,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-45",
+    "index": 528,
+    "title": "餐具 19",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "这件器皿由七块板拼出，注意上宽下窄的梯形与尖角，大三角形通常藏在杯身里。",
+    "regionHint": "先看「餐具 19」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-46",
+    "index": 529,
+    "title": "餐具 20",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "七巧板经典餐具剪影：观察收腰与外扩的转折，从中间最窄处向两端展开。",
+    "regionHint": "先看「餐具 20」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-47",
+    "index": 530,
+    "title": "餐具 21",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "经典七巧板器皿剪影：杯口、杯身与底座往往沿竖直中线对称，先找那条对称轴。",
+    "regionHint": "先看「餐具 21」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-48",
+    "index": 531,
+    "title": "餐具 22",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "高脚杯与碗盏的七巧板造型：先确定杯口或碗口的水平直边，再向下拼出杯座。",
+    "regionHint": "先看「餐具 22」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 7.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-49",
+    "index": 532,
+    "title": "餐具 23",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "这件器皿由七块板拼出，注意上宽下窄的梯形与尖角，大三角形通常藏在杯身里。",
+    "regionHint": "先看「餐具 23」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-50",
+    "index": 533,
+    "title": "餐具 24",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "七巧板经典餐具剪影：观察收腰与外扩的转折，从中间最窄处向两端展开。",
+    "regionHint": "先看「餐具 24」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 8,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-51",
+    "index": 534,
+    "title": "餐具 25",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "经典七巧板器皿剪影：杯口、杯身与底座往往沿竖直中线对称，先找那条对称轴。",
+    "regionHint": "先看「餐具 25」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 14.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 10.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 9.5,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-52",
+    "index": 535,
+    "title": "餐具 26",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "高脚杯与碗盏的七巧板造型：先确定杯口或碗口的水平直边，再向下拼出杯座。",
+    "regionHint": "先看「餐具 26」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-53",
+    "index": 536,
+    "title": "餐具 27",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "这件器皿由七块板拼出，注意上宽下窄的梯形与尖角，大三角形通常藏在杯身里。",
+    "regionHint": "先看「餐具 27」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-54",
+    "index": 537,
+    "title": "餐具 28",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "七巧板经典餐具剪影：观察收腰与外扩的转折，从中间最窄处向两端展开。",
+    "regionHint": "先看「餐具 28」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-55",
+    "index": 538,
+    "title": "餐具 29",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "经典七巧板器皿剪影：杯口、杯身与底座往往沿竖直中线对称，先找那条对称轴。",
+    "regionHint": "先看「餐具 29」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-56",
+    "index": 539,
+    "title": "餐具 30",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "高脚杯与碗盏的七巧板造型：先确定杯口或碗口的水平直边，再向下拼出杯座。",
+    "regionHint": "先看「餐具 30」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-57",
+    "index": 540,
+    "title": "餐具 31",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "这件器皿由七块板拼出，注意上宽下窄的梯形与尖角，大三角形通常藏在杯身里。",
+    "regionHint": "先看「餐具 31」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13,
+        "y": 5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 3.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-58",
+    "index": 541,
+    "title": "餐具 32",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "七巧板经典餐具剪影：观察收腰与外扩的转折，从中间最窄处向两端展开。",
+    "regionHint": "先看「餐具 32」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 13,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-59",
+    "index": 542,
+    "title": "餐具 33",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "经典七巧板器皿剪影：杯口、杯身与底座往往沿竖直中线对称，先找那条对称轴。",
+    "regionHint": "先看「餐具 33」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 10,
+        "y": 8,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-60",
+    "index": 543,
+    "title": "餐具 34",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "高脚杯与碗盏的七巧板造型：先确定杯口或碗口的水平直边，再向下拼出杯座。",
+    "regionHint": "先看「餐具 34」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 15,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-61",
+    "index": 544,
+    "title": "餐具 35",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "这件器皿由七块板拼出，注意上宽下窄的梯形与尖角，大三角形通常藏在杯身里。",
+    "regionHint": "先看「餐具 35」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-62",
+    "index": 545,
+    "title": "餐具 36",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "七巧板经典餐具剪影：观察收腰与外扩的转折，从中间最窄处向两端展开。",
+    "regionHint": "先看「餐具 36」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 10.5,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-63",
+    "index": 546,
+    "title": "餐具 37",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "经典七巧板器皿剪影：杯口、杯身与底座往往沿竖直中线对称，先找那条对称轴。",
+    "regionHint": "先看「餐具 37」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-64",
+    "index": 547,
+    "title": "餐具 38",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "高脚杯与碗盏的七巧板造型：先确定杯口或碗口的水平直边，再向下拼出杯座。",
+    "regionHint": "先看「餐具 38」最上方的轮廓，那里通常藏着小三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 14.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10.5,
+        "y": 6,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 10,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-65",
+    "index": 548,
+    "title": "餐具 39",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "这件器皿由七块板拼出，注意上宽下窄的梯形与尖角，大三角形通常藏在杯身里。",
+    "regionHint": "先看「餐具 39」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10.5,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-66",
+    "index": 549,
+    "title": "餐具 40",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "七巧板经典餐具剪影：观察收腰与外扩的转折，从中间最窄处向两端展开。",
+    "regionHint": "先看「餐具 40」最上方的轮廓，那里通常藏着正方形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-67",
+    "index": 550,
+    "title": "餐具 41",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "经典七巧板器皿剪影：杯口、杯身与底座往往沿竖直中线对称，先找那条对称轴。",
+    "regionHint": "先看「餐具 41」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 7,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 14,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 14,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 5.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#B18CE8"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-68",
+    "index": 551,
+    "title": "餐具 42",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "高脚杯与碗盏的七巧板造型：先确定杯口或碗口的水平直边，再向下拼出杯座。",
+    "regionHint": "先看「餐具 42」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 6.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-69",
+    "index": 552,
+    "title": "餐具 43",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "这件器皿由七块板拼出，注意上宽下窄的梯形与尖角，大三角形通常藏在杯身里。",
+    "regionHint": "先看「餐具 43」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 8,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 9,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 11,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 10,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 2.5,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-70",
+    "index": 553,
+    "title": "餐具 44",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "七巧板经典餐具剪影：观察收腰与外扩的转折，从中间最窄处向两端展开。",
+    "regionHint": "先看「餐具 44」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 11,
+        "y": 4,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 3,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 2,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 9.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 6,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-71",
+    "index": 554,
+    "title": "餐具 45",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "经典七巧板器皿剪影：杯口、杯身与底座往往沿竖直中线对称，先找那条对称轴。",
+    "regionHint": "先看「餐具 45」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 9.5,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12.5,
+        "y": 6.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 13.5,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12,
+        "y": 8,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 7.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 12.5,
+        "y": 5.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-72",
+    "index": 555,
+    "title": "餐具 46",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "高脚杯与碗盏的七巧板造型：先确定杯口或碗口的水平直边，再向下拼出杯座。",
+    "regionHint": "先看「餐具 46」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 4.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 14,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 2.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 11,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 12,
+        "y": 8.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-73",
+    "index": 556,
+    "title": "餐具 47",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "这件器皿由七块板拼出，注意上宽下窄的梯形与尖角，大三角形通常藏在杯身里。",
+    "regionHint": "先看「餐具 47」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 12.5,
+        "y": 8,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6.5,
+        "rotation": 180,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 5.5,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 11,
+        "y": 7.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 12,
+        "y": 6.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 5.5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-74",
+    "index": 557,
+    "title": "餐具 48",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 2,
+    "description": "七巧板经典餐具剪影：观察收腰与外扩的转折，从中间最窄处向两端展开。",
+    "regionHint": "先看「餐具 48」最上方的轮廓，那里通常藏着平行四边形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 90,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 12,
+        "y": 9,
+        "rotation": 180,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 10,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 7,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 11.5,
+        "y": 4.5,
+        "rotation": 90,
+        "flipped": false,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "sym-75",
+    "index": 558,
+    "title": "餐具 49",
+    "chapterId": "symbols",
+    "category": "字母器皿",
+    "difficulty": 3,
+    "description": "经典七巧板器皿剪影：杯口、杯身与底座往往沿竖直中线对称，先找那条对称轴。",
+    "regionHint": "先看「餐具 49」最上方的轮廓，那里通常藏着大三角形；把它的斜边对准剪影的斜边，剩下的位置就顺了。",
+    "solution": [
+      {
+        "id": "L1",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 3,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#5B8DEF"
+      },
+      {
+        "id": "Q1",
+        "type": "square",
+        "x": 12,
+        "y": 5,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8A4E"
+      },
+      {
+        "id": "S1",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 4,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#F4CF4B"
+      },
+      {
+        "id": "L2",
+        "type": "large_triangle",
+        "x": 11,
+        "y": 7,
+        "rotation": 270,
+        "flipped": false,
+        "color": "#B18CE8"
+      },
+      {
+        "id": "S2",
+        "type": "small_triangle",
+        "x": 13,
+        "y": 6,
+        "rotation": 0,
+        "flipped": false,
+        "color": "#EF8FB4"
+      },
+      {
+        "id": "M1",
+        "type": "medium_triangle",
+        "x": 10,
+        "y": 6,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#5DBB80"
+      },
+      {
+        "id": "P1",
+        "type": "parallelogram",
+        "x": 13.5,
+        "y": 3.5,
+        "rotation": 0,
+        "flipped": true,
+        "color": "#7EA9F6"
+      }
+    ],
+    "rules": {
+      "useAllPieces": true,
+      "allowFlip": true,
+      "allowHints": true
+    },
+    "source": "classic",
+    "author": "七巧世界编辑部"
+  },
+  {
+    "id": "cre-01",
+    "index": 559,
     "title": "抽象构成 01",
     "chapterId": "creative",
     "category": "创意",
@@ -39761,7 +45922,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-02",
-    "index": 485,
+    "index": 560,
     "title": "抽象构成 02",
     "chapterId": "creative",
     "category": "创意",
@@ -39843,7 +46004,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-03",
-    "index": 486,
+    "index": 561,
     "title": "抽象构成 03",
     "chapterId": "creative",
     "category": "创意",
@@ -39925,7 +46086,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-04",
-    "index": 487,
+    "index": 562,
     "title": "抽象构成 04",
     "chapterId": "creative",
     "category": "创意",
@@ -40007,7 +46168,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-05",
-    "index": 488,
+    "index": 563,
     "title": "抽象构成 05",
     "chapterId": "creative",
     "category": "创意",
@@ -40089,7 +46250,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-06",
-    "index": 489,
+    "index": 564,
     "title": "抽象构成 06",
     "chapterId": "creative",
     "category": "创意",
@@ -40171,7 +46332,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-07",
-    "index": 490,
+    "index": 565,
     "title": "抽象构成 07",
     "chapterId": "creative",
     "category": "创意",
@@ -40253,7 +46414,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-08",
-    "index": 491,
+    "index": 566,
     "title": "抽象构成 08",
     "chapterId": "creative",
     "category": "创意",
@@ -40335,7 +46496,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-09",
-    "index": 492,
+    "index": 567,
     "title": "抽象构成 09",
     "chapterId": "creative",
     "category": "创意",
@@ -40417,7 +46578,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-10",
-    "index": 493,
+    "index": 568,
     "title": "抽象构成 10",
     "chapterId": "creative",
     "category": "创意",
@@ -40499,7 +46660,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-11",
-    "index": 494,
+    "index": 569,
     "title": "抽象构成 11",
     "chapterId": "creative",
     "category": "创意",
@@ -40581,7 +46742,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-12",
-    "index": 495,
+    "index": 570,
     "title": "抽象构成 12",
     "chapterId": "creative",
     "category": "创意",
@@ -40663,7 +46824,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-13",
-    "index": 496,
+    "index": 571,
     "title": "抽象构成 13",
     "chapterId": "creative",
     "category": "创意",
@@ -40745,7 +46906,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-14",
-    "index": 497,
+    "index": 572,
     "title": "抽象构成 14",
     "chapterId": "creative",
     "category": "创意",
@@ -40827,7 +46988,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-15",
-    "index": 498,
+    "index": 573,
     "title": "抽象构成 15",
     "chapterId": "creative",
     "category": "创意",
@@ -40909,7 +47070,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-16",
-    "index": 499,
+    "index": 574,
     "title": "抽象构成 16",
     "chapterId": "creative",
     "category": "创意",
@@ -40991,7 +47152,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-17",
-    "index": 500,
+    "index": 575,
     "title": "抽象构成 17",
     "chapterId": "creative",
     "category": "创意",
@@ -41073,7 +47234,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-18",
-    "index": 501,
+    "index": 576,
     "title": "抽象构成 18",
     "chapterId": "creative",
     "category": "创意",
@@ -41155,7 +47316,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-19",
-    "index": 502,
+    "index": 577,
     "title": "抽象构成 19",
     "chapterId": "creative",
     "category": "创意",
@@ -41237,7 +47398,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-20",
-    "index": 503,
+    "index": 578,
     "title": "抽象构成 20",
     "chapterId": "creative",
     "category": "创意",
@@ -41319,7 +47480,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-21",
-    "index": 504,
+    "index": 579,
     "title": "抽象构成 21",
     "chapterId": "creative",
     "category": "创意",
@@ -41401,7 +47562,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-22",
-    "index": 505,
+    "index": 580,
     "title": "抽象构成 22",
     "chapterId": "creative",
     "category": "创意",
@@ -41483,7 +47644,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-23",
-    "index": 506,
+    "index": 581,
     "title": "抽象构成 23",
     "chapterId": "creative",
     "category": "创意",
@@ -41565,7 +47726,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-24",
-    "index": 507,
+    "index": 582,
     "title": "抽象构成 24",
     "chapterId": "creative",
     "category": "创意",
@@ -41647,7 +47808,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-25",
-    "index": 508,
+    "index": 583,
     "title": "抽象构成 25",
     "chapterId": "creative",
     "category": "创意",
@@ -41729,7 +47890,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-26",
-    "index": 509,
+    "index": 584,
     "title": "抽象构成 26",
     "chapterId": "creative",
     "category": "创意",
@@ -41811,7 +47972,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-27",
-    "index": 510,
+    "index": 585,
     "title": "抽象构成 27",
     "chapterId": "creative",
     "category": "创意",
@@ -41893,7 +48054,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-28",
-    "index": 511,
+    "index": 586,
     "title": "抽象构成 28",
     "chapterId": "creative",
     "category": "创意",
@@ -41975,7 +48136,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-29",
-    "index": 512,
+    "index": 587,
     "title": "抽象构成 29",
     "chapterId": "creative",
     "category": "创意",
@@ -42057,7 +48218,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-30",
-    "index": 513,
+    "index": 588,
     "title": "抽象构成 30",
     "chapterId": "creative",
     "category": "创意",
@@ -42139,7 +48300,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-31",
-    "index": 514,
+    "index": 589,
     "title": "抽象构成 31",
     "chapterId": "creative",
     "category": "创意",
@@ -42221,7 +48382,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-32",
-    "index": 515,
+    "index": 590,
     "title": "抽象构成 32",
     "chapterId": "creative",
     "category": "创意",
@@ -42303,7 +48464,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-33",
-    "index": 516,
+    "index": 591,
     "title": "抽象构成 33",
     "chapterId": "creative",
     "category": "创意",
@@ -42385,7 +48546,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-34",
-    "index": 517,
+    "index": 592,
     "title": "抽象构成 34",
     "chapterId": "creative",
     "category": "创意",
@@ -42467,7 +48628,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-35",
-    "index": 518,
+    "index": 593,
     "title": "抽象构成 35",
     "chapterId": "creative",
     "category": "创意",
@@ -42549,7 +48710,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-36",
-    "index": 519,
+    "index": 594,
     "title": "抽象构成 36",
     "chapterId": "creative",
     "category": "创意",
@@ -42631,7 +48792,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-37",
-    "index": 520,
+    "index": 595,
     "title": "抽象构成 37",
     "chapterId": "creative",
     "category": "创意",
@@ -42713,7 +48874,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-38",
-    "index": 521,
+    "index": 596,
     "title": "抽象构成 38",
     "chapterId": "creative",
     "category": "创意",
@@ -42795,7 +48956,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-39",
-    "index": 522,
+    "index": 597,
     "title": "抽象构成 39",
     "chapterId": "creative",
     "category": "创意",
@@ -42877,7 +49038,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-40",
-    "index": 523,
+    "index": 598,
     "title": "抽象构成 40",
     "chapterId": "creative",
     "category": "创意",
@@ -42959,7 +49120,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-41",
-    "index": 524,
+    "index": 599,
     "title": "抽象构成 41",
     "chapterId": "creative",
     "category": "创意",
@@ -43041,7 +49202,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-42",
-    "index": 525,
+    "index": 600,
     "title": "抽象构成 42",
     "chapterId": "creative",
     "category": "创意",
@@ -43123,7 +49284,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-43",
-    "index": 526,
+    "index": 601,
     "title": "抽象构成 43",
     "chapterId": "creative",
     "category": "创意",
@@ -43205,7 +49366,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-44",
-    "index": 527,
+    "index": 602,
     "title": "抽象构成 44",
     "chapterId": "creative",
     "category": "创意",
@@ -43287,7 +49448,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-45",
-    "index": 528,
+    "index": 603,
     "title": "抽象构成 45",
     "chapterId": "creative",
     "category": "创意",
@@ -43369,7 +49530,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-46",
-    "index": 529,
+    "index": 604,
     "title": "抽象构成 46",
     "chapterId": "creative",
     "category": "创意",
@@ -43451,7 +49612,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-47",
-    "index": 530,
+    "index": 605,
     "title": "抽象构成 47",
     "chapterId": "creative",
     "category": "创意",
@@ -43533,7 +49694,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-48",
-    "index": 531,
+    "index": 606,
     "title": "抽象构成 48",
     "chapterId": "creative",
     "category": "创意",
@@ -43615,7 +49776,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-49",
-    "index": 532,
+    "index": 607,
     "title": "抽象构成 49",
     "chapterId": "creative",
     "category": "创意",
@@ -43697,7 +49858,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-50",
-    "index": 533,
+    "index": 608,
     "title": "抽象构成 50",
     "chapterId": "creative",
     "category": "创意",
@@ -43779,7 +49940,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-51",
-    "index": 534,
+    "index": 609,
     "title": "抽象构成 51",
     "chapterId": "creative",
     "category": "创意",
@@ -43861,7 +50022,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-52",
-    "index": 535,
+    "index": 610,
     "title": "抽象构成 52",
     "chapterId": "creative",
     "category": "创意",
@@ -43943,7 +50104,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-53",
-    "index": 536,
+    "index": 611,
     "title": "抽象构成 53",
     "chapterId": "creative",
     "category": "创意",
@@ -44025,7 +50186,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-54",
-    "index": 537,
+    "index": 612,
     "title": "抽象构成 54",
     "chapterId": "creative",
     "category": "创意",
@@ -44107,7 +50268,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-55",
-    "index": 538,
+    "index": 613,
     "title": "抽象构成 55",
     "chapterId": "creative",
     "category": "创意",
@@ -44189,7 +50350,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-56",
-    "index": 539,
+    "index": 614,
     "title": "抽象构成 56",
     "chapterId": "creative",
     "category": "创意",
@@ -44271,7 +50432,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-57",
-    "index": 540,
+    "index": 615,
     "title": "抽象构成 57",
     "chapterId": "creative",
     "category": "创意",
@@ -44353,7 +50514,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-58",
-    "index": 541,
+    "index": 616,
     "title": "抽象构成 58",
     "chapterId": "creative",
     "category": "创意",
@@ -44435,7 +50596,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-59",
-    "index": 542,
+    "index": 617,
     "title": "抽象构成 59",
     "chapterId": "creative",
     "category": "创意",
@@ -44517,7 +50678,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-60",
-    "index": 543,
+    "index": 618,
     "title": "抽象构成 60",
     "chapterId": "creative",
     "category": "创意",
@@ -44599,7 +50760,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-61",
-    "index": 544,
+    "index": 619,
     "title": "抽象构成 61",
     "chapterId": "creative",
     "category": "创意",
@@ -44681,7 +50842,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-62",
-    "index": 545,
+    "index": 620,
     "title": "抽象构成 62",
     "chapterId": "creative",
     "category": "创意",
@@ -44763,7 +50924,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-63",
-    "index": 546,
+    "index": 621,
     "title": "抽象构成 63",
     "chapterId": "creative",
     "category": "创意",
@@ -44845,7 +51006,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-64",
-    "index": 547,
+    "index": 622,
     "title": "抽象构成 64",
     "chapterId": "creative",
     "category": "创意",
@@ -44927,7 +51088,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-65",
-    "index": 548,
+    "index": 623,
     "title": "抽象构成 65",
     "chapterId": "creative",
     "category": "创意",
@@ -45009,7 +51170,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-66",
-    "index": 549,
+    "index": 624,
     "title": "抽象构成 66",
     "chapterId": "creative",
     "category": "创意",
@@ -45091,7 +51252,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-67",
-    "index": 550,
+    "index": 625,
     "title": "抽象构成 67",
     "chapterId": "creative",
     "category": "创意",
@@ -45173,7 +51334,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-68",
-    "index": 551,
+    "index": 626,
     "title": "抽象构成 68",
     "chapterId": "creative",
     "category": "创意",
@@ -45255,7 +51416,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-69",
-    "index": 552,
+    "index": 627,
     "title": "抽象构成 69",
     "chapterId": "creative",
     "category": "创意",
@@ -45337,7 +51498,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-70",
-    "index": 553,
+    "index": 628,
     "title": "抽象构成 70",
     "chapterId": "creative",
     "category": "创意",
@@ -45419,7 +51580,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-71",
-    "index": 554,
+    "index": 629,
     "title": "抽象构成 71",
     "chapterId": "creative",
     "category": "创意",
@@ -45501,7 +51662,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-72",
-    "index": 555,
+    "index": 630,
     "title": "抽象构成 72",
     "chapterId": "creative",
     "category": "创意",
@@ -45583,7 +51744,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-73",
-    "index": 556,
+    "index": 631,
     "title": "抽象构成 73",
     "chapterId": "creative",
     "category": "创意",
@@ -45665,7 +51826,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-74",
-    "index": 557,
+    "index": 632,
     "title": "抽象构成 74",
     "chapterId": "creative",
     "category": "创意",
@@ -45747,7 +51908,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-75",
-    "index": 558,
+    "index": 633,
     "title": "抽象构成 75",
     "chapterId": "creative",
     "category": "创意",
@@ -45829,7 +51990,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-76",
-    "index": 559,
+    "index": 634,
     "title": "抽象构成 76",
     "chapterId": "creative",
     "category": "创意",
@@ -45911,7 +52072,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-77",
-    "index": 560,
+    "index": 635,
     "title": "抽象构成 77",
     "chapterId": "creative",
     "category": "创意",
@@ -45993,7 +52154,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-78",
-    "index": 561,
+    "index": 636,
     "title": "抽象构成 78",
     "chapterId": "creative",
     "category": "创意",
@@ -46075,7 +52236,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-79",
-    "index": 562,
+    "index": 637,
     "title": "抽象构成 79",
     "chapterId": "creative",
     "category": "创意",
@@ -46157,7 +52318,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-80",
-    "index": 563,
+    "index": 638,
     "title": "抽象构成 80",
     "chapterId": "creative",
     "category": "创意",
@@ -46239,7 +52400,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-81",
-    "index": 564,
+    "index": 639,
     "title": "抽象构成 81",
     "chapterId": "creative",
     "category": "创意",
@@ -46321,7 +52482,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-82",
-    "index": 565,
+    "index": 640,
     "title": "抽象构成 82",
     "chapterId": "creative",
     "category": "创意",
@@ -46403,7 +52564,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-83",
-    "index": 566,
+    "index": 641,
     "title": "抽象构成 83",
     "chapterId": "creative",
     "category": "创意",
@@ -46485,7 +52646,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-84",
-    "index": 567,
+    "index": 642,
     "title": "抽象构成 84",
     "chapterId": "creative",
     "category": "创意",
@@ -46567,7 +52728,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-85",
-    "index": 568,
+    "index": 643,
     "title": "抽象构成 85",
     "chapterId": "creative",
     "category": "创意",
@@ -46649,7 +52810,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-86",
-    "index": 569,
+    "index": 644,
     "title": "抽象构成 86",
     "chapterId": "creative",
     "category": "创意",
@@ -46731,7 +52892,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-87",
-    "index": 570,
+    "index": 645,
     "title": "抽象构成 87",
     "chapterId": "creative",
     "category": "创意",
@@ -46813,7 +52974,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-88",
-    "index": 571,
+    "index": 646,
     "title": "抽象构成 88",
     "chapterId": "creative",
     "category": "创意",
@@ -46895,7 +53056,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-89",
-    "index": 572,
+    "index": 647,
     "title": "抽象构成 89",
     "chapterId": "creative",
     "category": "创意",
@@ -46977,7 +53138,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-90",
-    "index": 573,
+    "index": 648,
     "title": "抽象构成 90",
     "chapterId": "creative",
     "category": "创意",
@@ -47059,7 +53220,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-91",
-    "index": 574,
+    "index": 649,
     "title": "抽象构成 91",
     "chapterId": "creative",
     "category": "创意",
@@ -47141,7 +53302,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-92",
-    "index": 575,
+    "index": 650,
     "title": "抽象构成 92",
     "chapterId": "creative",
     "category": "创意",
@@ -47223,7 +53384,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-93",
-    "index": 576,
+    "index": 651,
     "title": "抽象构成 93",
     "chapterId": "creative",
     "category": "创意",
@@ -47305,7 +53466,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-94",
-    "index": 577,
+    "index": 652,
     "title": "抽象构成 94",
     "chapterId": "creative",
     "category": "创意",
@@ -47387,7 +53548,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-95",
-    "index": 578,
+    "index": 653,
     "title": "抽象构成 95",
     "chapterId": "creative",
     "category": "创意",
@@ -47469,7 +53630,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-96",
-    "index": 579,
+    "index": 654,
     "title": "抽象构成 96",
     "chapterId": "creative",
     "category": "创意",
@@ -47551,7 +53712,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-97",
-    "index": 580,
+    "index": 655,
     "title": "抽象构成 97",
     "chapterId": "creative",
     "category": "创意",
@@ -47633,7 +53794,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-98",
-    "index": 581,
+    "index": 656,
     "title": "抽象构成 98",
     "chapterId": "creative",
     "category": "创意",
@@ -47715,7 +53876,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-99",
-    "index": 582,
+    "index": 657,
     "title": "抽象构成 99",
     "chapterId": "creative",
     "category": "创意",
@@ -47797,7 +53958,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-100",
-    "index": 583,
+    "index": 658,
     "title": "抽象构成 100",
     "chapterId": "creative",
     "category": "创意",
@@ -47879,7 +54040,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-101",
-    "index": 584,
+    "index": 659,
     "title": "抽象构成 101",
     "chapterId": "creative",
     "category": "创意",
@@ -47961,7 +54122,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-102",
-    "index": 585,
+    "index": 660,
     "title": "抽象构成 102",
     "chapterId": "creative",
     "category": "创意",
@@ -48043,7 +54204,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-103",
-    "index": 586,
+    "index": 661,
     "title": "抽象构成 103",
     "chapterId": "creative",
     "category": "创意",
@@ -48125,7 +54286,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-104",
-    "index": 587,
+    "index": 662,
     "title": "抽象构成 104",
     "chapterId": "creative",
     "category": "创意",
@@ -48207,7 +54368,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-105",
-    "index": 588,
+    "index": 663,
     "title": "抽象构成 105",
     "chapterId": "creative",
     "category": "创意",
@@ -48289,7 +54450,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-106",
-    "index": 589,
+    "index": 664,
     "title": "抽象构成 106",
     "chapterId": "creative",
     "category": "创意",
@@ -48371,7 +54532,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-107",
-    "index": 590,
+    "index": 665,
     "title": "抽象构成 107",
     "chapterId": "creative",
     "category": "创意",
@@ -48453,7 +54614,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-108",
-    "index": 591,
+    "index": 666,
     "title": "抽象构成 108",
     "chapterId": "creative",
     "category": "创意",
@@ -48535,7 +54696,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-109",
-    "index": 592,
+    "index": 667,
     "title": "抽象构成 109",
     "chapterId": "creative",
     "category": "创意",
@@ -48617,7 +54778,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-110",
-    "index": 593,
+    "index": 668,
     "title": "抽象构成 110",
     "chapterId": "creative",
     "category": "创意",
@@ -48699,7 +54860,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-111",
-    "index": 594,
+    "index": 669,
     "title": "抽象构成 111",
     "chapterId": "creative",
     "category": "创意",
@@ -48781,7 +54942,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-112",
-    "index": 595,
+    "index": 670,
     "title": "抽象构成 112",
     "chapterId": "creative",
     "category": "创意",
@@ -48863,7 +55024,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-113",
-    "index": 596,
+    "index": 671,
     "title": "抽象构成 113",
     "chapterId": "creative",
     "category": "创意",
@@ -48945,7 +55106,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-114",
-    "index": 597,
+    "index": 672,
     "title": "抽象构成 114",
     "chapterId": "creative",
     "category": "创意",
@@ -49027,7 +55188,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-115",
-    "index": 598,
+    "index": 673,
     "title": "抽象构成 115",
     "chapterId": "creative",
     "category": "创意",
@@ -49109,7 +55270,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-116",
-    "index": 599,
+    "index": 674,
     "title": "抽象构成 116",
     "chapterId": "creative",
     "category": "创意",
@@ -49191,7 +55352,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-117",
-    "index": 600,
+    "index": 675,
     "title": "抽象构成 117",
     "chapterId": "creative",
     "category": "创意",
@@ -49273,7 +55434,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-118",
-    "index": 601,
+    "index": 676,
     "title": "抽象构成 118",
     "chapterId": "creative",
     "category": "创意",
@@ -49355,7 +55516,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-119",
-    "index": 602,
+    "index": 677,
     "title": "抽象构成 119",
     "chapterId": "creative",
     "category": "创意",
@@ -49437,7 +55598,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-120",
-    "index": 603,
+    "index": 678,
     "title": "抽象构成 120",
     "chapterId": "creative",
     "category": "创意",
@@ -49519,7 +55680,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-121",
-    "index": 604,
+    "index": 679,
     "title": "抽象构成 121",
     "chapterId": "creative",
     "category": "创意",
@@ -49601,7 +55762,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-122",
-    "index": 605,
+    "index": 680,
     "title": "抽象构成 122",
     "chapterId": "creative",
     "category": "创意",
@@ -49683,7 +55844,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-123",
-    "index": 606,
+    "index": 681,
     "title": "抽象构成 123",
     "chapterId": "creative",
     "category": "创意",
@@ -49765,7 +55926,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-124",
-    "index": 607,
+    "index": 682,
     "title": "抽象构成 124",
     "chapterId": "creative",
     "category": "创意",
@@ -49847,7 +56008,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-125",
-    "index": 608,
+    "index": 683,
     "title": "抽象构成 125",
     "chapterId": "creative",
     "category": "创意",
@@ -49929,7 +56090,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-126",
-    "index": 609,
+    "index": 684,
     "title": "抽象构成 126",
     "chapterId": "creative",
     "category": "创意",
@@ -50011,7 +56172,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-127",
-    "index": 610,
+    "index": 685,
     "title": "抽象构成 127",
     "chapterId": "creative",
     "category": "创意",
@@ -50093,7 +56254,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-128",
-    "index": 611,
+    "index": 686,
     "title": "抽象构成 128",
     "chapterId": "creative",
     "category": "创意",
@@ -50175,7 +56336,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-129",
-    "index": 612,
+    "index": 687,
     "title": "抽象构成 129",
     "chapterId": "creative",
     "category": "创意",
@@ -50257,7 +56418,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-130",
-    "index": 613,
+    "index": 688,
     "title": "抽象构成 130",
     "chapterId": "creative",
     "category": "创意",
@@ -50339,7 +56500,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-131",
-    "index": 614,
+    "index": 689,
     "title": "抽象构成 131",
     "chapterId": "creative",
     "category": "创意",
@@ -50421,7 +56582,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-132",
-    "index": 615,
+    "index": 690,
     "title": "抽象构成 132",
     "chapterId": "creative",
     "category": "创意",
@@ -50503,7 +56664,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-133",
-    "index": 616,
+    "index": 691,
     "title": "抽象构成 133",
     "chapterId": "creative",
     "category": "创意",
@@ -50585,7 +56746,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-134",
-    "index": 617,
+    "index": 692,
     "title": "抽象构成 134",
     "chapterId": "creative",
     "category": "创意",
@@ -50667,7 +56828,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-135",
-    "index": 618,
+    "index": 693,
     "title": "抽象构成 135",
     "chapterId": "creative",
     "category": "创意",
@@ -50749,7 +56910,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-136",
-    "index": 619,
+    "index": 694,
     "title": "抽象构成 136",
     "chapterId": "creative",
     "category": "创意",
@@ -50831,7 +56992,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-137",
-    "index": 620,
+    "index": 695,
     "title": "抽象构成 137",
     "chapterId": "creative",
     "category": "创意",
@@ -50913,7 +57074,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-138",
-    "index": 621,
+    "index": 696,
     "title": "抽象构成 138",
     "chapterId": "creative",
     "category": "创意",
@@ -50995,7 +57156,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-139",
-    "index": 622,
+    "index": 697,
     "title": "抽象构成 139",
     "chapterId": "creative",
     "category": "创意",
@@ -51077,7 +57238,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-140",
-    "index": 623,
+    "index": 698,
     "title": "抽象构成 140",
     "chapterId": "creative",
     "category": "创意",
@@ -51159,7 +57320,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-141",
-    "index": 624,
+    "index": 699,
     "title": "抽象构成 141",
     "chapterId": "creative",
     "category": "创意",
@@ -51241,7 +57402,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-142",
-    "index": 625,
+    "index": 700,
     "title": "抽象构成 142",
     "chapterId": "creative",
     "category": "创意",
@@ -51323,7 +57484,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-143",
-    "index": 626,
+    "index": 701,
     "title": "抽象构成 143",
     "chapterId": "creative",
     "category": "创意",
@@ -51405,7 +57566,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-144",
-    "index": 627,
+    "index": 702,
     "title": "抽象构成 144",
     "chapterId": "creative",
     "category": "创意",
@@ -51487,7 +57648,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-145",
-    "index": 628,
+    "index": 703,
     "title": "抽象构成 145",
     "chapterId": "creative",
     "category": "创意",
@@ -51569,7 +57730,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-146",
-    "index": 629,
+    "index": 704,
     "title": "抽象构成 146",
     "chapterId": "creative",
     "category": "创意",
@@ -51651,7 +57812,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-147",
-    "index": 630,
+    "index": 705,
     "title": "抽象构成 147",
     "chapterId": "creative",
     "category": "创意",
@@ -51733,7 +57894,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-148",
-    "index": 631,
+    "index": 706,
     "title": "抽象构成 148",
     "chapterId": "creative",
     "category": "创意",
@@ -51815,7 +57976,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-149",
-    "index": 632,
+    "index": 707,
     "title": "抽象构成 149",
     "chapterId": "creative",
     "category": "创意",
@@ -51897,7 +58058,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-150",
-    "index": 633,
+    "index": 708,
     "title": "抽象构成 150",
     "chapterId": "creative",
     "category": "创意",
@@ -51979,7 +58140,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-151",
-    "index": 634,
+    "index": 709,
     "title": "抽象构成 151",
     "chapterId": "creative",
     "category": "创意",
@@ -52061,7 +58222,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-152",
-    "index": 635,
+    "index": 710,
     "title": "抽象构成 152",
     "chapterId": "creative",
     "category": "创意",
@@ -52143,7 +58304,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-153",
-    "index": 636,
+    "index": 711,
     "title": "抽象构成 153",
     "chapterId": "creative",
     "category": "创意",
@@ -52225,7 +58386,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-154",
-    "index": 637,
+    "index": 712,
     "title": "抽象构成 154",
     "chapterId": "creative",
     "category": "创意",
@@ -52307,7 +58468,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-155",
-    "index": 638,
+    "index": 713,
     "title": "抽象构成 155",
     "chapterId": "creative",
     "category": "创意",
@@ -52389,7 +58550,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-156",
-    "index": 639,
+    "index": 714,
     "title": "抽象构成 156",
     "chapterId": "creative",
     "category": "创意",
@@ -52471,7 +58632,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-157",
-    "index": 640,
+    "index": 715,
     "title": "抽象构成 157",
     "chapterId": "creative",
     "category": "创意",
@@ -52553,7 +58714,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-158",
-    "index": 641,
+    "index": 716,
     "title": "抽象构成 158",
     "chapterId": "creative",
     "category": "创意",
@@ -52635,7 +58796,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-159",
-    "index": 642,
+    "index": 717,
     "title": "抽象构成 159",
     "chapterId": "creative",
     "category": "创意",
@@ -52717,7 +58878,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-160",
-    "index": 643,
+    "index": 718,
     "title": "抽象构成 160",
     "chapterId": "creative",
     "category": "创意",
@@ -52799,7 +58960,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-161",
-    "index": 644,
+    "index": 719,
     "title": "抽象构成 161",
     "chapterId": "creative",
     "category": "创意",
@@ -52881,7 +59042,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-162",
-    "index": 645,
+    "index": 720,
     "title": "抽象构成 162",
     "chapterId": "creative",
     "category": "创意",
@@ -52963,7 +59124,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-163",
-    "index": 646,
+    "index": 721,
     "title": "抽象构成 163",
     "chapterId": "creative",
     "category": "创意",
@@ -53045,7 +59206,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-164",
-    "index": 647,
+    "index": 722,
     "title": "抽象构成 164",
     "chapterId": "creative",
     "category": "创意",
@@ -53127,7 +59288,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-165",
-    "index": 648,
+    "index": 723,
     "title": "抽象构成 165",
     "chapterId": "creative",
     "category": "创意",
@@ -53209,7 +59370,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-166",
-    "index": 649,
+    "index": 724,
     "title": "抽象构成 166",
     "chapterId": "creative",
     "category": "创意",
@@ -53291,7 +59452,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-167",
-    "index": 650,
+    "index": 725,
     "title": "抽象构成 167",
     "chapterId": "creative",
     "category": "创意",
@@ -53373,7 +59534,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-168",
-    "index": 651,
+    "index": 726,
     "title": "抽象构成 168",
     "chapterId": "creative",
     "category": "创意",
@@ -53455,7 +59616,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-169",
-    "index": 652,
+    "index": 727,
     "title": "抽象构成 169",
     "chapterId": "creative",
     "category": "创意",
@@ -53537,7 +59698,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-170",
-    "index": 653,
+    "index": 728,
     "title": "抽象构成 170",
     "chapterId": "creative",
     "category": "创意",
@@ -53619,7 +59780,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-171",
-    "index": 654,
+    "index": 729,
     "title": "抽象构成 171",
     "chapterId": "creative",
     "category": "创意",
@@ -53701,7 +59862,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-172",
-    "index": 655,
+    "index": 730,
     "title": "抽象构成 172",
     "chapterId": "creative",
     "category": "创意",
@@ -53783,7 +59944,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-173",
-    "index": 656,
+    "index": 731,
     "title": "抽象构成 173",
     "chapterId": "creative",
     "category": "创意",
@@ -53865,7 +60026,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-174",
-    "index": 657,
+    "index": 732,
     "title": "抽象构成 174",
     "chapterId": "creative",
     "category": "创意",
@@ -53947,7 +60108,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-175",
-    "index": 658,
+    "index": 733,
     "title": "抽象构成 175",
     "chapterId": "creative",
     "category": "创意",
@@ -54029,7 +60190,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-176",
-    "index": 659,
+    "index": 734,
     "title": "抽象构成 176",
     "chapterId": "creative",
     "category": "创意",
@@ -54111,7 +60272,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-177",
-    "index": 660,
+    "index": 735,
     "title": "抽象构成 177",
     "chapterId": "creative",
     "category": "创意",
@@ -54193,7 +60354,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-178",
-    "index": 661,
+    "index": 736,
     "title": "抽象构成 178",
     "chapterId": "creative",
     "category": "创意",
@@ -54275,7 +60436,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-179",
-    "index": 662,
+    "index": 737,
     "title": "抽象构成 179",
     "chapterId": "creative",
     "category": "创意",
@@ -54357,7 +60518,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-180",
-    "index": 663,
+    "index": 738,
     "title": "抽象构成 180",
     "chapterId": "creative",
     "category": "创意",
@@ -54439,7 +60600,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-181",
-    "index": 664,
+    "index": 739,
     "title": "抽象构成 181",
     "chapterId": "creative",
     "category": "创意",
@@ -54521,7 +60682,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-182",
-    "index": 665,
+    "index": 740,
     "title": "抽象构成 182",
     "chapterId": "creative",
     "category": "创意",
@@ -54603,7 +60764,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-183",
-    "index": 666,
+    "index": 741,
     "title": "抽象构成 183",
     "chapterId": "creative",
     "category": "创意",
@@ -54685,7 +60846,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-184",
-    "index": 667,
+    "index": 742,
     "title": "抽象构成 184",
     "chapterId": "creative",
     "category": "创意",
@@ -54767,7 +60928,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-185",
-    "index": 668,
+    "index": 743,
     "title": "抽象构成 185",
     "chapterId": "creative",
     "category": "创意",
@@ -54849,7 +61010,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-186",
-    "index": 669,
+    "index": 744,
     "title": "抽象构成 186",
     "chapterId": "creative",
     "category": "创意",
@@ -54931,7 +61092,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-187",
-    "index": 670,
+    "index": 745,
     "title": "抽象构成 187",
     "chapterId": "creative",
     "category": "创意",
@@ -55013,7 +61174,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-188",
-    "index": 671,
+    "index": 746,
     "title": "抽象构成 188",
     "chapterId": "creative",
     "category": "创意",
@@ -55095,7 +61256,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-189",
-    "index": 672,
+    "index": 747,
     "title": "抽象构成 189",
     "chapterId": "creative",
     "category": "创意",
@@ -55177,7 +61338,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-190",
-    "index": 673,
+    "index": 748,
     "title": "抽象构成 190",
     "chapterId": "creative",
     "category": "创意",
@@ -55259,7 +61420,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-191",
-    "index": 674,
+    "index": 749,
     "title": "抽象构成 191",
     "chapterId": "creative",
     "category": "创意",
@@ -55341,7 +61502,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-192",
-    "index": 675,
+    "index": 750,
     "title": "抽象构成 192",
     "chapterId": "creative",
     "category": "创意",
@@ -55423,7 +61584,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-193",
-    "index": 676,
+    "index": 751,
     "title": "抽象构成 193",
     "chapterId": "creative",
     "category": "创意",
@@ -55505,7 +61666,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-194",
-    "index": 677,
+    "index": 752,
     "title": "抽象构成 194",
     "chapterId": "creative",
     "category": "创意",
@@ -55587,7 +61748,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-195",
-    "index": 678,
+    "index": 753,
     "title": "抽象构成 195",
     "chapterId": "creative",
     "category": "创意",
@@ -55669,7 +61830,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-196",
-    "index": 679,
+    "index": 754,
     "title": "抽象构成 196",
     "chapterId": "creative",
     "category": "创意",
@@ -55751,7 +61912,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-197",
-    "index": 680,
+    "index": 755,
     "title": "抽象构成 197",
     "chapterId": "creative",
     "category": "创意",
@@ -55833,7 +61994,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-198",
-    "index": 681,
+    "index": 756,
     "title": "抽象构成 198",
     "chapterId": "creative",
     "category": "创意",
@@ -55915,7 +62076,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-199",
-    "index": 682,
+    "index": 757,
     "title": "抽象构成 199",
     "chapterId": "creative",
     "category": "创意",
@@ -55997,7 +62158,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-200",
-    "index": 683,
+    "index": 758,
     "title": "抽象构成 200",
     "chapterId": "creative",
     "category": "创意",
@@ -56079,7 +62240,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-201",
-    "index": 684,
+    "index": 759,
     "title": "抽象构成 201",
     "chapterId": "creative",
     "category": "创意",
@@ -56161,7 +62322,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-202",
-    "index": 685,
+    "index": 760,
     "title": "抽象构成 202",
     "chapterId": "creative",
     "category": "创意",
@@ -56243,7 +62404,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-203",
-    "index": 686,
+    "index": 761,
     "title": "抽象构成 203",
     "chapterId": "creative",
     "category": "创意",
@@ -56325,7 +62486,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-204",
-    "index": 687,
+    "index": 762,
     "title": "抽象构成 204",
     "chapterId": "creative",
     "category": "创意",
@@ -56407,7 +62568,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-205",
-    "index": 688,
+    "index": 763,
     "title": "抽象构成 205",
     "chapterId": "creative",
     "category": "创意",
@@ -56489,7 +62650,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-206",
-    "index": 689,
+    "index": 764,
     "title": "抽象构成 206",
     "chapterId": "creative",
     "category": "创意",
@@ -56571,7 +62732,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-207",
-    "index": 690,
+    "index": 765,
     "title": "抽象构成 207",
     "chapterId": "creative",
     "category": "创意",
@@ -56653,7 +62814,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-208",
-    "index": 691,
+    "index": 766,
     "title": "抽象构成 208",
     "chapterId": "creative",
     "category": "创意",
@@ -56735,7 +62896,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-209",
-    "index": 692,
+    "index": 767,
     "title": "抽象构成 209",
     "chapterId": "creative",
     "category": "创意",
@@ -56817,7 +62978,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-210",
-    "index": 693,
+    "index": 768,
     "title": "抽象构成 210",
     "chapterId": "creative",
     "category": "创意",
@@ -56899,7 +63060,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-211",
-    "index": 694,
+    "index": 769,
     "title": "抽象构成 211",
     "chapterId": "creative",
     "category": "创意",
@@ -56981,7 +63142,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-212",
-    "index": 695,
+    "index": 770,
     "title": "抽象构成 212",
     "chapterId": "creative",
     "category": "创意",
@@ -57063,7 +63224,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-213",
-    "index": 696,
+    "index": 771,
     "title": "抽象构成 213",
     "chapterId": "creative",
     "category": "创意",
@@ -57145,7 +63306,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-214",
-    "index": 697,
+    "index": 772,
     "title": "抽象构成 214",
     "chapterId": "creative",
     "category": "创意",
@@ -57227,7 +63388,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-215",
-    "index": 698,
+    "index": 773,
     "title": "抽象构成 215",
     "chapterId": "creative",
     "category": "创意",
@@ -57309,7 +63470,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-216",
-    "index": 699,
+    "index": 774,
     "title": "抽象构成 216",
     "chapterId": "creative",
     "category": "创意",
@@ -57391,7 +63552,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-217",
-    "index": 700,
+    "index": 775,
     "title": "抽象构成 217",
     "chapterId": "creative",
     "category": "创意",
@@ -57473,7 +63634,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-218",
-    "index": 701,
+    "index": 776,
     "title": "抽象构成 218",
     "chapterId": "creative",
     "category": "创意",
@@ -57555,7 +63716,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-219",
-    "index": 702,
+    "index": 777,
     "title": "抽象构成 219",
     "chapterId": "creative",
     "category": "创意",
@@ -57637,7 +63798,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-220",
-    "index": 703,
+    "index": 778,
     "title": "抽象构成 220",
     "chapterId": "creative",
     "category": "创意",
@@ -57719,7 +63880,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-221",
-    "index": 704,
+    "index": 779,
     "title": "抽象构成 221",
     "chapterId": "creative",
     "category": "创意",
@@ -57801,7 +63962,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-222",
-    "index": 705,
+    "index": 780,
     "title": "抽象构成 222",
     "chapterId": "creative",
     "category": "创意",
@@ -57883,7 +64044,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-223",
-    "index": 706,
+    "index": 781,
     "title": "抽象构成 223",
     "chapterId": "creative",
     "category": "创意",
@@ -57965,7 +64126,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-224",
-    "index": 707,
+    "index": 782,
     "title": "抽象构成 224",
     "chapterId": "creative",
     "category": "创意",
@@ -58047,7 +64208,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-225",
-    "index": 708,
+    "index": 783,
     "title": "抽象构成 225",
     "chapterId": "creative",
     "category": "创意",
@@ -58129,7 +64290,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-226",
-    "index": 709,
+    "index": 784,
     "title": "抽象构成 226",
     "chapterId": "creative",
     "category": "创意",
@@ -58211,7 +64372,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-227",
-    "index": 710,
+    "index": 785,
     "title": "抽象构成 227",
     "chapterId": "creative",
     "category": "创意",
@@ -58293,7 +64454,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-228",
-    "index": 711,
+    "index": 786,
     "title": "抽象构成 228",
     "chapterId": "creative",
     "category": "创意",
@@ -58375,7 +64536,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-229",
-    "index": 712,
+    "index": 787,
     "title": "抽象构成 229",
     "chapterId": "creative",
     "category": "创意",
@@ -58457,7 +64618,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-230",
-    "index": 713,
+    "index": 788,
     "title": "抽象构成 230",
     "chapterId": "creative",
     "category": "创意",
@@ -58539,7 +64700,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-231",
-    "index": 714,
+    "index": 789,
     "title": "抽象构成 231",
     "chapterId": "creative",
     "category": "创意",
@@ -58621,7 +64782,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-232",
-    "index": 715,
+    "index": 790,
     "title": "抽象构成 232",
     "chapterId": "creative",
     "category": "创意",
@@ -58703,7 +64864,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-233",
-    "index": 716,
+    "index": 791,
     "title": "抽象构成 233",
     "chapterId": "creative",
     "category": "创意",
@@ -58785,7 +64946,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-234",
-    "index": 717,
+    "index": 792,
     "title": "抽象构成 234",
     "chapterId": "creative",
     "category": "创意",
@@ -58867,7 +65028,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-235",
-    "index": 718,
+    "index": 793,
     "title": "抽象构成 235",
     "chapterId": "creative",
     "category": "创意",
@@ -58949,7 +65110,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-236",
-    "index": 719,
+    "index": 794,
     "title": "抽象构成 236",
     "chapterId": "creative",
     "category": "创意",
@@ -59031,7 +65192,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-237",
-    "index": 720,
+    "index": 795,
     "title": "抽象构成 237",
     "chapterId": "creative",
     "category": "创意",
@@ -59113,7 +65274,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-238",
-    "index": 721,
+    "index": 796,
     "title": "抽象构成 238",
     "chapterId": "creative",
     "category": "创意",
@@ -59195,7 +65356,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-239",
-    "index": 722,
+    "index": 797,
     "title": "抽象构成 239",
     "chapterId": "creative",
     "category": "创意",
@@ -59277,7 +65438,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-240",
-    "index": 723,
+    "index": 798,
     "title": "抽象构成 240",
     "chapterId": "creative",
     "category": "创意",
@@ -59359,7 +65520,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-241",
-    "index": 724,
+    "index": 799,
     "title": "抽象构成 241",
     "chapterId": "creative",
     "category": "创意",
@@ -59441,7 +65602,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-242",
-    "index": 725,
+    "index": 800,
     "title": "抽象构成 242",
     "chapterId": "creative",
     "category": "创意",
@@ -59523,7 +65684,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-243",
-    "index": 726,
+    "index": 801,
     "title": "抽象构成 243",
     "chapterId": "creative",
     "category": "创意",
@@ -59605,7 +65766,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-244",
-    "index": 727,
+    "index": 802,
     "title": "抽象构成 244",
     "chapterId": "creative",
     "category": "创意",
@@ -59687,7 +65848,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-245",
-    "index": 728,
+    "index": 803,
     "title": "抽象构成 245",
     "chapterId": "creative",
     "category": "创意",
@@ -59769,7 +65930,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-246",
-    "index": 729,
+    "index": 804,
     "title": "抽象构成 246",
     "chapterId": "creative",
     "category": "创意",
@@ -59851,7 +66012,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-247",
-    "index": 730,
+    "index": 805,
     "title": "抽象构成 247",
     "chapterId": "creative",
     "category": "创意",
@@ -59933,7 +66094,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-248",
-    "index": 731,
+    "index": 806,
     "title": "抽象构成 248",
     "chapterId": "creative",
     "category": "创意",
@@ -60015,7 +66176,7 @@ export const LEVELS: TangramLevel[] = [
   },
   {
     "id": "cre-249",
-    "index": 732,
+    "index": 807,
     "title": "抽象构成 249",
     "chapterId": "creative",
     "category": "创意",

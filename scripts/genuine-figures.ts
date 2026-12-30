@@ -31,7 +31,7 @@ const tri = (a: LatticePoint, b: LatticePoint, c: LatticePoint): LatticePoint[] 
 
 export interface GenuineFigure {
   title: string
-  chapter: 'geometry' | 'animals' | 'people' | 'transport' | 'architecture' | 'creative'
+  chapter: 'geometry' | 'animals' | 'people' | 'transport' | 'architecture' | 'creative' | 'symbols'
   description: string
   difficulty: 1 | 2 | 3 | 4 | 5
   /** 直接给出七块板的顶点（与 shapes 二选一） */

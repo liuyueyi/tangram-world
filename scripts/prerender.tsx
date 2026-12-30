@@ -27,6 +27,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..')
 const DIST = path.join(ROOT, 'dist')
 const TODAY = dateKey()
+const START_DATE = new Date()
 /** GitHub Pages 项目站点会设置 BASE_PATH=/<repo>/；Vercel 根路径为空 */
 const BASE_PATH = (process.env.BASE_PATH || '/').replace(/\/+$/, '')
 
@@ -67,6 +68,19 @@ function buildRoutes(locale: Locale): RouteDef[] {
   add('/profile', '0.2', 'monthly')
   add('/login', '0.2', 'monthly')
   add('/challenge', '0.2', 'monthly')
+  add('/editor', '0.1', 'monthly')
+  // 关卡覆盖（编辑页保存后写回 src/data/level-overrides.json）近期发生变更的关卡，lastmod 随之更新
+  const overrideFile = path.join(ROOT, 'src/data/level-overrides.json')
+  const overrideDate = fs.existsSync(overrideFile) ? fs.statSync(overrideFile).mtime : null
+  if (overrideDate && overrideDate > START_DATE) {
+    const modified = new Set(Object.keys(JSON.parse(fs.readFileSync(overrideFile, 'utf8')) as Record<string, unknown>))
+    const ymd = dateKey(overrideDate)
+    for (const level of LEVELS) {
+      if (!modified.has(level.id)) continue
+      const route = routes.find((r) => r.basePath === `/play/${level.id}`)
+      if (route) route.lastmod = ymd
+    }
+  }
   return routes
 }
 
@@ -231,7 +245,7 @@ ${getKeyFacts(locale)
 
 ## 主要页面
 
-- [玩七巧板](${absoluteUrl('/play')})：全部 ${LEVELS.length} 道七巧板关卡，六大主题章节，支持提示与三星评价。
+- [玩七巧板](${absoluteUrl('/play')})：全部 ${LEVELS.length} 道七巧板关卡，七大主题章节，支持提示与三星评价。
 - [七巧课堂](${absoluteUrl('/learn')})：七巧板的历史、七块板的组成、面积比例、旋转与翻转、经典构造与分龄教学建议。
 - [七巧板常见问题](${absoluteUrl('/learn')}#faq)：${FAQ_ITEMS.length} 个高频问题与直接回答（同时提供 FAQPage 结构化数据）。
 - [作品图鉴](${absoluteUrl('/gallery')})：${OFFICIAL_WORKS.length} 件官方精选七巧板作品，每件都可以一键发起挑战。
