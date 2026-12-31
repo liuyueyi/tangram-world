@@ -1,6 +1,6 @@
 # 七巧世界 · Android 端
 
-基于 Kotlin + Jetpack Compose 的七巧板剪影拼图游戏。与网页版共用同一套 732 关题库，界面按益智手游的思路重新设计：大按钮、低文案、强反馈，重点打磨「闯关地图 → 剪影拼接 → 星级结算」和「随机剪影连闯」。
+基于 Kotlin + Jetpack Compose 的七巧板剪影拼图游戏。与网页版共用同一套 807 关题库，界面按益智手游的思路重新设计：大按钮、低文案、强反馈，重点打磨「闯关地图 → 剪影拼接 → 星级结算」和「随机剪影连闯」。
 
 ## 功能
 
@@ -16,13 +16,13 @@
 | 剪影挑战 | 从不同章节随机抽 5 关连闯，累计用时越短越好；每关可点一次提示（罚时 +15 秒）；记录历史最佳 |
 | 自由创作 | 无目标剪影的 12×9 画布，**默认放大到 180%**，支持双指捏合缩放（70%~400%）、空白处单指平移、右下角 − / 百分比（点击复位）/ + 控件；缩放后拖动拼块依然跟手。点右上角 ✓ 生成剪影预览（七块板并集的深色剪影），可「保存并挑战 / 仅保存 / 继续修改」；未放齐七块或拼块重叠超过 0.05 会提示调整 |
 | 我的剪影 | 本地保存的自创剪影列表（SharedPreferences，JSON 持久化）：缩略图、标题、已挑战次数、一键挑战、删除（二次确认）；挑战时以作品并集为剪影、作品摆放为参考解，支持提示与三级星级，不写入主线进度，通关后累计挑战次数 |
-| 启动加载页 | 三段式启动：① 系统预览窗口（纸感底色 + 居中七巧板标志，Android 12+ 走系统 SplashScreen）；② 原生启动页 `SplashOverlay`（纯 View，首帧即显示：标志 + 标题 + 9 条中英双语七巧小知识每 4.2 秒轮播 + 加载指示）；③ 后台解析 732 关题库并初始化音效/作品存储，数据就绪且启动页展示满 1.6 秒、Compose 首页首帧上屏后淡出进入首页 |
-| 多语言 | 自动（默认，跟随系统：中文系统用中文，其余用英文）/ 中文 / English，设置弹窗内即时切换（`ProgressStore.lang` 持久化）：全部界面文案、章节名与 732 关关卡标题均中英双语（关卡数据含 `titleEn` / `te`） |
+| 启动加载页 | 三段式启动：① 系统预览窗口（纸感底色 + 居中七巧板标志，Android 12+ 走系统 SplashScreen）；② 原生启动页 `SplashOverlay`（纯 View，首帧即显示：标志 + 标题 + 9 条中英双语七巧小知识每 4.2 秒轮播 + 加载指示）；③ 后台解析 807 关题库并初始化音效/作品存储，数据就绪且启动页展示满 1.6 秒、Compose 首页首帧上屏后淡出进入首页 |
+| 多语言 | 自动（默认，跟随系统：中文系统用中文，其余用英文）/ 中文 / English，设置弹窗内即时切换（`ProgressStore.lang` 持久化）：全部界面文案、章节名与 807 关关卡标题均中英双语（关卡数据含 `titleEn` / `te`） |
 | 设置 | 语言（自动 / 中文 / English）、剩余提示次数、音效（ToneGenerator 合成短音）、震动、重置进度 |
 
 ## 关卡设计
 
-- **题库**：直接复用网页版 `src/data/levels.generated.ts` 的 732 关（几何 89 / 动物 187 / 人物 88 / 交通 48 / 建筑 71 / 创意 249）。
+- **题库**：直接复用网页版 `src/data/levels.generated.ts` 的 807 关（几何 89 / 动物 187 / 人物 88 / 交通 48 / 建筑 71 / 字母与餐具 75 / 创意 249）。
 - **导出**：`scripts/export-android-levels.ts` 把每关导出为 `android/app/src/main/assets/levels.json`（version 2，约 333 KB），包含：
   - 参考解槽位（7 块拼块的 `id / type / x / y / rotation / flipped`）；
   - 预计算好的剪影轮廓（MultiPolygon，环为扁平坐标数组，按奇偶规则填充，支持带孔洞剪影）；
@@ -36,7 +36,7 @@
   - `coverage ≥ 0.97`、`overlap ≤ 0.08`、`excess ≤ 0.16`，7 块全部上板，且**每一块落在剪影内的比例 ≥ 0.6**（`worstPieceInside`）；
   - 单块内占比用于拦截「六块拼好、最后一块丢在剪影外」的假通关：只缺一块小三角形时覆盖率仍有 0.9375，旧阈值（0.92）会误判成功，收紧后覆盖率与单块内占比双重拦截；
   - 另设参考解槽位快路径（每块落在同朝向槽位 0.35 单位内），保证正确解稳定通过；
-  - 与导出脚本的校验算法完全一致，732 关参考解全部通过（coverage 最低 1.000 / overlap 最高 0.048 / excess 最高 0.098 / 单块最低内占比 0.778）。
+  - 与导出脚本的校验算法完全一致，807 关参考解全部通过（coverage 最低 1.000 / overlap 最高 0.048 / excess 最高 0.098 / 单块最低内占比 0.778）。
 - **吸附引擎**（`engine/SnapEngine.kt`，移植自网页版 `src/engine/snapping.ts`）：
   1. 参考解槽位磁吸（同形状同朝向、阈值 0.75，自动避开已占用槽位）；
   2. 顶点-顶点 > 顶点-边 / 边-顶点（阈值 0.55，拼块间与剪影边都参与，带重叠检查）；
@@ -60,7 +60,7 @@ android/
 │   │   ├── sound/SoundFx.kt          # ToneGenerator 音效
 │   │   └── ui/                       # 首页 / 章节地图 / 关卡 / 挑战 / 自由创作 / 我的剪影 / 已拼列表 / 原生启动页 SplashOverlay + KnowledgeTips / 自绘画布（含 CanvasViewport 缩放视口）/ 通用组件
 │   └── res/                          # 主题（values / values-v31 系统 SplashScreen）、splash_window 预览窗口、splash_logo 矢量标志、中英字符串、七巧板自适应图标
-├── app/src/test/kotlin/.../EngineTest.kt   # 引擎、732 关回归、自由创作、多语言（含自动语言）、提示奖励、已拼摆放、画布视口与加载知识测试（21 项）
+├── app/src/test/kotlin/.../EngineTest.kt   # 引擎、807 关回归、自由创作、多语言（含自动语言）、提示奖励、已拼摆放、画布视口与加载知识测试（21 项）
 └── gradle / build.gradle.kts / settings.gradle.kts
 ```
 
@@ -107,7 +107,7 @@ cd android
 ./gradlew :app:assembleDebug          # 产物：app/build/outputs/apk/debug/app-debug.apk（约 14 MB）
 ./gradlew :app:assembleRelease        # 产物：app/build/outputs/apk/release/app-release.apk（R8 压缩，约 1.2 MB）
 ./gradlew :app:bundleRelease          # 产物：app/build/outputs/bundle/release/app-release.aab（上架用，必须有正式签名凭据）
-./gradlew :app:testDebugUnitTest      # 引擎与 732 关回归测试（21 项）
+./gradlew :app:testDebugUnitTest      # 引擎与 807 关回归测试（21 项）
 ./gradlew :app:installDebug           # 安装到已连接设备/模拟器
 ```
 

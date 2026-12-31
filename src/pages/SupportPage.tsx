@@ -15,7 +15,7 @@ const CONTENT = {
       {
         heading: '常见问题',
         body: [
-          'Android 版需要联网吗？不需要。应用不申请网络权限，732 道关卡、自由创作与剪影挑战全部可离线游玩，也不含广告与内购。',
+          'Android 版需要联网吗？不需要。应用不申请网络权限，807 道关卡、自由创作与剪影挑战全部可离线游玩，也不含广告与内购。',
           '关卡进度保存在哪里？Android 版只保存在本机；卸载应用、清除数据或在设置中「重置进度」会删除记录。Android 12 及以上可通过系统换机迁移把数据搬到新手机；网页版进度保存在当前浏览器的 localStorage 中，换浏览器或清除站点数据不会同步。',
           '提示次数用完了怎么办？初始 3 次，上限 9 次；首次通关按星级奖励（3 星 +2，其余 +1），重复通关不奖励。',
           '如何切换语言？在「设置 → 语言」中选择 自动 / 中文 / English，默认跟随系统语言，即时生效。',
@@ -58,7 +58,7 @@ const CONTENT = {
       {
         heading: 'Frequently asked questions',
         body: [
-          'Does the Android app need internet? No. It requests no internet permission; all 732 levels, Free Create, and Silhouette Rush work offline, with no ads or in-app purchases.',
+          'Does the Android app need internet? No. It requests no internet permission; all 807 levels, Free Create, and Silhouette Rush work offline, with no ads or in-app purchases.',
           'Where is my progress stored? On the Android app, only on your device. Uninstalling, clearing app data, or choosing "Reset Progress" in Settings deletes it. On Android 12+, system device-to-device migration can move it to a new phone. On the website, progress is stored in your browser localStorage and does not sync across browsers.',
           'What happens when I run out of hints? You start with 3 hints (maximum 9). First-time clears earn more based on stars (3 stars: +2, otherwise +1); repeat clears do not grant hints.',
           'How do I change the language? Open Settings → Language and pick Auto / 中文 / English. Auto follows your system language and applies immediately.',

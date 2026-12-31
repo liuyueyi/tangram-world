@@ -64,7 +64,7 @@ const featureSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1024" height=
     <text x="72" y="268" font-size="28" font-weight="700" fill="#4A5265">七块板，拼出无限可能</text>
     <text x="72" y="306" font-size="19" font-weight="500" fill="${COLORS.muted}">Seven pieces. Endless shapes.</text>
     <rect x="72" y="352" width="404" height="48" rx="24" fill="#FFFFFF" stroke="#E6E3DA" stroke-width="1.5" />
-    <text x="96" y="382" font-size="17" font-weight="700" fill="${COLORS.ink}">732 关离线畅玩  ·  自由创作  ·  无广告</text>
+    <text x="96" y="382" font-size="17" font-weight="700" fill="${COLORS.ink}">807 关离线畅玩  ·  自由创作  ·  无广告</text>
   </g>
 
   <g transform="translate(620 62) rotate(-7 170 170) scale(3.15)">

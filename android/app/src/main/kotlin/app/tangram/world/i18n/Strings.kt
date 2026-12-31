@@ -32,7 +32,7 @@ class Strings(val lang: AppLang) {
 
     fun t(zh: String, en: String): String = if (this.en) en else zh
 
-    /** 带占位符的文案：tf("{0} 关", "{0} levels", 732) */
+    /** 带占位符的文案：tf("{0} 关", "{0} levels", 807) */
     fun tf(zh: String, en: String, vararg args: Any): String {
         var out = if (this.en) en else zh
         args.forEachIndexed { i, a -> out = out.replace("{$i}", a.toString()) }

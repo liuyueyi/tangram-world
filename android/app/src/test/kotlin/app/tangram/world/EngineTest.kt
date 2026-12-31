@@ -37,8 +37,8 @@ class EngineTest {
 
     @Test
     fun loadsAllLevels() {
-        assertEquals(6, book.chapters.size)
-        assertEquals(732, book.levels.size)
+        assertEquals(7, book.chapters.size)
+        assertEquals(807, book.levels.size)
         assertTrue(book.levels.all { it.solution.size == 7 })
         assertTrue(book.levels.all { it.silhouette.isNotEmpty() })
     }

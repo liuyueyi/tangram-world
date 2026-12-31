@@ -1,19 +1,19 @@
 {
   "appName": {
-    "en-US": "Tangram World",
-    "zh-CN": "七巧世界"
+    "en-US": "Tangram World: Tangram Puzzle",
+    "zh-CN": "七巧世界：七巧板拼图游戏"
   },
   "shortDescription": {
-    "en-US": "Offline tangram puzzle: 732 verified silhouettes, free create, no ads.",
-    "zh-CN": "离线七巧板拼图：732 道校验剪影、自由创作、无广告无需联网。"
+    "en-US": "Offline tangram puzzle: 807 silhouettes, free create, no ads.",
+    "zh-CN": "离线七巧板拼图：807 道校验剪影、自由创作，无广告无内购。"
   },
   "fullDescription": {
-    "en-US": "Tangram World is a calm, offline-first tangram puzzle game for all ages. Rearrange the seven classic pieces to rebuild 732 geometry-verified silhouettes — no internet connection, account, ads, or in-app purchases required.\n\n• 732 levels across 6 themed chapters: Geometry Basics, Animal Kingdom, People in Motion, Transport, Architecture and Creative Challenge\n• Silhouette Rush: five random puzzles in one timed run, with a personal best to beat\n• Free Create: arrange the seven pieces on a zoomable canvas, turn them into a silhouette, then challenge yourself or save your creation\n• My Silhouettes: keep your custom puzzles on your device and replay them anytime\n• Smart snapping, 45° rotation, parallelogram flip and three-level hints\n• Three-star scoring based on hint use, with solved-piece previews and best times\n• Bilingual interface (English / 简体中文) with automatic system-language detection\n• Sound and haptic feedback, adjustable in Settings\n\nPrivacy first: the Android app has no network permission, collects no personal data, disables cloud backup, and stores all progress locally on your device. Play anywhere — on a flight, on a train, or off the grid.",
-    "zh-CN": "七巧世界是一款为全年龄设计的离线七巧板益智游戏。用经典的七块板还原 732 道经过几何校验的剪影图形——无需联网、无需注册、没有广告，也没有应用内购买。\n\n• 732 道关卡、6 大主题章节：几何启蒙、动物世界、人物百态、交通世界、建筑天地、创意挑战\n• 剪影挑战：随机抽取 5 道剪影连闯，计时刷新个人最佳成绩\n• 自由创作：在可缩放画布上自由摆放七块板，一键生成剪影，保存并挑战\n• 我的剪影：作品保存在本机，随时重玩或分享给朋友挑战\n• 智能吸附、45° 旋转、平行四边形翻转与三级渐进提示\n• 按提示使用次数评定三星，结算展示你的拼接方案、用时与步数\n• 中英双语界面，默认跟随系统语言自动切换\n• 音效与震动反馈可在设置中开关\n\n隐私优先：Android 应用不申请网络权限、不收集任何个人数据、关闭云端备份，所有进度只保存在本机。飞机上、旅途中、没有网络的地方，都能安心拼图。"
+    "en-US": "Tangram World is an offline tangram puzzle game for Android. Arrange seven classic pieces to rebuild 807 geometry-checked silhouettes across 7 themed chapters. No internet connection, no account, no ads and no in-app purchases.\n\nWHAT IS TANGRAM?\nTangram (七巧板, \"seven clever pieces\") is a traditional Chinese dissection puzzle. It took its seven-piece form in the Qing dynasty and spread worldwide in the 19th century. The rules take one sentence: rotate and flip the same seven pieces to form hundreds of figures without overlapping them or leaving a piece outside the shape.\n\nHOW A LEVEL WORKS\nEach level shows one dark silhouette and a tray of seven pieces. Drag a piece onto the board and it snaps to nearby slots, corners and edges. Tap a piece to rotate it in 45° steps, flip the parallelogram when needed, until all seven pieces fill the silhouette. A level is complete only when every piece sits inside the shape with no gaps or overlaps, checked by the same geometry validator used to build the level.\n\nQUICK FACTS\n• Levels: 807, all verified by an automated geometry check\n• Chapters: 7 — Geometry Basics (89), Animal Kingdom (187), People in Motion (88), Transport (48), Architecture (71), Letters & Tableware (75), Creative Challenge (249)\n• Pieces: 7 — 2 large triangles, 1 medium triangle, 2 small triangles, 1 square, 1 parallelogram\n• Stars: 3 per level, based on hints used (0 hints = 3 stars, 1–2 hints = 2 stars, 3+ hints = 1 star)\n• Modes: Campaign, Silhouette Rush, Free Create, My Silhouettes\n• Languages: English and Simplified Chinese; follows system language automatically\n• Requirements: Android 8.0 or newer; under 3 MB download\n\nGAME MODES\n• Campaign — 807 levels in 7 themed chapters. Every chapter's first level is unlocked from the start; the rest unlock in order.\n• Silhouette Rush — five random silhouettes from different chapters in one timed run. Each hint adds a 15-second penalty; your best run is saved.\n• Free Create — a 12×9 canvas with pinch zoom (70%–400%) and pan. Build your own shape, preview the silhouette, then save it or play it right away.\n• My Silhouettes — your creations stay on your device; replay or delete them anytime.\n• Completed — every solved level listed by chapter, redrawn from your own arrangement, with stars, best time and move count.\n\nHINTS AND SCORING\nThree-level progressive hints: first an outline of the next empty slot, then ghost pieces for the first two pieces, then the full reference solution. Hints are limited: you start with 3 and can hold up to 9. First-time clears earn extra hints — +2 for 3 stars, +1 for any other score. Time and moves are recorded for reference; campaign levels never time out.\n\nWHO IS IT FOR?\nKids learning shapes and spatial reasoning, adults who enjoy a calm daily brain teaser, teachers and parents who want an ad-free puzzle, and tangram fans who want to design their own silhouettes.\n\nPRIVACY AND PERMISSIONS\nTangram World requests no Android permissions. The app has no internet permission, no third-party SDKs, no ads and no data collection. Progress, hints and creations stay on your device, and Android cloud backup is disabled. Full policy: https://tangram-world.app/en/privacy\n\nFAQ\nIs Tangram World free? Yes — free to download, with no ads, no in-app purchases and no subscriptions.\nCan I play offline? Yes. With no internet permission, every level, hint and creation works in airplane mode.\nIs it suitable for children? Yes. Content is for all ages, with no ads, no purchases and no data collection; the only links are the privacy, terms and support pages.\nDo I need to know how to play tangram? No. Level 1 is a square, and early levels teach dragging, rotating and snapping.\nHow many levels are there? 807 across 7 chapters, plus unlimited silhouettes you create yourself.\nIs there a time limit? Campaign levels count up but never time out; Silhouette Rush is the timed mode.\n\nSUPPORT\nSupport: https://tangram-world.app/en/support",
+    "zh-CN": "七巧世界（Tangram World）是一款为全年龄设计的离线七巧板拼图游戏。用七块经典拼板——两块大三角形、一块中三角形、两块小三角形、一块正方形和一块平行四边形——还原 807 道经过几何校验的剪影，覆盖 7 大主题章节。无需联网、无需注册，没有广告，也没有应用内购买。\n\n什么是七巧板？\n七巧板是中国传统的智力拼图，由宋代的「燕几图」、明代的「蝶翅几」演变而来，到清代定型为七块板，19 世纪传向世界。规则一句话就能说清：旋转、翻转同样七块板，拼出成百上千种图形，拼块之间不能重叠，也不能有拼块留在图形之外。\n\n一关怎么玩\n每一关显示一个深色剪影和装有七块板的托盘。把拼块拖到画布上，它会自动吸附到附近的槽位、顶点和边；点选拼块可按 45° 步进旋转，平行四边形还能翻转。当七块板全部落入剪影、既无空隙也不重叠时，本关通过——判定使用的几何校验与生成关卡时完全一致。\n\n核心数据\n• 关卡：807 关，全部通过自动化几何校验\n• 章节：7 章——几何启蒙（89）、动物世界（187）、人物百态（88）、交通世界（48）、建筑天地（71）、字母与餐具（75）、创意挑战（249）\n• 拼板：7 块——大三角形 ×2、中三角形 ×1、小三角形 ×2、正方形 ×1、平行四边形 ×1\n• 星级：每关 3 星，按提示使用次数评定（0 次 3 星，1–2 次 2 星，3 次及以上 1 星）\n• 模式：闯关、剪影挑战、自由创作、我的剪影、已拼列表\n• 语言：简体中文 / English，默认跟随系统自动切换\n• 系统要求：Android 8.0 及以上，安装包不到 3 MB\n• 离线：不申请网络权限、无需账号、无广告、无内购\n\n游戏模式\n• 闯关——807 关分布在 7 个主题章节。每章第一关默认解锁，可以直接挑喜欢的主题开始；章内关卡按顺序解锁。\n• 剪影挑战——从不同章节随机抽取 5 道剪影连闯，累计用时越短越好；每关可用一次提示，罚时 15 秒，历史最佳成绩自动保存。\n• 自由创作——12×9 画布，支持双指缩放（70%–400%）与平移。自由摆放七块板拼出自己的图形，一键预览剪影，可保存并立即挑战。\n• 我的剪影——作品只保存在本机，随时重玩或删除。\n• 已拼——按章节分组展示所有通关关卡，缩略图按你的实际摆放重绘，并记录星级、最佳用时和步数。\n\n提示与计分\n三级渐进提示：先用虚线圈出下一个未到位的槽位，再显示前两块板的幽灵位置，最后给出完整参考解。提示次数有限：初始 3 次、上限 9 次；首次通关按星级奖励提示次数（3 星 +2，其余 +1）。用时与步数只做记录，闯关模式不会超时失败。\n\n适合谁玩\n正在认识图形与空间关系的孩子、喜欢安静动脑的成年人、寻找无广告益智工具的老师和家长，以及想设计并挑战自己剪影的拼图爱好者。\n\n隐私与权限\n七巧世界不申请任何 Android 权限：没有网络权限、不含第三方 SDK、不展示广告、不收集任何个人数据。进度、提示次数与作品只保存在本机，并已关闭系统云备份。完整说明见 https://tangram-world.app/privacy\n\n常见问题\n七巧世界免费吗？ 免费下载，无广告、无内购、无订阅。\n可以离线玩吗？ 可以。应用没有网络权限，飞行模式下所有关卡、提示和创作都能正常使用。\n适合孩子玩吗？ 适合。内容面向全年龄，无广告、无内购、不收集个人信息，界面里只有隐私政策、服务条款和支持页面的入口。\n没玩过七巧板能上手吗？ 能。第 1 关就是正方形，前几关会带你熟悉拖动、旋转和吸附。\n一共有多少关？ 807 关，分为 7 个章节，另外还能自己创作无限多的剪影。\n有时间限制吗？ 闯关模式只计时不限时，只有「剪影挑战」是限时玩法。\n\n支持与反馈\n帮助与支持：https://tangram-world.app/support"
   },
   "whatsNew": {
-    "en-US": "First Google Play release: 732 offline tangram levels, Silhouette Rush, Free Create, My Silhouettes, bilingual UI and a redesigned instant-launch splash screen.",
-    "zh-CN": "Google Play 首发版本：732 道离线七巧板关卡、剪影挑战、自由创作、我的剪影、中英双语界面与全新秒开启动体验。"
+    "en-US": "First Google Play release: 807 offline tangram levels across 7 chapters, Silhouette Rush, Free Create, My Silhouettes, bilingual UI and an instant-launch splash screen.",
+    "zh-CN": "Google Play 首发版本：807 道离线七巧板关卡（7 大章节）、剪影挑战、自由创作、我的剪影、中英双语界面与全新秒开启动体验。"
   },
   "category": "Puzzle",
   "contentRatingGuidance": "Everyone (IARC: no violence, no ads, no in-app purchases, no user-generated content transmitted to servers, no personal data collected)",
@@ -34,5 +34,59 @@
     "dataCollected": "None",
     "dataShared": "None",
     "securityPractices": "No data transmitted; no account; no third-party SDKs; progress stored locally only"
+  },
+  "screenshots": {
+    "en-US": [
+      {
+        "file": "screenshots/en-US/01-home.png",
+        "caption": "Home: 807 levels in 7 chapters, Silhouette Rush, Free Create and My Silhouettes"
+      },
+      {
+        "file": "screenshots/en-US/02-game.png",
+        "caption": "Campaign level: drag the seven pieces to fill the silhouette"
+      },
+      {
+        "file": "screenshots/en-US/03-complete.png",
+        "caption": "Level complete: 3 stars, your own arrangement, time and moves"
+      },
+      {
+        "file": "screenshots/en-US/04-create.png",
+        "caption": "Free Create: zoomable 12×9 canvas for your own tangram shapes"
+      },
+      {
+        "file": "screenshots/en-US/05-silhouette.png",
+        "caption": "Your Silhouette: preview, save and replay your creation"
+      },
+      {
+        "file": "screenshots/en-US/06-my-silhouettes.png",
+        "caption": "My Silhouettes: replay or delete your saved puzzles"
+      }
+    ],
+    "zh-CN": [
+      {
+        "file": "screenshots/zh-CN/01-home.png",
+        "caption": "首页：807 关 7 大章节、剪影挑战、自由创作与我的剪影"
+      },
+      {
+        "file": "screenshots/zh-CN/02-game.png",
+        "caption": "闯关：拖动七块板填满剪影，自动吸附与 45° 旋转"
+      },
+      {
+        "file": "screenshots/zh-CN/03-complete.png",
+        "caption": "通关结算：三星评价、你的拼接方案、用时与步数"
+      },
+      {
+        "file": "screenshots/zh-CN/04-create.png",
+        "caption": "自由创作：可缩放的 12×9 画布，拼出自己的剪影"
+      },
+      {
+        "file": "screenshots/zh-CN/05-silhouette.png",
+        "caption": "我的剪影：预览并保存作品，立即挑战"
+      },
+      {
+        "file": "screenshots/zh-CN/06-challenge.png",
+        "caption": "剪影挑战：随机 5 关连闯，刷新个人最佳"
+      }
+    ]
   }
 }
