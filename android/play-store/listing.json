@@ -1,0 +1,38 @@
+{
+  "appName": {
+    "en-US": "Tangram World",
+    "zh-CN": "七巧世界"
+  },
+  "shortDescription": {
+    "en-US": "Offline tangram puzzle: 732 verified silhouettes, free create, no ads.",
+    "zh-CN": "离线七巧板拼图：732 道校验剪影、自由创作、无广告无需联网。"
+  },
+  "fullDescription": {
+    "en-US": "Tangram World is a calm, offline-first tangram puzzle game for all ages. Rearrange the seven classic pieces to rebuild 732 geometry-verified silhouettes — no internet connection, account, ads, or in-app purchases required.\n\n• 732 levels across 6 themed chapters: Geometry Basics, Animal Kingdom, People in Motion, Transport, Architecture and Creative Challenge\n• Silhouette Rush: five random puzzles in one timed run, with a personal best to beat\n• Free Create: arrange the seven pieces on a zoomable canvas, turn them into a silhouette, then challenge yourself or save your creation\n• My Silhouettes: keep your custom puzzles on your device and replay them anytime\n• Smart snapping, 45° rotation, parallelogram flip and three-level hints\n• Three-star scoring based on hint use, with solved-piece previews and best times\n• Bilingual interface (English / 简体中文) with automatic system-language detection\n• Sound and haptic feedback, adjustable in Settings\n\nPrivacy first: the Android app has no network permission, collects no personal data, disables cloud backup, and stores all progress locally on your device. Play anywhere — on a flight, on a train, or off the grid.",
+    "zh-CN": "七巧世界是一款为全年龄设计的离线七巧板益智游戏。用经典的七块板还原 732 道经过几何校验的剪影图形——无需联网、无需注册、没有广告，也没有应用内购买。\n\n• 732 道关卡、6 大主题章节：几何启蒙、动物世界、人物百态、交通世界、建筑天地、创意挑战\n• 剪影挑战：随机抽取 5 道剪影连闯，计时刷新个人最佳成绩\n• 自由创作：在可缩放画布上自由摆放七块板，一键生成剪影，保存并挑战\n• 我的剪影：作品保存在本机，随时重玩或分享给朋友挑战\n• 智能吸附、45° 旋转、平行四边形翻转与三级渐进提示\n• 按提示使用次数评定三星，结算展示你的拼接方案、用时与步数\n• 中英双语界面，默认跟随系统语言自动切换\n• 音效与震动反馈可在设置中开关\n\n隐私优先：Android 应用不申请网络权限、不收集任何个人数据、关闭云端备份，所有进度只保存在本机。飞机上、旅途中、没有网络的地方，都能安心拼图。"
+  },
+  "whatsNew": {
+    "en-US": "First Google Play release: 732 offline tangram levels, Silhouette Rush, Free Create, My Silhouettes, bilingual UI and a redesigned instant-launch splash screen.",
+    "zh-CN": "Google Play 首发版本：732 道离线七巧板关卡、剪影挑战、自由创作、我的剪影、中英双语界面与全新秒开启动体验。"
+  },
+  "category": "Puzzle",
+  "contentRatingGuidance": "Everyone (IARC: no violence, no ads, no in-app purchases, no user-generated content transmitted to servers, no personal data collected)",
+  "targetAudience": "All ages; no child-directed ads and no collection of personal information",
+  "privacyPolicyUrl": {
+    "en-US": "https://tangram-world.app/en/privacy",
+    "zh-CN": "https://tangram-world.app/privacy"
+  },
+  "termsOfServiceUrl": {
+    "en-US": "https://tangram-world.app/en/terms",
+    "zh-CN": "https://tangram-world.app/terms"
+  },
+  "supportUrl": {
+    "en-US": "https://tangram-world.app/en/support",
+    "zh-CN": "https://tangram-world.app/support"
+  },
+  "dataSafety": {
+    "dataCollected": "None",
+    "dataShared": "None",
+    "securityPractices": "No data transmitted; no account; no third-party SDKs; progress stored locally only"
+  }
+}

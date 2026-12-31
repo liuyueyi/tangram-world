@@ -47,3 +47,8 @@ android/local.properties
 android/screenshots/
 android/*.apk
 android/*.aab
+
+# Android 上架签名密钥与本地签名凭据（严禁提交到 Git）
+*.jks
+*.keystore
+android/**/signing.properties

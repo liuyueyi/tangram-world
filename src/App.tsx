@@ -25,6 +25,9 @@ import { ProfilePage } from './pages/ProfilePage'
 import { LoginPage } from './pages/LoginPage'
 import { LeaderboardPage } from './pages/LeaderboardPage'
 import { LevelEditorPage } from './pages/LevelEditorPage'
+import { PrivacyPage } from './pages/PrivacyPage'
+import { TermsPage } from './pages/TermsPage'
+import { SupportPage } from './pages/SupportPage'
 import { loadRemoteOverrides } from './data/levelOverrides'
 
 /** 游戏进行中的沉浸式页面：不显示页脚，让注意力留在拼图上 */
@@ -124,6 +127,9 @@ function routeChildren() {
     <Route key="login" path="login" element={<LoginPage />} />,
     <Route key="leaderboard" path="leaderboard" element={<LeaderboardPage />} />,
     <Route key="editor" path="editor" element={<LevelEditorPage />} />,
+    <Route key="privacy" path="privacy" element={<PrivacyPage />} />,
+    <Route key="terms" path="terms" element={<TermsPage />} />,
+    <Route key="support" path="support" element={<SupportPage />} />,
     <Route key="notfound" path="*" element={<NotFoundPage />} />,
   ]
 }

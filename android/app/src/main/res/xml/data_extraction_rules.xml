@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  隐私政策承诺「数据不离开设备」：
+  Android 12+ 关闭云端自动备份，仅允许通过系统「本机换机迁移」在用户自己的设备间复制数据。
+-->
+<data-extraction-rules>
+    <cloud-backup disable="true" />
+    <device-transfer disable="false" />
+</data-extraction-rules>

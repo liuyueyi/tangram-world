@@ -1049,4 +1049,7 @@ export const EN_UI: Record<string, string> = {
   "服务端返回错误（HTTP {p0}）": "Server error (HTTP {p0})",
   "网络连接失败": "Network error",
   "清空所有已改关卡": "Clear all edited levels",
+  "隐私政策": "Privacy Policy",
+  "服务条款": "Terms of Service",
+  "帮助与支持": "Help & Support",
 }

@@ -114,6 +114,18 @@ export function Footer() {
         <div className="mt-14 flex flex-col gap-4 border-t border-white/10 pt-7 text-xs text-white/40 sm:flex-row sm:items-center sm:justify-between">
           <p>
             © {new Date().getFullYear()} {t('七巧世界 Tangram World · 用几何讲一个好故事')}
+            {' · '}
+            <Link to="/privacy" className="underline decoration-white/25 underline-offset-4 transition-colors hover:text-white/80">
+              {t('隐私政策')}
+            </Link>
+            {' · '}
+            <Link to="/terms" className="underline decoration-white/25 underline-offset-4 transition-colors hover:text-white/80">
+              {t('服务条款')}
+            </Link>
+            {' · '}
+            <Link to="/support" className="underline decoration-white/25 underline-offset-4 transition-colors hover:text-white/80">
+              {t('帮助与支持')}
+            </Link>
           </p>
           <p className="inline-flex items-center gap-2">
             <span className="h-1.5 w-1.5 rounded-full bg-brand-yellow" />

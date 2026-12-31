@@ -52,7 +52,7 @@ fun formatTime(sec: Int): String {
 
 enum class TwIconKind {
     BACK, CHEVRON, CLOSE, GEAR, BULB, ROTATE, FLIP, RETURN, STAR, STAR_OUTLINE,
-    LOCK, PLAY, CHECK, CLOCK, SOUND, VIBRATE, RESET, HOME, TROPHY, TRASH, PLUS, EDIT,
+    LOCK, PLAY, CHECK, CLOCK, SOUND, VIBRATE, RESET, HOME, TROPHY, TRASH, PLUS, EDIT, SHIELD,
 }
 
 /** 自绘线条图标：统一 2.2dp 圆头描边，避免引入图标库。 */
@@ -203,6 +203,18 @@ fun TwIcon(kind: TwIconKind, tint: Color, size: Dp = 22.dp, modifier: Modifier =
                 }
                 drawPath(p, tint, style = stroke)
                 drawLine(tint, Offset(s * 0.58f, s * 0.26f), Offset(s * 0.74f, s * 0.42f), w, StrokeCap.Round)
+            }
+            TwIconKind.SHIELD -> {
+                val p = Path().apply {
+                    moveTo(s * 0.5f, s * 0.16f); lineTo(s * 0.8f, s * 0.28f)
+                    lineTo(s * 0.8f, s * 0.54f)
+                    quadraticTo(s * 0.8f, s * 0.74f, s * 0.5f, s * 0.86f)
+                    quadraticTo(s * 0.2f, s * 0.74f, s * 0.2f, s * 0.54f)
+                    lineTo(s * 0.2f, s * 0.28f); close()
+                }
+                drawPath(p, tint, style = stroke)
+                drawLine(tint, Offset(s * 0.38f, s * 0.51f), Offset(s * 0.47f, s * 0.6f), w, StrokeCap.Round)
+                drawLine(tint, Offset(s * 0.47f, s * 0.6f), Offset(s * 0.64f, s * 0.41f), w, StrokeCap.Round)
             }
         }
     }

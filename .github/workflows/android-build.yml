@@ -1,0 +1,219 @@
+name: Android Build (AAB / APK)
+
+# 自动构建 Android 包（AAB + APK）：
+#   - push main 且 android/ 相关文件变更：自动构建
+#   - push android-v* 标签：自动构建，并把正式签名包挂到草稿 Release
+#   - pull_request：仅做无密钥的单元测试 / Lint / debug 包验证（不接触任何 Secrets）
+#   - workflow_dispatch：手动触发，可选「必须有正式签名」
+#
+# 正式签名凭据全部来自 GitHub Actions Secrets，仓库与日志中不会出现明文：
+#   ANDROID_KEYSTORE_BASE64     apkkey.jks 的 base64 编码（base64 -w0 apkkey.jks）
+#   ANDROID_KEYSTORE_PASSWORD   密钥库密码
+#   ANDROID_KEY_ALIAS           密钥别名
+#   ANDROID_KEY_PASSWORD        密钥密码
+# 若未配置 Secrets，main 分支仍会自动产出 debug 签名的 AAB/APK 供验证，并给出警告；
+# 勾选 require_signed 或打 android-v* 标签时，缺少 Secrets 会直接失败。
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'android/**'
+      - 'scripts/export-android-levels.ts'
+      - '.github/workflows/android-build.yml'
+    tags:
+      - 'android-v*'
+  pull_request:
+    paths:
+      - 'android/**'
+      - 'scripts/export-android-levels.ts'
+      - '.github/workflows/android-build.yml'
+  workflow_dispatch:
+    inputs:
+      require_signed:
+        description: '必须有正式签名（缺少 Secrets 时失败）'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-build-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  # GitHub Actions 不允许在 job.if 中直接引用 secrets，这里先检测凭据是否齐全
+  check-secrets:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    outputs:
+      has_signing: ${{ steps.detect.outputs.has_signing }}
+    steps:
+      - id: detect
+        env:
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          if [ -n "$KS_B64" ] && [ -n "$KS_PASS" ] && [ -n "$KEY_ALIAS" ] && [ -n "$KEY_PASS" ]; then
+            echo "has_signing=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_signing=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  # PR 验证：无需也不允许访问正式签名密钥
+  verify:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: android
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Unit tests, lint and debug build
+        run: ./gradlew :app:testDebugUnitTest :app:lintRelease :app:assembleDebug --no-daemon
+
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: tangram-world-android-pr-debug
+          if-no-files-found: error
+          retention-days: 7
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+
+  # main / tag / 手动触发：自动产出 AAB 与 APK
+  build:
+    needs: check-secrets
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    outputs:
+      signed: ${{ steps.mode.outputs.signed }}
+    defaults:
+      run:
+        working-directory: android
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Determine signing mode
+        id: mode
+        env:
+          REQUIRE_SIGNED: ${{ inputs.require_signed }}
+          HAS_SIGNING: ${{ needs.check-secrets.outputs.has_signing }}
+        run: |
+          if [ "$HAS_SIGNING" = "true" ]; then
+            echo "signed=true" >> "$GITHUB_OUTPUT"
+          elif [ "$REQUIRE_SIGNED" = "true" ] || [[ "$GITHUB_REF" == refs/tags/android-v* ]]; then
+            echo "::error::未配置正式签名 Secrets（ANDROID_KEYSTORE_BASE64 / ANDROID_KEYSTORE_PASSWORD / ANDROID_KEY_ALIAS / ANDROID_KEY_PASSWORD），无法构建上架包"
+            exit 1
+          else
+            echo "signed=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::未配置正式签名 Secrets，本次仅产出 debug 签名包用于验证；配置 Secrets 后将自动产出正式签名 AAB/APK"
+          fi
+
+      - name: Restore release keystore
+        if: steps.mode.outputs.signed == 'true'
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          test -n "$ANDROID_KEYSTORE_BASE64"
+          printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > app/apkkey.jks
+
+      - name: Unit tests and lint
+        run: ./gradlew :app:testDebugUnitTest :app:lintRelease --no-daemon
+
+      - name: Build signed AAB and APK
+        if: steps.mode.outputs.signed == 'true'
+        env:
+          TANGRAM_KEYSTORE_FILE: apkkey.jks
+          TANGRAM_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          TANGRAM_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          TANGRAM_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          TANGRAM_SITE_URL: ${{ vars.TANGRAM_SITE_URL }}
+        run: |
+          ./gradlew :app:bundleRelease :app:assembleRelease --no-daemon
+          mkdir -p dist-release
+          cp app/build/outputs/bundle/release/app-release.aab dist-release/
+          cp app/build/outputs/apk/release/app-release.apk dist-release/
+
+      - name: Verify APK signature
+        if: steps.mode.outputs.signed == 'true'
+        run: |
+          SDK_DIR="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          APKSIGNER="$(find "$SDK_DIR/build-tools" -name apksigner -type f | sort -V | tail -1)"
+          "$APKSIGNER" verify --verbose --print-certs dist-release/app-release.apk
+
+      - name: Upload signed AAB and APK
+        if: steps.mode.outputs.signed == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: tangram-world-android-signed
+          if-no-files-found: error
+          retention-days: 90
+          path: android/dist-release/*
+
+      - name: Build debug AAB and APK (no signing secrets)
+        if: steps.mode.outputs.signed != 'true'
+        run: |
+          ./gradlew :app:bundleDebug :app:assembleDebug --no-daemon
+          mkdir -p dist-debug
+          cp app/build/outputs/bundle/debug/app-debug.aab dist-debug/
+          cp app/build/outputs/apk/debug/app-debug.apk dist-debug/
+
+      - name: Upload debug AAB and APK
+        if: steps.mode.outputs.signed != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: tangram-world-android-debug
+          if-no-files-found: error
+          retention-days: 14
+          path: android/dist-debug/*
+
+      - name: Remove keystore from runner
+        if: always() && steps.mode.outputs.signed == 'true'
+        run: rm -f app/apkkey.jks
+
+  # 打 android-v* 标签时，自动创建含签名 AAB/APK 的草稿 Release（需人工确认后再发布）
+  draft-release:
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/android-v') && needs.build.outputs.signed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download signed artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: tangram-world-android-signed
+          path: release-assets
+
+      - name: Create draft GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          draft: true
+          generate_release_notes: true
+          files: |
+            release-assets/app-release.aab
+            release-assets/app-release.apk

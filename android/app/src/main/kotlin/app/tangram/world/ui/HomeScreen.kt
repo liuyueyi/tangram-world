@@ -1,5 +1,8 @@
 package app.tangram.world.ui
 
+import android.content.ActivityNotFoundException
+import android.content.Intent
+import android.net.Uri
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -18,6 +21,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
@@ -35,10 +39,12 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import app.tangram.world.BuildConfig
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import app.tangram.world.data.Chapter
@@ -479,6 +485,7 @@ fun SettingsDialog(progress: ProgressStore, onDismiss: () -> Unit) {
                 .padding(horizontal = 28.dp)
                 .clip(RoundedCornerShape(28.dp))
                 .background(Color.White)
+                .verticalScroll(rememberScrollState())
                 .padding(22.dp),
         ) {
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -495,6 +502,9 @@ fun SettingsDialog(progress: ProgressStore, onDismiss: () -> Unit) {
             )
             SettingRow(TwIconKind.SOUND, s.t("音效", "Sound"), progress.soundOn) { progress.setSound(it) }
             SettingRow(TwIconKind.VIBRATE, s.t("震动", "Vibration"), progress.hapticOn) { progress.setHaptic(it) }
+            PolicyRow(TwIconKind.SHIELD, s.t("隐私政策", "Privacy Policy"), "/privacy")
+            PolicyRow(TwIconKind.EDIT, s.t("服务条款", "Terms of Service"), "/terms")
+            PolicyRow(TwIconKind.BULB, s.t("帮助与支持", "Help & Support"), "/support")
             Spacer(Modifier.height(8.dp))
             Box(
                 modifier = Modifier
@@ -634,6 +644,41 @@ private fun InfoRow(icon: TwIconKind, label: String, value: String) {
         Spacer(Modifier.width(12.dp))
         Text(label, Modifier.weight(1f), fontSize = 15.sp, fontWeight = FontWeight.Bold, color = Tw.Ink)
         Text(value, fontSize = 14.sp, fontWeight = FontWeight.Black, color = Tw.Blue)
+    }
+}
+
+/** 合规文档入口：通过系统浏览器打开官网对应页面，应用自身无需网络权限 */
+@Composable
+private fun PolicyRow(icon: TwIconKind, label: String, path: String) {
+    val context = LocalContext.current
+    val s = LocalStrings.current
+    val url = BuildConfig.SITE_URL + (if (s.en) "/en$path" else path)
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .height(48.dp)
+            .clip(RoundedCornerShape(12.dp))
+            .clickable {
+                try {
+                    context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
+                } catch (_: ActivityNotFoundException) {
+                    // 设备无浏览器时忽略，不影响设置弹窗
+                }
+            },
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Box(
+            modifier = Modifier
+                .size(36.dp)
+                .clip(RoundedCornerShape(12.dp))
+                .background(Tw.Paper),
+            contentAlignment = Alignment.Center,
+        ) {
+            TwIcon(icon, Tw.InkSoft, 19.dp)
+        }
+        Spacer(Modifier.width(12.dp))
+        Text(label, Modifier.weight(1f), fontSize = 15.sp, fontWeight = FontWeight.Bold, color = Tw.Ink)
+        TwIcon(TwIconKind.CHEVRON, Tw.Muted, 18.dp)
     }
 }
 

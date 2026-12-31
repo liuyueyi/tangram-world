@@ -87,7 +87,7 @@ android/
 2. **原生启动页 `SplashOverlay`**：纯 Android View（不经过 Compose），在 `MainActivity.onCreate` 里同步 `addView`，几百毫秒内接管预览窗口；标志与预览窗口同位置同尺寸，标题 + 9 条双语七巧小知识轮播 + 加载指示。
 3. **后台加载**：`Dispatchers.IO` 解析题库，随后初始化 `SoundFx` / `WorkStore`；数据一就绪就挂载 `ComposeView`（与启动页最短展示 1.6s 重叠，不额外等待），Compose 首次组合的耗时被藏在可见的启动页后面。
 4. **首帧后淡出**：`OnDrawListener` 确认 Compose 首帧真正上屏后 260ms 淡出并移除原生启动页；极端情况有 8 秒兜底。
-5. **release 包开启 R8**（`isMinifyEnabled` + `isShrinkResources`，使用调试签名便于侧载覆盖安装）。
+5. **release 包开启 R8**（`isMinifyEnabled` + `isShrinkResources`），有正式凭据时用正式签名，否则仅本地侧载回退调试签名。
 
 **效果**（同一模拟器、`pm clear` 冷启动）：
 
@@ -105,13 +105,62 @@ android/
 cd android
 # 需要 JDK 17+ 与 Android SDK（compileSdk 37 / build-tools 37）
 ./gradlew :app:assembleDebug          # 产物：app/build/outputs/apk/debug/app-debug.apk（约 14 MB）
-./gradlew :app:assembleRelease        # 产物：app/build/outputs/apk/release/app-release.apk（R8 压缩，约 1.2 MB，调试签名可覆盖安装）
+./gradlew :app:assembleRelease        # 产物：app/build/outputs/apk/release/app-release.apk（R8 压缩，约 1.2 MB）
+./gradlew :app:bundleRelease          # 产物：app/build/outputs/bundle/release/app-release.aab（上架用，必须有正式签名凭据）
 ./gradlew :app:testDebugUnitTest      # 引擎与 732 关回归测试（21 项）
 ./gradlew :app:installDebug           # 安装到已连接设备/模拟器
 ```
 
 - 首次联网构建会从 google() / 阿里云镜像拉取依赖；本机若已有 Gradle 缓存可加 `--offline`。
 - 更新网页版关卡后，先在仓库根目录执行 `npx tsx scripts/export-android-levels.ts` 重新生成 `levels.json`。
+
+## Google Play 上架
+
+### 签名与密钥安全
+
+**`apkkey.jks` 与签名密码严禁提交到 GitHub**。根目录 `.gitignore` 已忽略 `*.jks` / `*.keystore` / `android/**/signing.properties`，`app/signing.properties.example` 只是不含凭据的模板。Gradle 从下列来源读取正式签名（环境变量优先）：
+
+| 环境变量 | 本地文件键名 | 说明 |
+| --- | --- | --- |
+| `TANGRAM_KEYSTORE_FILE` | `tangram.keystore.file` | 密钥库路径，相对 `app/` 或绝对路径 |
+| `TANGRAM_KEYSTORE_PASSWORD` | `tangram.keystore.password` | 密钥库密码 |
+| `TANGRAM_KEY_ALIAS` | `tangram.key.alias` | 密钥别名 |
+| `TANGRAM_KEY_PASSWORD` | `tangram.key.password` | 密钥密码 |
+
+本地构建示例（凭据仅存在于当前进程环境，不落盘）：
+
+```bash
+cd android
+TANGRAM_KEYSTORE_FILE=apkkey.jks \
+TANGRAM_KEYSTORE_PASSWORD=... TANGRAM_KEY_ALIAS=<key alias> TANGRAM_KEY_PASSWORD=... \
+./gradlew :app:bundleRelease :app:assembleRelease
+```
+
+未配置凭据时 `assembleRelease` 会回退调试签名（仅供侧载），而 `bundleRelease` 会直接失败，防止误把未用正式密钥签名的 AAB 传上 Play。
+
+### GitHub Actions 自动构建
+
+`.github/workflows/android-build.yml` 在 `android/` 相关文件推送到 `main`、打 `android-v*` 标签或手动触发时自动构建 AAB + APK：
+
+- 配置 4 个 Actions Secrets：`ANDROID_KEYSTORE_BASE64`（`base64 -w0 apkkey.jks`）、`ANDROID_KEYSTORE_PASSWORD`、`ANDROID_KEY_ALIAS`、`ANDROID_KEY_PASSWORD`，即可自动产出正式签名包并用 `apksigner` 验签；未配置时自动降级为 debug 签名包并给出警告（手动触发可勾选 `require_signed` 强制失败）。
+- 打 `android-v*` 标签会自动创建含签名 AAB/APK 的草稿 Release；PR 仅跑单元测试、Lint 与 debug 构建，完全不接触 Secrets。
+- 可选 Actions 变量 `TANGRAM_SITE_URL` 覆盖应用内合规文档域名（默认 `https://tangram-world.app`；也可通过 `TANGRAM_SITE_URL` 环境变量或 `local.properties` 的 `tangram.site.url` 本地覆盖）。
+
+签名方案配置同时开启 v1/v2/v3（`enableV1Signing`/`enableV2Signing`/`enableV3Signing`）；由于 `minSdk = 26`（Android 8.0，原生支持 v2），AGP 9 打包时会省略仅用于 Android 6.0 及更早系统的 v1 JAR 签名，`apksigner verify` 显示 v2/v3 通过即属正常，不影响 Play 上架。
+
+**Play App Signing 提醒**：Play 上架使用 AAB 时会启用 Play 应用签名。若这是全新应用，可把当前 `apkkey.jks` 作为上传密钥（Google 会生成独立的应用签名密钥）；若 Google Play 上已有同 `applicationId` 的旧版本且由 `apkkey.jks` 签名，必须在 Play Console 内把该密钥登记为应用签名密钥，否则老用户无法收到更新。密钥库请离线多重备份，丢失后无法向 Google 申请重置。
+
+### 上架前检查项
+
+- 目标 API：`targetSdk = 37`，满足 Google Play 目标 API 要求；Android 17 在大屏上会忽略竖屏锁定，根布局已将内容约束在 600dp 宽度内居中，避免平板拉伸。
+- 合规文档：官网提供中英双语 `/privacy`、`/terms`、`/support`（均已预渲染并在页脚互链），分别对应 Play Console 的隐私政策网址、服务条款与网站支持入口；应用「设置」中也有对应三个入口，均指向 `BuildConfig.SITE_URL`。隐私政策中列明了 Android 权限清单、第三方 SDK 清单与数据删除方式。
+- 数据安全：应用无网络权限、无第三方 SDK、无账号、无广告/内购、关闭云端自动备份（仅 Android 12+ 本机换机迁移），Play 数据安全表单选「不收集任何数据 / 不共享任何数据」。
+- 内容分级：IARC 问卷选益智类、无暴力/无广告/无内购/无个人信息收集，对应 Everyone；目标受众全年龄。
+- 上架素材（`android/play-store/`，由根目录 `node scripts/gen-android-play-assets.mjs` 重新生成）：
+  - `icon-512.png`（512×512，Play 商店图标）
+  - `feature-graphic.png`（1024×500，功能图）
+  - `screenshots/en-US/` 与 `screenshots/zh-CN/`（各 5 张 1080×2280，9:19，符合 Play 比例限制）
+  - `listing.json`（中英短/长描述、版本更新说明、数据安全与分级填写参考）
 
 ## 界面预览
 

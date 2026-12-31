@@ -3,7 +3,9 @@ package app.tangram.world
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
@@ -12,7 +14,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
 import app.tangram.world.data.FreeCreate
 import app.tangram.world.data.LevelBook
 import app.tangram.world.data.ProgressStore
@@ -84,6 +88,14 @@ private fun LoadedApp(book: LevelBook, progress: ProgressStore, sound: SoundFx, 
             .fillMaxSize()
             .background(Tw.Paper),
     ) {
+        // Android 17（targetSdk 37）在大屏上会忽略竖屏锁定，这里把内容约束在手机宽度内居中，
+        // 避免平板/折叠屏展开时画布被拉伸变形，同时保持边缘留白一致。
+        Box(
+            modifier = Modifier
+                .align(Alignment.Center)
+                .fillMaxHeight()
+                .widthIn(max = 600.dp),
+        ) {
         when (val s = screen) {
             Screen.Home -> HomeScreen(
                 book = book,
@@ -178,6 +190,7 @@ private fun LoadedApp(book: LevelBook, progress: ProgressStore, sound: SoundFx, 
                     )
                 }
             }
+        }
         }
 
         if (showSettings) {

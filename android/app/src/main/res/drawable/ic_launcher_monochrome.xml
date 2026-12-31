@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 16 QPR 2+ 主题图标单色层：七块板按质心轻微内缩以保留细缝，由系统按壁纸着色 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FF000000" android:pathData="M27.40,26.47 L80.60,26.47 L54.00,53.07 Z" />
+    <path android:fillColor="#FF000000" android:pathData="M26.47,80.60 L26.47,27.40 L53.07,54.00 Z" />
+    <path android:fillColor="#FF000000" android:pathData="M66.95,68.35 L40.35,68.35 L27.05,81.65 L53.65,81.65 Z" />
+    <path android:fillColor="#FF000000" android:pathData="M67.30,67.77 L40.70,67.77 L54.00,54.47 Z" />
+    <path android:fillColor="#FF000000" android:pathData="M81.53,81.53 L81.53,54.93 L54.93,81.53 Z" />
+    <path android:fillColor="#FF000000" android:pathData="M81.77,26.70 L81.77,53.30 L68.47,40.00 Z" />
+    <path android:fillColor="#FF000000" android:pathData="M68.00,40.70 L81.30,54.00 L68.00,67.30 L54.70,54.00 Z" />
+</vector>

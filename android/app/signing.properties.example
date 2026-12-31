@@ -1,0 +1,13 @@
+# 正式上架签名配置模板（本文件不含任何密钥/密码，可以入库）
+# 复制为同目录下的 signing.properties 并填入真实值；signing.properties 已被 .gitignore 忽略。
+# 更推荐在 CI / 本地构建时通过环境变量提供，完全不落盘：
+#   TANGRAM_KEYSTORE_FILE     = apkkey.jks（相对 app/ 目录，或绝对路径）
+#   TANGRAM_KEYSTORE_PASSWORD = <storePassword>
+#   TANGRAM_KEY_ALIAS         = <key alias>
+#   TANGRAM_KEY_PASSWORD      = <keyPassword>
+# 注意：无论采用哪种方式，apkkey.jks 都必须只保存在本机/密钥管理服务中，严禁提交到 Git。
+
+tangram.keystore.file=apkkey.jks
+tangram.keystore.password=
+tangram.key.alias=
+tangram.key.password=

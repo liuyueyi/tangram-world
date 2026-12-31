@@ -64,6 +64,9 @@ function buildRoutes(locale: Locale): RouteDef[] {
   add('/create', '0.7', 'monthly')
   add('/daily', '0.6', 'daily')
   add('/leaderboard', '0.8', 'daily')
+  add('/privacy', '0.3', 'monthly')
+  add('/terms', '0.3', 'monthly')
+  add('/support', '0.3', 'monthly')
   // 以下页面参与预渲染，但 robots 为 noindex，不进入 sitemap
   add('/profile', '0.2', 'monthly')
   add('/login', '0.2', 'monthly')

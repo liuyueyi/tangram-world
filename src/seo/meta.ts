@@ -671,6 +671,70 @@ function loginSeo(locale: Locale): SeoMeta {
   })
 }
 
+function complianceSeo(
+  locale: Locale,
+  basePath: '/privacy' | '/terms' | '/support',
+  titles: { zh: string; en: string },
+  descriptions: { zh: string; en: string },
+  keywords: { zh: string; en: string },
+): SeoMeta {
+  const en = locale === 'en'
+  const name = en ? titles.en : titles.zh
+  const description = en ? descriptions.en : descriptions.zh
+  return build(locale, basePath, {
+    title: `${name} | ${siteText(locale).fullName}`,
+    description,
+    ogType: 'website',
+    keywords: en ? keywords.en : keywords.zh,
+    jsonLd: [
+      webPageNode(locale, basePath, name, description),
+      breadcrumbNode(locale, [
+        { name: HOME_NAME[locale], basePath: '/' },
+        { name, basePath },
+      ]),
+    ],
+  })
+}
+
+function privacySeo(locale: Locale): SeoMeta {
+  return complianceSeo(
+    locale,
+    '/privacy',
+    { zh: '隐私政策', en: 'Privacy Policy' },
+    {
+      zh: '七巧世界隐私政策：Android 应用完全离线运行、不申请网络权限、不收集任何个人数据且关闭云端备份；网页版进度本地保存，仅在用户自愿登录时处理账号信息。',
+      en: 'Tangram World Privacy Policy: the Android app works completely offline, collects no personal data and disables cloud backup; the website saves progress locally and only processes account data if you voluntarily sign in.',
+    },
+    { zh: '七巧世界隐私政策,七巧板离线,隐私保护,Play 数据安全', en: 'tangram privacy policy,tangram offline,privacy,Google Play data safety' },
+  )
+}
+
+function termsSeo(locale: Locale): SeoMeta {
+  return complianceSeo(
+    locale,
+    '/terms',
+    { zh: '服务条款', en: 'Terms of Service' },
+    {
+      zh: '七巧世界服务条款：免费全年龄七巧板游戏的使用规范、创作内容授权、知识产权与免责声明，适用于网站与 Google Play Android 应用。',
+      en: 'Tangram World Terms of Service: usage rules, licensing of your creations, intellectual property and disclaimers for the website and the Google Play Android app.',
+    },
+    { zh: '七巧世界服务条款,用户协议,七巧板使用规范', en: 'tangram terms of service,tangram user agreement' },
+  )
+}
+
+function supportSeo(locale: Locale): SeoMeta {
+  return complianceSeo(
+    locale,
+    '/support',
+    { zh: '帮助与支持', en: 'Help & Support' },
+    {
+      zh: '七巧世界帮助中心：Android 离线使用、本地进度与换机迁移、提示次数、语言切换、数据删除及开发者反馈渠道。',
+      en: 'Tangram World Help & Support: offline Android usage, local progress and device migration, hints, language switching, data deletion and developer contact channels.',
+    },
+    { zh: '七巧世界帮助,七巧板常见问题,Android 支持', en: 'tangram help,tangram FAQ,Android support' },
+  )
+}
+
 function editorSeo(locale: Locale): SeoMeta {
   const en = locale === 'en'
   return build(locale, '/editor', {
@@ -718,6 +782,9 @@ export function resolveSeo(rawPathname: string, localeArg?: Locale): SeoMeta {
   if (pathname === '/login') return loginSeo(locale)
   if (pathname === '/challenge') return challengeSeo(locale)
   if (pathname === '/editor') return editorSeo(locale)
+  if (pathname === '/privacy') return privacySeo(locale)
+  if (pathname === '/terms') return termsSeo(locale)
+  if (pathname === '/support') return supportSeo(locale)
 
   const playMatch = /^\/play\/([^/]+)$/.exec(pathname)
   if (playMatch) {
