@@ -84,7 +84,7 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Unit tests, lint and debug build
-        run: ./gradlew :app:testDebugUnitTest :app:lintRelease :app:assembleDebug --no-daemon
+        run: bash ./gradlew :app:testDebugUnitTest :app:lintRelease :app:assembleDebug --no-daemon
 
       - name: Upload debug APK
         uses: actions/upload-artifact@v4
@@ -142,7 +142,7 @@ jobs:
           printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > app/apkkey.jks
 
       - name: Unit tests and lint
-        run: ./gradlew :app:testDebugUnitTest :app:lintRelease --no-daemon
+        run: bash ./gradlew :app:testDebugUnitTest :app:lintRelease --no-daemon
 
       - name: Build signed AAB and APK
         if: steps.mode.outputs.signed == 'true'
@@ -153,7 +153,7 @@ jobs:
           TANGRAM_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
           TANGRAM_SITE_URL: ${{ vars.TANGRAM_SITE_URL }}
         run: |
-          ./gradlew :app:bundleRelease :app:assembleRelease --no-daemon
+          bash ./gradlew :app:bundleRelease :app:assembleRelease --no-daemon
           mkdir -p dist-release
           cp app/build/outputs/bundle/release/app-release.aab dist-release/
           cp app/build/outputs/apk/release/app-release.apk dist-release/
@@ -177,7 +177,7 @@ jobs:
       - name: Build debug AAB and APK (no signing secrets)
         if: steps.mode.outputs.signed != 'true'
         run: |
-          ./gradlew :app:bundleDebug :app:assembleDebug --no-daemon
+          bash ./gradlew :app:bundleDebug :app:assembleDebug --no-daemon
           mkdir -p dist-debug
           cp app/build/outputs/bundle/debug/app-debug.aab dist-debug/
           cp app/build/outputs/apk/debug/app-debug.apk dist-debug/
