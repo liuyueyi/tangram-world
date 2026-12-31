@@ -142,6 +142,13 @@ jobs:
           printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > app/apkkey.jks
 
       - name: Unit tests and lint
+        # 与正式出包步骤保持同一套签名环境变量，避免 Gradle 在此步骤打印「将使用 debug 签名」的误导性警告
+        env:
+          TANGRAM_KEYSTORE_FILE: apkkey.jks
+          TANGRAM_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          TANGRAM_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          TANGRAM_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          TANGRAM_SITE_URL: ${{ vars.TANGRAM_SITE_URL }}
         run: bash ./gradlew :app:testDebugUnitTest :app:lintRelease --no-daemon
 
       - name: Build signed AAB and APK
