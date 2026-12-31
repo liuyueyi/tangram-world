@@ -159,8 +159,9 @@ TANGRAM_KEYSTORE_PASSWORD=... TANGRAM_KEY_ALIAS=<key alias> TANGRAM_KEY_PASSWORD
 - 上架素材（`android/play-store/`，由根目录 `node scripts/gen-android-play-assets.mjs` 重新生成）：
   - `icon-512.png`（512×512，Play 商店图标）
   - `feature-graphic.png`（1024×500，功能图）
-  - `screenshots/en-US/` 与 `screenshots/zh-CN/`（各 5 张 1080×2280，9:19，符合 Play 比例限制）
-  - `listing.json`（中英短/长描述、版本更新说明、数据安全与分级填写参考）
+  - `screenshots/en-US/` 与 `screenshots/zh-CN/`（各 6 张 1080×2280，9:19，符合 Play 比例限制；源图 `android/screenshots/70-en-*.png` / `80-zh-*.png`，裁掉底部手势条、保留状态栏飞行模式图标）
+  - `listing.json`（中英应用名称、简短说明、完整说明、版本更新说明、截图清单与数据安全/分级参考；完整说明按 GEO 友好结构撰写：首句定义 + 小标题 + 可核对数字 + FAQ）
+  - `listing.md`（由 `listing.json` 导出的可读版本，含字段字符数与 GEO 设计说明，可直接复制到 Play Console）
 
 ## 界面预览
 

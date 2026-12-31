@@ -77,18 +77,20 @@ const featureSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1024" height=
 
 const SHOT_SETS = {
   'en-US': [
-    ['01-home.png', '62-home.png'],
-    ['02-game.png', '19-game-en.png'],
-    ['03-create.png', '11-create.png'],
-    ['04-silhouette.png', '13-create-preview.png'],
-    ['05-my-silhouettes.png', '16-works.png'],
+    ['01-home.png', '70-en-home.png'],
+    ['02-game.png', '71-en-game.png'],
+    ['03-complete.png', '72-en-complete.png'],
+    ['04-create.png', '73-en-create.png'],
+    ['05-my-silhouettes.png', '74-en-works.png'],
+    ['06-challenge.png', '75-en-challenge.png'],
   ],
   'zh-CN': [
-    ['01-home.png', '08-home-new.png'],
-    ['02-game.png', '35-drag-l1.png'],
-    ['03-complete.png', '37-complete-reward.png'],
-    ['04-create.png', '39-create-zoom.png'],
-    ['05-challenge.png', '06-challenge.png'],
+    ['01-home.png', '80-zh-home.png'],
+    ['02-game.png', '81-zh-game.png'],
+    ['03-complete.png', '82-zh-complete.png'],
+    ['04-create.png', '83-zh-create.png'],
+    ['05-my-silhouettes.png', '84-zh-works.png'],
+    ['06-challenge.png', '85-zh-challenge.png'],
   ],
 }
 
@@ -103,9 +105,10 @@ async function main() {
     for (const [target, source] of files) {
       const input = path.join(SHOTS, source)
       if (!fs.existsSync(input)) throw new Error(`Missing screenshot: ${input}`)
-      // 原图 1080×2400（9:20）超出 Play 允许的 9:19.5；居中裁掉状态栏与手势条各 60px → 1080×2280（9:19）
+      // 原图 1080×2400（9:20）超出 Play 允许的 9:19.5；裁掉底部 120px 手势条 → 1080×2280（9:19），
+      // 顶部状态栏保留（飞行模式图标正好呼应「无需联网」）
       await sharp(input)
-        .extract({ left: 0, top: 60, width: 1080, height: 2280 })
+        .extract({ left: 0, top: 0, width: 1080, height: 2280 })
         .png({ compressionLevel: 9 })
         .toFile(path.join(OUT, 'screenshots', locale, target))
     }
